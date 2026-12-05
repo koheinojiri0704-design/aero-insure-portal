@@ -1,0 +1,26 @@
+{
+  "name": "AERO·INSURE BRIEF — 航空宇宙×損保・ロイズ ポータル",
+  "short_name": "AERO·INSURE",
+  "description": "航空宇宙ニュース朝刊＆国内外損保・再保険・ロイズ決算インタラクティブ図解ポータル",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7F6F2",
+  "theme_color": "#0C2D48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

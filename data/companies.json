@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "tokio-marine",
+    "name": "東京海上HD",
+    "englishName": "Tokio Marine Holdings",
+    "ticker": "8766.T",
+    "group": "domestic",
+    "groupLabel": "国内3メガ損保",
+    "metricType": "insurer",
+    "hq": "日本・東京",
+    "latestPeriod": "FY2025 (2026年3月期) / 2026年Q1更新",
+    "accountingNote": "日本基準（海外子会社はUS GAAP/IFRS換算）",
+    "irUrl": "https://www.tokiomarinehd.com/ir/",
+    "aviationStance": "積極・規律維持",
+    "aviationStanceTone": "positive",
+    "aviationScore": 90,
+    "highlight": "海外スペシャリティ（TMHCC・ロイズTMK510）と国内値上げで稼ぐ絶対王者。政策株売却マネーの次の照準は海外M&AとAI引受。",
+    "kpis": {
+      "combinedRatio": 91.5,
+      "lossRatio": 60.3,
+      "expenseRatio": 31.2,
+      "crDeltaYoY": -1.3,
+      "revenueUsdBn": 49.5,
+      "revenueLocal": "経常/正味収入 約7.5兆円規模",
+      "revenueGrowthPct": 5.2,
+      "netProfitLocal": "¥9,804億 (-7.1% ※政策株売却反動)",
+      "roePct": 16.8,
+      "catImpactPts": 4.2,
+      "resilienceScore": 91
+    },
+    "history": [
+      { "year": "FY23", "cr": 94.2, "lossRatio": 62.6, "expenseRatio": 31.6, "revenueUsdBn": 44.8 },
+      { "year": "FY24", "cr": 92.8, "lossRatio": 61.4, "expenseRatio": 31.4, "revenueUsdBn": 47.0 },
+      { "year": "FY25", "cr": 91.5, "lossRatio": 60.3, "expenseRatio": 31.2, "revenueUsdBn": 49.5 }
+    ],
+    "natCatSummary": "国内自然災害は平年を下回り改善。一方、国内自動車の修理単価インフレ（部品・工賃上昇）に対し平均6.5%級の値上げを断行。営業CFは¥1.39兆と史上最高圏を維持。",
+    "strengths": [
+      "TMHCC・Philadelphia・Delphi・TMK（Lloyd's 510）と北米・欧州スペシャリティの収益柱が国内と完全分散",
+      "政策保有株式の売却計画を前倒しで進めつつ、稼ぐキャッシュフロー（¥1.39兆）が圧倒的",
+      "航空・スペース領域で東京海上日動（国内航空大宗）＋TMK 510（ロイズ最大級£2.17bn）の二刀流"
+    ],
+    "weaknesses": [
+      "政策株売却益の減少局面で会計上の純利益が前年から減益（-7.1%）に見えやすい",
+      "北米カジュアルティ（賠償）のソーシャルインフレおよび航空機リース訴訟の二次影響への目配りが必要"
+    ],
+    "strategicTakeaway": "「脱・政策株依存」から本業の引受・運用収益（修正純利益）ベースでも国内圧倒的トップを証明中。国内自動車・火災の採算改善と同時に、海外スペシャリティ（特に航空・サイバー・エネルギー）の引受規律で高ROEを維持する王道戦略。",
+    "growthEngines": [
+      "海外スペシャリティ保険（TMHCC / TMK）",
+      "国内自動車・火災の料率適正化",
+      "防災・モビリティ×AIデータ事業"
+    ],
+    "aviationSpaceDetail": "日本のエアライン・航空機メーカー保険の圧倒的リーディングキャリアである一方、傘下のロイズ名門 Tokio Marine Kiln（Syndicate 510、2026年キャパ£2,173M）がロンドン航空・スペース・プロパティ市場の中核。AIG出身のPaul Talbot氏を航空UWに招聘するなど、機体製造・空港インフラの専門人材を積極補強中。"
+  },
+  {
+    "id": "ms-ad",
+    "name": "MS&AD HD",
+    "englishName": "MS&AD Insurance Group Holdings",
+    "ticker": "8725.T",
+    "group": "domestic",
+    "groupLabel": "国内3メガ損保",
+    "metricType": "insurer",
+    "hq": "日本・東京",
+    "latestPeriod": "FY2025 (2026年3月期) / 2026年IFRS移行",
+    "accountingNote": "FY25はJ-GAAP純利益¥7,873億／FY26からIFRS完全移行",
+    "irUrl": "https://www.ms-ad-hd.com/ja/ir.html",
+    "aviationStance": "再編・統合加速",
+    "aviationStanceTone": "neutral",
+    "aviationScore": 84,
+    "highlight": "FY25純利益¥7,873億で過去最高更新。2027年4月の「三井住友海上あいおい損保」合併で国内トップ奪取＆¥2,700億自社株買いへ。",
+    "kpis": {
+      "combinedRatio": 92.4,
+      "lossRatio": 60.8,
+      "expenseRatio": 31.6,
+      "crDeltaYoY": -1.5,
+      "revenueUsdBn": 40.2,
+      "revenueLocal": "保険収益 ¥5.83兆 (IFRS)",
+      "revenueGrowthPct": 4.6,
+      "netProfitLocal": "¥7,873億 (+13.8% 過去最高)",
+      "roePct": 15.1,
+      "catImpactPts": 4.5,
+      "resilienceScore": 86
+    },
+    "history": [
+      { "year": "FY23", "cr": 95.3, "lossRatio": 63.1, "expenseRatio": 32.2, "revenueUsdBn": 37.0 },
+      { "year": "FY24", "cr": 93.9, "lossRatio": 62.0, "expenseRatio": 31.9, "revenueUsdBn": 38.4 },
+      { "year": "FY25", "cr": 92.4, "lossRatio": 60.8, "expenseRatio": 31.6, "revenueUsdBn": 40.2 }
+    ],
+    "natCatSummary": "国内外の自然災害減少と火災・自動車の値上げが寄与。IFRS移行に伴い政策株売却益が純利益から外れるため、今後は本業の保険引受利益がダイレクトに問われる。",
+    "strengths": [
+      "2027年4月合併（三井住友海上＋あいおいニッセイ同和）で正味収入約2.99兆円・国内単独首位へ躍進",
+      "海外事業の純利益が¥2,344億に達し、三井住友海上単体（¥1,829億）を超える第2のエンジンへ成長",
+      "修正利益50%還元方針のもと、FY26に¥2,700億規模の大型自社株買い＋増配（170円予想）を宣言"
+    ],
+    "weaknesses": [
+      "システム・代理店網のメガ合併（2027年4月）に伴う統合コストと営業現場の摩擦リスク",
+      "傘下ロイズMS Amlinの過去のボラティリティを抑制しつつ資本効率をさらに引き上げる課題"
+    ],
+    "strategicTakeaway": "歴史的な国内2社合併で事業費率（Expense Ratio）の構造的引き下げを狙いつつ、海外はMS Amlin（Lloyd's 2001）・アジア勢・北米スペシャリティで稼ぐ「規模×資本効率」の大転換期。トヨタ系との強固なモビリティ基盤も武器。",
+    "growthEngines": [
+      "国内2社合併による事業費シナジー",
+      "MS Amlin・アジアなど海外事業（¥2,344億規模）",
+      "トヨタ連携モビリティ・自動運転保険"
+    ],
+    "aviationSpaceDetail": "三井住友海上（ANA/JAXA等にも関与する国内航空・宇宙チーム）とロイズ大手 MS Amlin（Syndicate 2001）が連携。2026年にはデジタルMGAのBoost社のロイズ・バインディング契約にも再保険パートナーとして参画するなど、専門種目のパートナーシップを広げている。"
+  },
+  {
+    "id": "sompo",
+    "name": "SOMPO HD",
+    "englishName": "Sompo Holdings",
+    "ticker": "8630.T",
+    "group": "domestic",
+    "groupLabel": "国内3メガ損保",
+    "metricType": "insurer",
+    "hq": "日本・東京",
+    "latestPeriod": "FY2025 (2026年3月期) / 2026年11月IR Day更新",
+    "accountingNote": "IFRS完全採用（損保ジャパン・SIHともにIFRS基準）",
+    "irUrl": "https://www.sompo-hd.com/ir/",
+    "aviationStance": "海外主導で拡大",
+    "aviationStanceTone": "positive",
+    "aviationScore": 85,
+    "highlight": "ついに海外（SIH修正利益¥2,653億）が国内（¥2,194億）を逆転！SIHのCR 82.1%・再保険66.0%と絶好調、国内自動車（103.9%）の黒字化が次の鍵。",
+    "kpis": {
+      "combinedRatio": 88.2,
+      "lossRatio": 58.1,
+      "expenseRatio": 30.1,
+      "crDeltaYoY": -5.3,
+      "revenueUsdBn": 34.8,
+      "revenueLocal": "IFRS保険収益 約5.3兆円 / SIH $16.1B",
+      "revenueGrowthPct": 6.8,
+      "netProfitLocal": "¥6,400億 (約2.6倍・政策株売却除くIFRS)",
+      "roePct": 15.6,
+      "catImpactPts": 3.9,
+      "resilienceScore": 88
+    },
+    "history": [
+      { "year": "FY23", "cr": 95.8, "lossRatio": 64.5, "expenseRatio": 31.3, "revenueUsdBn": 30.8 },
+      { "year": "FY24", "cr": 93.5, "lossRatio": 62.7, "expenseRatio": 30.8, "revenueUsdBn": 32.6 },
+      { "year": "FY25", "cr": 88.2, "lossRatio": 58.1, "expenseRatio": 30.1, "revenueUsdBn": 34.8 }
+    ],
+    "natCatSummary": "損保ジャパン単体のCRは96.1%→91.0%へ5.1pt劇的改善（火災保険改善+2.3pt・災害減+1.8pt）。ただし自動車保険CRは103.9%と修理費インフレ（年+5.6%）が課題。SIHは災害少で再保険CR 66.0%を記録。",
+    "strengths": [
+      "海外Sompo International（SIH）が売上$16.1B(+11%)・CR 82.1%・運用資産$33.1B（債券利回り6%台）と超優良グローバルキャリアに進化",
+      "国内損保ジャパンの火災保険ベース収支が黒字定着、ガバナンス刷新後「変革から飛躍へ」フェーズ入り",
+      "SOMPOひまわり生命（¥613億）＋SOMPOケア（¥128億）のWell-being事業が安定キャッシュを供給"
+    ],
+    "weaknesses": [
+      "国内自動車保険のCRが103.9%と依然100%超（2026年1月改定で¥150億改善見込むもインフレとの競争）",
+      "SIHのFY25再保険CR 66.0%は災害少の追い風が大きく、FY26会社計画は89.0%への正常化を織り込む"
+    ],
+    "strategicTakeaway": "日本の3メガ損保の中で最も早く「海外利益＞国内利益」の構造転換を数値で達成。2026年11月IR説明会「変革から飛躍へ」で掲げたAIオペレーション改革と、SIHの高金利運用（運用益$1.65B＝引受利益と同規模！）の両輪が極めて強力。",
+    "growthEngines": [
+      "Sompo International (Commercial $11.1B / Re $3.5B)",
+      "AIによる引受・損害サービスコスト改革",
+      "国内火災・自動車の抜本的料率改定"
+    ],
+    "aviationSpaceDetail": "SIH（Sompo International）のロイズ・ロンドン／バミューダプラットフォームと損保ジャパンが連動し、航空・再保険・エネルギーのスペシャルティ分野を強化。日本の衛星・宇宙関連リスクやエアラインフリートの共同引受でも主要プレイヤーの一角を占める。"
+  },
+  {
+    "id": "chubb",
+    "name": "Chubb",
+    "englishName": "Chubb Limited",
+    "ticker": "CB",
+    "group": "global_direct",
+    "groupLabel": "グローバル主要元受",
+    "metricType": "insurer",
+    "hq": "スイス・チューリッヒ（NY上場）",
+    "latestPeriod": "FY2025 / Q3 2026更新",
+    "accountingNote": "US GAAP（世界最大級の上場P&Cグループ）",
+    "irUrl": "https://investors.chubb.com/",
+    "aviationStance": "選別・高収益重視",
+    "aviationStanceTone": "positive",
+    "aviationScore": 82,
+    "highlight": "P&Cコンバインドレシオ85.7%（Q4は81.2%！）で史上最高記録を更新。引受規律の鬼として世界P&C市場のベンチマークに君臨。",
+    "kpis": {
+      "combinedRatio": 85.7,
+      "lossRatio": 57.6,
+      "expenseRatio": 28.1,
+      "crDeltaYoY": -0.9,
+      "revenueUsdBn": 54.84,
+      "revenueLocal": "連結NPW $54.84B (P&C $47.56B)",
+      "revenueGrowthPct": 6.6,
+      "netProfitLocal": "$10.31B (P&C引受利益 $6.53B)",
+      "roePct": 14.9,
+      "catImpactPts": 6.1,
+      "resilienceScore": 94
+    },
+    "history": [
+      { "year": "FY23", "cr": 86.5, "lossRatio": 58.1, "expenseRatio": 28.4, "revenueUsdBn": 47.4 },
+      { "year": "FY24", "cr": 86.6, "lossRatio": 58.3, "expenseRatio": 28.3, "revenueUsdBn": 51.5 },
+      { "year": "FY25", "cr": 85.7, "lossRatio": 57.6, "expenseRatio": 28.1, "revenueUsdBn": 54.8 }
+    ],
+    "natCatSummary": "通期Cat損失は$2.92B（前年$2.39Bから増加）にもかかわらず、圧倒的な基礎引受収益力と過年度準備金戻入（+$1.13B）でP&C CR 85.7%の過去最高水準を達成。",
+    "strengths": [
+      "業界トップクラスの事業費率（28.1%）と選別引受で、どんな市場環境でもCR 85%前後を維持",
+      "アジア生保事業（NPW $7.28B, +15.1%）が第2の成長ドライバーとして急拡大",
+      "Q3 2026もCR 84%台を維持し、ソフト化局面でもマージン防衛力が抜群"
+    ],
+    "weaknesses": [
+      "商業保険の料率競争激化に伴い、2026年Q3のP&C NPW成長率は+1.9%へ鈍化",
+      "北米大企業・自然災害エクスポージャーの絶対額が大きいためCat損失$2.9B規模を常に抱える"
+    ],
+    "strategicTakeaway": "「無理なトップラインは追わず、採算の合わない種目は即座に削る」Evan Greenberg CEOの鉄の規律が結実。航空部門（Chubb Aviation）でも一般航空・空港・メーカーリスクを厳選引受し、過度な値下げ競争には乗らない姿勢が鮮明。",
+    "growthEngines": [
+      "アジア太平洋の富裕層・生保チャネル (+15%)",
+      "ミドルマーケット商業P&C",
+      "純運用収益の積み上げ（年間$7B超ペース）"
+    ],
+    "aviationSpaceDetail": "北米・アジアのジェネラルアビエーション（ビジネスジェット）、空港施設賠償、中小型エアラインに強固な拠点。ロイズや大企業フリートの超低料率ダンピングとは距離を置き、収益性重視のラインサイズ運用を徹底。"
+  },
+  {
+    "id": "allianz",
+    "name": "Allianz",
+    "englishName": "Allianz SE",
+    "ticker": "ALV.DE",
+    "group": "global_direct",
+    "groupLabel": "グローバル主要元受",
+    "metricType": "insurer",
+    "hq": "ドイツ・ミュンヘン",
+    "latestPeriod": "FY2025 / 9M 2026更新",
+    "accountingNote": "IFRS 17 / 9（P&C・生保・PIMCO資産運用の3本柱）",
+    "irUrl": "https://www.allianz.com/en/investor_relations.html",
+    "aviationStance": "世界最大級リーダー",
+    "aviationStanceTone": "positive",
+    "aviationScore": 94,
+    "highlight": "連結営業利益€17.4Bで過去最高、P&C CRは92.2%へ改善。Allianz Commercial（旧AGCS）が世界の航空・宇宙元受の超巨艦。",
+    "kpis": {
+      "combinedRatio": 92.2,
+      "lossRatio": 64.8,
+      "expenseRatio": 27.4,
+      "crDeltaYoY": -1.0,
+      "revenueUsdBn": 93.7,
+      "revenueLocal": "P&C規模 €86.74B (連結 €187.6B)",
+      "revenueGrowthPct": 5.6,
+      "netProfitLocal": "連結営業利益 €17.4B (P&C €8.99B)",
+      "roePct": 17.5,
+      "catImpactPts": 3.4,
+      "resilienceScore": 92
+    },
+    "history": [
+      { "year": "FY23", "cr": 93.8, "lossRatio": 66.2, "expenseRatio": 27.6, "revenueUsdBn": 83.0 },
+      { "year": "FY24", "cr": 93.2, "lossRatio": 65.7, "expenseRatio": 27.5, "revenueUsdBn": 88.5 },
+      { "year": "FY25", "cr": 92.2, "lossRatio": 64.8, "expenseRatio": 27.4, "revenueUsdBn": 93.7 }
+    ],
+    "natCatSummary": "欧州・北米の自然災害をPIMCO等の多角化と再保険手配で吸収し、P&C単独で€8.99Bの営業利益。2026年H1も内部成長+5.6%・通期ガイダンス上方修正と死角なし。",
+    "strengths": [
+      "P&C（€86.7B）・Life/Health（€92.3B）・資産運用PIMCO/AllianzGI（運用資産€2.16兆）の完璧な三本柱",
+      "70カ国以上のグローバルネットワークと高いSolvency II比率で巨大リスクを単独リード可能",
+      "AIGからTravel事業を買収するなど、Allianz Partners（旅行・モビリティ）も年+21%成長"
+    ],
+    "weaknesses": [
+      "70カ国展開ゆえの規制対応コストと巨大組織の意思決定スピード",
+      "大企業スペシャルティ（Allianz Commercial）での航空・サイバー等大口損害の影響を受けやすい"
+    ],
+    "strategicTakeaway": "大企業向けAGCSと各国法人P&Cを「Allianz Commercial」として統合運用した成果が92.2%のCRと最高益に直結。航空保険市場では世界最大のキャパシティと技術審査力を持ち、エアライン・機体メーカー双方の主幹事ポジションを不動にしている。",
+    "growthEngines": [
+      "Allianz Commercial（大企業・スペシャルティ統合）",
+      "Allianz Partners（旅行・アシスタンス）",
+      "PIMCOの債券運用ネットインフロー（€139B）"
+    ],
+    "aviationSpaceDetail": "旧AGCS時代から続く航空宇宙保険の絶対的リーダーの1社。主要エアライン、Boeing/Airbusサプライチェーン、空港運営者、衛星プログラムまでフルカバー。2026年も大型フリートのリードシェアを握りつつ、インフレを織り込んだ条項・免責金額の厳格化を主導。"
+  },
+  {
+    "id": "axa-xl",
+    "name": "AXA / AXA XL",
+    "englishName": "AXA SA (Global P&C / AXA XL)",
+    "ticker": "CS.PA",
+    "group": "global_direct",
+    "groupLabel": "グローバル主要元受",
+    "metricType": "insurer",
+    "hq": "フランス・パリ（AXA XLはロンドン/NY等）",
+    "latestPeriod": "FY2025 / H1 2026更新",
+    "accountingNote": "IFRS 17（AXAグループP&C＋大企業スペシャルティAXA XL）",
+    "irUrl": "https://www.axa.com/en/investor",
+    "aviationStance": "航空宇宙・宇宙の雄",
+    "aviationStanceTone": "positive",
+    "aviationScore": 93,
+    "highlight": "グループP&C CR 93.8%、AXA XL再保険GWPは€2.6B(+8%)。米国賠償を絞り込み、航空・宇宙・再エネへ機動的に資本シフト。",
+    "kpis": {
+      "combinedRatio": 93.8,
+      "lossRatio": 65.2,
+      "expenseRatio": 28.6,
+      "crDeltaYoY": -0.7,
+      "revenueUsdBn": 102.3,
+      "revenueLocal": "総収益 €94.69B (AXA XL Re €2.6B)",
+      "revenueGrowthPct": 6.0,
+      "netProfitLocal": "営業利益率 11.0% / H1'26 XL利益 +4%",
+      "roePct": 15.2,
+      "catImpactPts": 3.8,
+      "resilienceScore": 87
+    },
+    "history": [
+      { "year": "FY23", "cr": 95.1, "lossRatio": 66.2, "expenseRatio": 28.9, "revenueUsdBn": 92.0 },
+      { "year": "FY24", "cr": 94.5, "lossRatio": 65.8, "expenseRatio": 28.7, "revenueUsdBn": 96.5 },
+      { "year": "FY25", "cr": 93.8, "lossRatio": 65.2, "expenseRatio": 28.6, "revenueUsdBn": 102.3 }
+    ],
+    "natCatSummary": "旧XL買収後の大改造（米国Casulatyの引受限度額縮小とアタッチメント引き上げ）が完了し、H1'26もAXA XL利益+4%と安定黒字軌道へ定着。",
+    "strengths": [
+      "AXA XLは宇宙（Space）と航空（Aviation）の国際的リーダーとして独自のリスク工学チームを保有",
+      "P&C商業保険・個人保険・欧州生保のバランスが良く、EPS 3年CAGR +28.7%の収益回復力",
+      "「Unlock the Future」戦略のもと、ソフト化局面でも利益率の高いスペシャルティへ即座に資本再配分"
+    ],
+    "weaknesses": [
+      "過去の米国大企業賠償（ソーシャルインフレ）の記憶から大型Casualtyは慎重姿勢を継続",
+      "スペース保険市場の小型衛星・メガコンステレーション化に伴う料率基盤の変化への適応が必要"
+    ],
+    "strategicTakeaway": "2018年のXL Group買収の苦難を完全に乗り越え、今やAXA XLは高収益のスペシャルティエンジンに変貌。特に宇宙保険では『New Space（小型衛星・軌道上リスク）』向け新商品開発の発信源となっており、業界のオピニオンリーダー。",
+    "growthEngines": [
+      "AXA XL スペシャルティ（航空・宇宙・マリン）",
+      "AXA XL Reinsurance（GWP +8%）",
+      "欧州・アジアの法人SME向けP&C"
+    ],
+    "aviationSpaceDetail": "衛星打ち上げ・軌道上保険（Space）では世界屈指のリード引受会社。小型衛星の過去データ不足や2025〜26年の大型衛星損害（SpainSat等）を踏まえ、パラメトリック型補償や新時代コンステレーション向けの引受モデル革新を主導している。"
+  },
+  {
+    "id": "aig",
+    "name": "AIG",
+    "englishName": "American International Group",
+    "ticker": "AIG",
+    "group": "global_direct",
+    "groupLabel": "グローバル主要元受",
+    "metricType": "insurer",
+    "hq": "米国・ニューヨーク",
+    "latestPeriod": "FY2025 / 2026年9月経営陣更新",
+    "accountingNote": "US GAAP（General Insurance部門ベース・Corebridge分離後）",
+    "irUrl": "https://www.aig.com/home/investor-relations",
+    "aviationStance": "再建完了・再成長",
+    "aviationStanceTone": "positive",
+    "aviationScore": 89,
+    "highlight": "GIコンバインドレシオ90.1%（FY24: 91.8%）へ復活し格付もAA-へ格上げ！2026年9月に新CUO Nancy Bewlay氏を迎え、攻めのフェーズへ。",
+    "kpis": {
+      "combinedRatio": 90.1,
+      "lossRatio": 59.4,
+      "expenseRatio": 30.7,
+      "crDeltaYoY": -1.7,
+      "revenueUsdBn": 23.7,
+      "revenueLocal": "GI NPW $23.7B (+2% comparable)",
+      "revenueGrowthPct": 2.0,
+      "netProfitLocal": "Core ROE 11.1% / Q4 APTI $1.6B (+26%)",
+      "roePct": 11.1,
+      "catImpactPts": 4.6,
+      "resilienceScore": 84
+    },
+    "history": [
+      { "year": "FY23", "cr": 93.4, "lossRatio": 61.9, "expenseRatio": 31.5, "revenueUsdBn": 23.8 },
+      { "year": "FY24", "cr": 91.8, "lossRatio": 60.7, "expenseRatio": 31.1, "revenueUsdBn": 23.9 },
+      { "year": "FY25", "cr": 90.1, "lossRatio": 59.4, "expenseRatio": 30.7, "revenueUsdBn": 23.7 }
+    ],
+    "natCatSummary": "再保険スキームの最適化とTravel事業売却（Zurichへ売却）により、P&C純粋体への純化が完了。通期AYCR（災害除く事故年度コンバインド）は88.3%と極めて安定。",
+    "strengths": [
+      "生保（Corebridge）と旅行保険を切り離し、純粋なグローバル商業P&Cキャリア（AA-格付）へ再生",
+      "AIG Aerospaceは歴史的に北米・世界の航空宇宙リスクで屈指の引受ノウハウとライセンス網を保有",
+      "2026年9月、実績あるNancy Bewlay氏を新CUOに据え、技術的引受の精度をさらに強化"
+    ],
+    "weaknesses": [
+      "再建優先のポートフォリオ整理でトップライン成長（+2%）は同業より控えめ",
+      "ロンドン航空UWの人材流出（一部がTMK等へ移籍）を新体制でどう補うかが注目点"
+    ],
+    "strategicTakeaway": "「かつての迷走していた巨人」は完全に過去のものとなり、CR 90.1%（Q4単独は88.8%）の堅実な優良商業損保へと生まれ変わった。次の一手は余剰資本を使ったAI引受基盤の刷新と、収益性あるスペシャリティ分野（航空・サイバー・E&S）の再拡大。",
+    "growthEngines": [
+      "North America Commercial（E&S・大企業）",
+      "Global Specialty（航空・エネルギー・海洋）",
+      "高水準の運用利回り（NII $3.8B）"
+    ],
+    "aviationSpaceDetail": "AIG Aerospaceとして世界のエアライン、ビジネスジェット、機体整備（MRO）、航空機部品メーカー向け保険で深い顧客基盤を持つ。近年は不採算アカウントを削ぎ落とし、優良フリートに集中する「規律あるカムバック」を実行中。"
+  },
+  {
+    "id": "munich-re",
+    "name": "Munich Re",
+    "englishName": "Munich Reinsurance Company",
+    "ticker": "MUV2.DE",
+    "group": "reinsurer",
+    "groupLabel": "欧州4大再保険",
+    "metricType": "insurer",
+    "hq": "ドイツ・ミュンヘン",
+    "latestPeriod": "FY2025 / 9M 2026上方修正済",
+    "accountingNote": "IFRS 17（P&C Re・GSI・L&H Re・ERGO）",
+    "irUrl": "https://www.munichre.com/en/company/investors.html",
+    "aviationStance": "最強資本で選別引受",
+    "aviationStanceTone": "positive",
+    "aviationScore": 91,
+    "highlight": "FY25純利益€6.1B超、さらに9M'26で€5.7Bを稼ぎ通期目標を€6.6Bへ上方修正！P&C Re CRは78%台の圧倒的収益力。",
+    "kpis": {
+      "combinedRatio": 78.5,
+      "lossRatio": 53.2,
+      "expenseRatio": 25.3,
+      "crDeltaYoY": -3.9,
+      "revenueUsdBn": 65.4,
+      "revenueLocal": "保険収益 約€60.5B",
+      "revenueGrowthPct": 4.8,
+      "netProfitLocal": "FY25 €6.1B+ → FY26目標 €6.6B",
+      "roePct": 18.2,
+      "catImpactPts": 6.2,
+      "resilienceScore": 96
+    },
+    "history": [
+      { "year": "FY23", "cr": 85.2, "lossRatio": 59.5, "expenseRatio": 25.7, "revenueUsdBn": 58.2 },
+      { "year": "FY24", "cr": 82.4, "lossRatio": 57.0, "expenseRatio": 25.4, "revenueUsdBn": 62.4 },
+      { "year": "FY25", "cr": 78.5, "lossRatio": 53.2, "expenseRatio": 25.3, "revenueUsdBn": 65.4 }
+    ],
+    "natCatSummary": "2025〜26年は欧州・北米の大規模災害が予算内に収まり、Q1'26 P&C Re CRは驚異の66.8%を記録。通期ガイダンスはP&C Re <80%、GSI（グローバルスペシャルティ）<90%。",
+    "strengths": [
+      "世界最大の再保険キャパシティと情報力、「Ambition 2030」で総還元性向80%超をコミット",
+      "P&C再保険だけでなくERGO（元受）・L&H再保険・GSI（航空/サイバー/宇宙含む）で収益が極めて安定",
+      "5年連続で利益目標を超過達成する計画精度と保守的な準備金水準"
+    ],
+    "weaknesses": [
+      "2027年1月更改でプロパティ・キャット再保険料率のソフト化（最大-10%観測）への対応力",
+      "航空・中東戦争リスク等の大型特殊災害が同時多発した際のボラティリティ"
+    ],
+    "strategicTakeaway": "再保険業界の「絶対的な基準（スタンダード）」。他社が料率下落に怯える中でも、Munich Reは「低ボラティリティのL&H再保険拡大」と「Global Specialty Insurance（GSI）での直・特種引受」で2030年までの高収益をロックしにかかっている。",
+    "growthEngines": [
+      "Global Specialty Insurance (GSI: CR<90%目標)",
+      "L&H（生命・医療）再保険の安定収益拡大",
+      "サイバー・脱炭素・宇宙等ニューリスク再保険"
+    ],
+    "aviationSpaceDetail": "再保険トリティ（特約）のトップリーダーに加え、GSI部門を通じて航空・宇宙・特殊エネルギーのリスクを直接・再保険の両面で引受。ロシア航空機リース訴訟の業界教訓を踏まえ、戦争（War）およびAVN52条項の契約構造整備を強く主導している。"
+  },
+  {
+    "id": "swiss-re",
+    "name": "Swiss Re",
+    "englishName": "Swiss Re Ltd",
+    "ticker": "SREN.SW",
+    "group": "reinsurer",
+    "groupLabel": "欧州4大再保険",
+    "metricType": "insurer",
+    "hq": "スイス・チューリッヒ",
+    "latestPeriod": "FY2025 / 2026年12月4日 2027年目標発表",
+    "accountingNote": "IFRS 17（2024年よりIFRS移行、USリーガル準備金強化完了）",
+    "irUrl": "https://www.swissre.com/investors.html",
+    "aviationStance": "規律徹底・Cat再挑戦",
+    "aviationStanceTone": "positive",
+    "aviationScore": 89,
+    "highlight": "P&C Re CR 79.4%・H1'26は76.7%へ急回復！12/4に2027年目標「純利益$4.2B超・CR<87%」を発表し完全復活を宣言。",
+    "kpis": {
+      "combinedRatio": 79.4,
+      "lossRatio": 54.0,
+      "expenseRatio": 25.4,
+      "crDeltaYoY": -6.6,
+      "revenueUsdBn": 45.8,
+      "revenueLocal": "保険収益 約$45.8B (P&C 1/1更改 $12.4B)",
+      "revenueGrowthPct": 4.1,
+      "netProfitLocal": "P&C Re $2.8B / CorpSo $988M / 2027目標 $4.2B+",
+      "roePct": 19.6,
+      "catImpactPts": 5.8,
+      "resilienceScore": 93
+    },
+    "history": [
+      { "year": "FY23", "cr": 90.8, "lossRatio": 64.9, "expenseRatio": 25.9, "revenueUsdBn": 43.2 },
+      { "year": "FY24", "cr": 86.0, "lossRatio": 60.3, "expenseRatio": 25.7, "revenueUsdBn": 44.0 },
+      { "year": "FY25", "cr": 79.4, "lossRatio": 54.0, "expenseRatio": 25.4, "revenueUsdBn": 45.8 }
+    ],
+    "natCatSummary": "1/1更改では名目料率+0.3%に対しロス想定+4.6%を厳格に見積もり実質-4.3%と極めて保守的。12/4時点では「競合環境は厳しいがNatCatエクスポージャーの選別拡大機会あり」とコメント。",
+    "strengths": [
+      "2024年に米国賠償責任の負の遺産を一掃したことで、2025〜26年は本来の引受パワーが爆発（ROE 19.6%）",
+      "Corporate Solutions（大企業元受）もCR 86.5%・純利益$988Mと、かつての不振部門から収益柱へ変貌",
+      "自社株買い＋高配当による積極的な株主還元と業界随一の自然災害モデリング力"
+    ],
+    "weaknesses": [
+      "2027年目標P&C Re CR「87%未満」と慎重なトーン（料率ソフト化の影響を織り込み）",
+      "長年のライバルMunich Reとの収益安定性・時価総額レースでの追走"
+    ],
+    "strategicTakeaway": "長年市場から「US Casualtyの準備金リスク」を懸念されてきたSwiss Reが、2025〜26年で完全にV字回復を果たした。Corporate Solutionsを通じた航空宇宙の直・再両面での存在感も大きく、資本余力を背景に2027年1月更改でも強気の選別勝負に出る。",
+    "growthEngines": [
+      "Corporate Solutions（CR 86.5%の好収益体質）",
+      "NatCat（自然災害）再保険の選別拡大",
+      "ライフ＆ヘルス再保険の安定成長"
+    ],
+    "aviationSpaceDetail": "Corporate Solutions（大企業元受）とP&C Re（航空・宇宙再保険）の二枚看板。ロイズ・チューリッヒ・シンガポールに航空・衛星引受拠点を構え、リスク工学に基づく精緻なプライシングで大手エアラインや商業宇宙ミッションを支援。"
+  },
+  {
+    "id": "hannover-re",
+    "name": "Hannover Re",
+    "englishName": "Hannover Rück SE",
+    "ticker": "HNR1.DE",
+    "group": "reinsurer",
+    "groupLabel": "欧州4大再保険",
+    "metricType": "insurer",
+    "hq": "ドイツ・ハノーファー",
+    "latestPeriod": "FY2025 / 9M 2026更新",
+    "accountingNote": "IFRS 17（業界最低水準の事業費率が最大の武器）",
+    "irUrl": "https://www.hannover-re.com/en/investor-relations",
+    "aviationStance": "低コスト・堅実型",
+    "aviationStanceTone": "positive",
+    "aviationScore": 84,
+    "highlight": "「史上最強のバランスシート」を宣言。FY25純利益€2.6B(+13.4%)、9M'26も+6.9%増で通期€2.7B超へ驀進中。",
+    "kpis": {
+      "combinedRatio": 84.8,
+      "lossRatio": 59.8,
+      "expenseRatio": 25.0,
+      "crDeltaYoY": -1.8,
+      "revenueUsdBn": 29.1,
+      "revenueLocal": "総保険収益 約€26.9B",
+      "revenueGrowthPct": 3.3,
+      "netProfitLocal": "FY25 €2.6B (+13.4%) / FY26目標 €2.7B+",
+      "roePct": 19.8,
+      "catImpactPts": 5.5,
+      "resilienceScore": 94
+    },
+    "history": [
+      { "year": "FY23", "cr": 94.0, "lossRatio": 68.8, "expenseRatio": 25.2, "revenueUsdBn": 26.5 },
+      { "year": "FY24", "cr": 86.6, "lossRatio": 61.5, "expenseRatio": 25.1, "revenueUsdBn": 28.2 },
+      { "year": "FY25", "cr": 84.8, "lossRatio": 59.8, "expenseRatio": 25.0, "revenueUsdBn": 29.1 }
+    ],
+    "natCatSummary": "2025年は良好な損害推移を活かしあえて準備金レジリエンス（IBNRバッファ）を大幅積増し。2026年の大型損害予算は€2.3Bだが9M時点で予算を下回り、CR目標<87%を余裕でクリア圏内。",
+    "strengths": [
+      "社員一人あたり収益・EBITが業界トップクラス。超低事業費率のスリム組織で価格競争に最も強い",
+      "好業績の年に隠れバッファ（準備金厚め）を積むため、将来の悪天候年でも利益が崩れにくい",
+      "資産運用利回り3.7%（9M'26実績・通期目標3.5%超）と高金利の恩恵を着実に享受"
+    ],
+    "weaknesses": [
+      "他3社に比べ元受（Primary）子会社の規模が小さく、基本は再保険専業モデル",
+      "P&C成長率は+3.3%と手堅く、急激なシェア拡大よりもマージン防衛を優先"
+    ],
+    "strategicTakeaway": "スローガンは『The somewhat different reinsurer（ちょっと違う再保険会社）』。派手な広告や巨大な元受網を持たず、徹底した低コストと強固なSolvency II比率、さらに好況時にバッファを積む職人芸で、長期トータルリターンは4大再保険で最強クラス。",
+    "growthEngines": [
+      "ストラクチャード再保険・キャピタルソリューション",
+      "アジア・北米の特約再保険（航空・マリン含む）",
+      "運用資産拡大に伴うインカムゲイン複利効果"
+    ],
+    "aviationSpaceDetail": "航空再保険・宇宙再保険分野の古参プレイヤーであり、特にロイズ・欧州元受会社の航空ポートフォリオを支えるプロポーショナル／XOL（超過損害額）再保険で高い信頼。低コスト構造により競争局面でも採算ラインを下回りにくい。"
+  },
+  {
+    "id": "scor",
+    "name": "SCOR",
+    "englishName": "SCOR SE",
+    "ticker": "SCR.PA",
+    "group": "reinsurer",
+    "groupLabel": "欧州4大再保険",
+    "metricType": "insurer",
+    "hq": "フランス・パリ",
+    "latestPeriod": "FY2025 / 2026年12月3日 ExCo刷新発表",
+    "accountingNote": "IFRS 17（P&C 82.3%へ回復、2027-29次期計画へ移行中）",
+    "irUrl": "https://www.scor.com/en/investors",
+    "aviationStance": "選択的成長（P&C+7.4%）",
+    "aviationStanceTone": "neutral",
+    "aviationScore": 79,
+    "highlight": "P&C CR 82.3%・P&C成長+7.4%と欧州4強でトップの伸び率！かんぽ生命との提携や12/3の経営陣刷新で次期3カ年計画へ。",
+    "kpis": {
+      "combinedRatio": 82.3,
+      "lossRatio": 56.5,
+      "expenseRatio": 25.8,
+      "crDeltaYoY": -4.1,
+      "revenueUsdBn": 21.6,
+      "revenueLocal": "保険収益 約€20.0B",
+      "revenueGrowthPct": 7.4,
+      "netProfitLocal": "FY25 €851M",
+      "roePct": 16.5,
+      "catImpactPts": 6.4,
+      "resilienceScore": 82
+    },
+    "history": [
+      { "year": "FY23", "cr": 85.0, "lossRatio": 59.0, "expenseRatio": 26.0, "revenueUsdBn": 19.3 },
+      { "year": "FY24", "cr": 86.4, "lossRatio": 60.5, "expenseRatio": 25.9, "revenueUsdBn": 20.1 },
+      { "year": "FY25", "cr": 82.3, "lossRatio": 56.5, "expenseRatio": 25.8, "revenueUsdBn": 21.6 }
+    ],
+    "natCatSummary": "P&C部門は大型Cat少と規律改善でCR 82.3%と非常に良好。一方、L&H（生命・健康）部門の前提見直し影響を経てバランスシートの安定化を優先中。",
+    "strengths": [
+      "P&C成長率+7.4%は4大再保険の中でトップの勢い（SCOR Business Solutionsの大企業特種領域が好調）",
+      "かんぽ生命との再保険パートナーシップ承認など、日本市場でも生保・損保両面で存在感",
+      "2026年12月発表の経営陣刷新により2027-2029年戦略計画の実行体制を整備"
+    ],
+    "weaknesses": [
+      "欧州他3社に比べ資本バッファの絶対規模とL&H部門の収益安定性で一段下の評価",
+      "航空・宇宙スペシャルティにおける大型損失吸収余力の見極め"
+    ],
+    "strategicTakeaway": "L&H部門の調整痛みを乗り越え、P&C再保険および大企業直・特約部門（SCOR Business Solutions）を成長ドライバーとして再点火。12/3の経営陣刷新は「2027-29年に向けた攻撃的かつ統制ある再出発」の合図。",
+    "growthEngines": [
+      "SCOR Business Solutions（航空・宇宙・エネルギー含む）",
+      "アジア・日本生保向け再保険提携（かんぽ等）",
+      "高収益P&Cスペシャリティポートフォリオ"
+    ],
+    "aviationSpaceDetail": "SCOR Business Solutionsおよび専門再保険チームが航空・宇宙ラインを引受。パリの強固な産業基盤を背景に欧州エアバス関連・宇宙インフラ（Arianespace等関連）でも歴史的ネットワークを持つ。"
+  },
+  {
+    "id": "lloyds-market",
+    "name": "Lloyd's 市場全体",
+    "englishName": "Lloyd's of London (Market Aggregate)",
+    "ticker": "LLOYDS",
+    "group": "lloyds",
+    "groupLabel": "ロイズ市場＆シンジケート",
+    "metricType": "insurer",
+    "hq": "英国・ロンドン（1 Lime Street）",
+    "latestPeriod": "FY2025 / H1 2026更新",
+    "accountingNote": "UK GAAP / Lloyd's集計ベース（100+シンジケート合算）",
+    "irUrl": "https://www.lloyds.com/about-lloyds/investor-relations/financial-results",
+    "aviationStance": "航空準備金積増・ソフト警戒",
+    "aviationStanceTone": "neutral",
+    "aviationScore": 98,
+    "highlight": "FY25総保険料£57.9B・利益£10.6B・CR 87.6%！ただしH1'26はCR 90.8%・基礎損害率+2.8ptでソフト市場の足音、航空はウクライナ関連で準備金強化。",
+    "kpis": {
+      "combinedRatio": 87.6,
+      "lossRatio": 53.2,
+      "expenseRatio": 34.4,
+      "crDeltaYoY": 0.7,
+      "revenueUsdBn": 74.7,
+      "revenueLocal": "FY25 GWP £57.9B (+4.2%) / H1'26 £34.7B",
+      "revenueGrowthPct": 4.2,
+      "netProfitLocal": "税前利益 £10.6B (+10.1%) / 運用益 £6.0B",
+      "roePct": 22.0,
+      "catImpactPts": 6.8,
+      "resilienceScore": 92
+    },
+    "history": [
+      { "year": "FY23", "cr": 84.0, "lossRatio": 49.7, "expenseRatio": 34.3, "revenueUsdBn": 66.5 },
+      { "year": "FY24", "cr": 86.9, "lossRatio": 52.5, "expenseRatio": 34.4, "revenueUsdBn": 71.7 },
+      { "year": "FY25", "cr": 87.6, "lossRatio": 53.2, "expenseRatio": 34.4, "revenueUsdBn": 74.7 }
+    ],
+    "natCatSummary": "AM Best 2026評価では「2025年は全種目で過年度準備金戻入があったが、航空（ウクライナ機判決/和解）と北米賠償のみ準備金積増し」。2026通期CR見通しは90-95%、中東紛争の海上/航空戦争リスクに警戒。",
+    "strengths": [
+      "中央ソルベンシー比率496%・総資本£49.8B・ROC 22%と歴史上最も強固な財務基盤",
+      "Marine/Aviation/Energy種目でGWP £5.9B（100超のシンジケートが価格形成を主導）",
+      "コンソーシアム引受GWPが2030年に£11B超へ拡大する構造（Howden Re予測）"
+    ],
+    "weaknesses": [
+      "H1'26基礎損害率（Attritional Loss Ratio）が前年48.3%→51.1%へ+2.8pt上昇、料率引き下げの影響が顕在化",
+      "事業費率（34.4%）の高さはデジタル化（Blueprint Two）途上における構造的課題"
+    ],
+    "strategicTakeaway": "2017〜2020年の赤字地獄から完全脱却し、2021〜25年累計引受利益£20.8Bの黄金期を謳歌中。しかし2026年に入り料率ソフト化による基礎損害率の上昇が始まり、ロイズ・パフォーマンス管理本部（PMD）が「2027年事業計画での規律維持」を強く締め付けている。",
+    "growthEngines": [
+      "コンソーシアム（協調引受）型ディストリビューション",
+      "サイバー・エネルギー転換・パラメータック保険",
+      "高水準の債券ポートフォリオ運用（5.6%リターン）"
+    ],
+    "aviationSpaceDetail": "世界の航空・宇宙保険の『プライシング発祥地（Price Setter）』。2025年6月の英国高等法院「ロシア航空機リース訴訟（2025 EWHC 1430）」の判決・和解を受け、2025年決算では航空ラインのみ過年度準備金を強化。2026年は直・再両面でWar条項の再設計とキャパ選別が進行。"
+  },
+  {
+    "id": "beazley",
+    "name": "Beazley (Syn 2623/623)",
+    "englishName": "Beazley plc",
+    "ticker": "BEZ.L",
+    "group": "lloyds",
+    "groupLabel": "ロイズ市場＆シンジケート",
+    "metricType": "insurer",
+    "hq": "英国・ロンドン",
+    "latestPeriod": "FY2025 / 2026年3月 Zurich買収合意",
+    "accountingNote": "IFRS 17（Zurichによる$10.9B現金買収、H2'26完了予定）",
+    "irUrl": "https://www.beazley.com/en-US/investors",
+    "aviationStance": "MAP悪化・Zurich傘下へ",
+    "aviationStanceTone": "cautious",
+    "aviationScore": 87,
+    "highlight": "2026年3月にZurichが約$10.9B（59.8%プレミアム）での買収に合意！一方MAP（海上・航空・政治リスク）部門CRは103.0%へ悪化。",
+    "kpis": {
+      "combinedRatio": 84.5,
+      "lossRatio": 52.8,
+      "expenseRatio": 31.7,
+      "crDeltaYoY": 5.5,
+      "revenueUsdBn": 6.25,
+      "revenueLocal": "IWP 約$6.25B (Lloyd's最大の賠償引受)",
+      "revenueGrowthPct": 3.5,
+      "netProfitLocal": "Zurich $10.9B買収評価 (P/TNAV 2.44x)",
+      "roePct": 20.1,
+      "catImpactPts": 4.9,
+      "resilienceScore": 89
+    },
+    "history": [
+      { "year": "FY23", "cr": 74.0, "lossRatio": 43.2, "expenseRatio": 30.8, "revenueUsdBn": 5.60 },
+      { "year": "FY24", "cr": 79.0, "lossRatio": 47.6, "expenseRatio": 31.4, "revenueUsdBn": 6.16 },
+      { "year": "FY25", "cr": 84.5, "lossRatio": 52.8, "expenseRatio": 31.7, "revenueUsdBn": 6.25 }
+    ],
+    "natCatSummary": "サイバーCRが12pt上昇し91.7%（料率-4.3%）、さらに航空を含むMAP部門が82.6%→103.0%へ悪化したものの、全社CRは84.5%水準と依然トップ級。",
+    "strengths": [
+      "サイバーとLloyd's Liability（Syn 2623で£761M・市場最大）における圧倒的ブランド力",
+      "Zurichの買収により、欧州大陸の巨大法人網×Beazleyの英国スペシャルティプラットフォームが融合",
+      "リスク調整後の規律が厳しく、不採算な料率下落局面ではトップラインを躊躇なく絞る"
+    ],
+    "weaknesses": [
+      "MAP（海上・航空・政治リスク）部門のCR 103.0%化（航空・政治リスク損害の重荷）",
+      "主力サイバー市場で数年にわたり料率低下（-4.3%）が続き限界採算へ接近"
+    ],
+    "strategicTakeaway": "2026年ロイズ界最大のニュース＝『ZurichによるBeazley $10.9B買収（英国拠点グローバル・スペシャルティ連合誕生）』。航空を含むMAP部門の103%割れという逆風がありつつも、その高度なスペシャルティUW能力とサイバー知見が超巨額プレミアムで買われた形。",
+    "growthEngines": [
+      "Zurich傘下でのグローバル・スペシャルティ拠点統合",
+      "E&S（米国余剰ライン）× サイバー新商品",
+      "Beazley Quantumコンソーシアム"
+    ],
+    "aviationSpaceDetail": "BeazleyのMAP（Marine, Aviation & Political Risks）部門に航空宇宙ポートフォリオが属する。直近のCR 103.0%への悪化は航空・政治リスクの損失イベントを映しており、今後のZurich統合下で引受再構築・規律強化が進む見通し。"
+  },
+  {
+    "id": "hiscox",
+    "name": "Hiscox (Syn 33)",
+    "englishName": "Hiscox Ltd",
+    "ticker": "HSX.L",
+    "group": "lloyds",
+    "groupLabel": "ロイズ市場＆シンジケート",
+    "metricType": "insurer",
+    "hq": "バミューダ / 英国・ロンドン",
+    "latestPeriod": "FY2025 / 9M 2026更新",
+    "accountingNote": "IFRS 17（Undiscounted CR基準・Retail＋London Market）",
+    "irUrl": "https://www.hiscoxgroup.com/investors",
+    "aviationStance": "宇宙・航空は選択的維持",
+    "aviationStanceTone": "neutral",
+    "aviationScore": 81,
+    "highlight": "Hiscox London MarketのICWPは$1.25B。デジタル中小企業Retailとロイズ大型種目（Syn 33）の絶妙な二刀流ポートフォリオ。",
+    "kpis": {
+      "combinedRatio": 89.2,
+      "lossRatio": 51.8,
+      "expenseRatio": 37.4,
+      "crDeltaYoY": 0.4,
+      "revenueUsdBn": 4.95,
+      "revenueLocal": "Group ICWP ~$4.95B (LM $1,249.6M)",
+      "revenueGrowthPct": 5.1,
+      "netProfitLocal": "安定黒字・Retailデジタル成長牽引",
+      "roePct": 17.8,
+      "catImpactPts": 5.2,
+      "resilienceScore": 86
+    },
+    "history": [
+      { "year": "FY23", "cr": 85.5, "lossRatio": 49.0, "expenseRatio": 36.5, "revenueUsdBn": 4.60 },
+      { "year": "FY24", "cr": 88.8, "lossRatio": 51.6, "expenseRatio": 37.2, "revenueUsdBn": 4.71 },
+      { "year": "FY25", "cr": 89.2, "lossRatio": 51.8, "expenseRatio": 37.4, "revenueUsdBn": 4.95 }
+    ],
+    "natCatSummary": "Re&ILS部門とLondon Marketの自然災害エクスポージャーをILS投資家資金の活用でうまく分散。9M'26も料率軟化を受けつつ全体ポートフォリオは堅調。",
+    "strengths": [
+      "中小企業・専門職向けデジタルRetail（米国/欧州/英国）が再保険・ロンドン市場の景気循環を平準化",
+      "Lloyd's Syndicate 33の長い歴史とスペース（衛星）・アート・テラー等ニッチ種目でのブランド",
+      "ZurichのBeazley買収により、ロンドン市場に残る独立系上場スペシャリティとしての希少性が上昇"
+    ],
+    "weaknesses": [
+      "Retail事業比重が大きいため、事業費率（37.4%）が純粋卸売り専業社より高め",
+      "2026年のプロパティ・再保険料率下落がLondon Market / Re部門の成長に逆風"
+    ],
+    "strategicTakeaway": "BeazleyがZurichに買収された後のロンドン市場で『次なるM&Aターゲット候補か、孤高のデジタル×ロイズ王者か』と注目される存在。Big-ticketな航空再保険だけでなく宇宙・防衛・サイバーのニッチ知見を強みに、サイクル下でも安定成長を描く。",
+    "growthEngines": [
+      "Hiscox USA / Europe デジタルSMEリテール",
+      "London Marketのスペシャルティ・ライン（宇宙・海事）",
+      "サードパーティ資本運用（Hiscox Re & ILS）"
+    ],
+    "aviationSpaceDetail": "Hiscox London Market（Syndicate 33）は衛星打ち上げ・軌道上（Space）保険市場における伝統的プレイヤーの一角。近年は商業衛星の大型損害続発を受けて極めて慎重なセレクションを行い、良好なリスクのみにラインサイズを限定。"
+  },
+  {
+    "id": "lancashire",
+    "name": "Lancashire (Syn 2010/3010)",
+    "englishName": "Lancashire Holdings Limited",
+    "ticker": "LRE.L",
+    "group": "lloyds",
+    "groupLabel": "ロイズ市場＆シンジケート",
+    "metricType": "insurer",
+    "hq": "バミューダ / ロンドン",
+    "latestPeriod": "FY2025 / 9M 2026更新",
+    "accountingNote": "IFRS 17（ハード・ソフトサイクルに合わせ柔軟に資本配分）",
+    "irUrl": "https://www.lancashiregroup.com/en/investors.html",
+    "aviationStance": "航空・エネルギー機動強化",
+    "aviationStanceTone": "positive",
+    "aviationScore": 86,
+    "highlight": "FY25再保険+8.1%成長($1.2B)、H1'26 CR 90.8%、9M'26収益$1.41Bで$182Mの特別配当を宣言！サイクルに最も機敏なキャピタル配分巧者。",
+    "kpis": {
+      "combinedRatio": 89.8,
+      "lossRatio": 57.5,
+      "expenseRatio": 32.3,
+      "crDeltaYoY": 0.7,
+      "revenueUsdBn": 2.18,
+      "revenueLocal": "GWP ~$2.18B (再保険 $1.2B +8.1%)",
+      "revenueGrowthPct": 6.4,
+      "netProfitLocal": "9M'26収益 $1.41B / 特別配当 $182M",
+      "roePct": 18.5,
+      "catImpactPts": 7.4,
+      "resilienceScore": 85
+    },
+    "history": [
+      { "year": "FY23", "cr": 82.6, "lossRatio": 50.8, "expenseRatio": 31.8, "revenueUsdBn": 1.93 },
+      { "year": "FY24", "cr": 89.1, "lossRatio": 57.0, "expenseRatio": 32.1, "revenueUsdBn": 2.05 },
+      { "year": "FY25", "cr": 89.8, "lossRatio": 57.5, "expenseRatio": 32.3, "revenueUsdBn": 2.18 }
+    ],
+    "natCatSummary": "9M'26はプレミアムが微減するほど規律を優先し、通期ROE「10%台後半（high-teens）」ガイダンスを維持。余剰資本は即座に特別配当（$0.75/株・計$182M）で株主に返却。",
+    "strengths": [
+      "ハード市場で一気にアクセルを踏み、ソフト化すれば即座に特別配当で資本を返す純粋なサイクル経営",
+      "米国プラットフォーム新設とロイズ（Syn 2010 / 3010）・バミューダの柔軟な3拠点体制",
+      "航空・エネルギー・海洋・テロなど「ハイリスク・ハイリターン種目」の少数精鋭引受力"
+    ],
+    "weaknesses": [
+      "自然災害や大型事故（エネルギー/航空）に対する感応度が巨大複合損保より高い",
+      "2026〜27年の再保険料率軟化局面ではトップライン成長の維持が難題"
+    ],
+    "strategicTakeaway": "保険オタクが一番好きな会社と言っても過言ではない『資本効率の申し子』。9M'26で料率低下が見えた瞬間に無理な引受を止め、稼いだ現金$182Mを特別配当として吐き出す潔さは、サイクルビジネスのお手本。",
+    "growthEngines": [
+      "新設Lancashire USプラットフォームのスペシャルティ",
+      "航空・エネルギー・マリン戦術的引受",
+      "再保険プロテクションの効率化"
+    ],
+    "aviationSpaceDetail": "Lancashireは航空・航空戦争（Aviation War）・サテライト領域の伝統的な大口キャパシティ提供者の一つ。2025〜26年も航空ラインのRPI（更改価格指数）を厳密に監視し、マージンが見合う契約のみに絞る機動的引受を実行。"
+  },
+  {
+    "id": "atrium",
+    "name": "Atrium (Syn 609)",
+    "englishName": "Atrium Underwriters Limited",
+    "ticker": "SYND609",
+    "group": "lloyds",
+    "groupLabel": "ロイズ市場＆シンジケート",
+    "metricType": "insurer",
+    "hq": "英国・ロンドン（Lloyd's）",
+    "latestPeriod": "FY2025 / 2026年スタンプ£947M",
+    "accountingNote": "Lloyd's Syndicate 609 決算ベース（Stone Point資本背景）",
+    "irUrl": "https://www.lloyds.com/about-lloyds/investor-relations/syndicate-reports-and-accounts",
+    "aviationStance": "航空・宇宙・戦争の名門",
+    "aviationStanceTone": "positive",
+    "aviationScore": 92,
+    "highlight": "キャパ£947Mを誇るロイズ屈指の老舗優等生（Syndicate 609）。航空・宇宙・戦争リスクで高い専門性を維持し2025〜26年も人員補強を継続。",
+    "kpis": {
+      "combinedRatio": 85.5,
+      "lossRatio": 51.0,
+      "expenseRatio": 34.5,
+      "crDeltaYoY": -1.2,
+      "revenueUsdBn": 1.22,
+      "revenueLocal": "2026 Stamp Capacity £947M",
+      "revenueGrowthPct": 5.8,
+      "netProfitLocal": "2023 YOA閉鎖利益＋2025安定黒字",
+      "roePct": 21.0,
+      "catImpactPts": 5.0,
+      "resilienceScore": 88
+    },
+    "history": [
+      { "year": "FY23", "cr": 83.2, "lossRatio": 49.1, "expenseRatio": 34.1, "revenueUsdBn": 1.09 },
+      { "year": "FY24", "cr": 86.7, "lossRatio": 52.3, "expenseRatio": 34.4, "revenueUsdBn": 1.15 },
+      { "year": "FY25", "cr": 85.5, "lossRatio": 51.0, "expenseRatio": 34.5, "revenueUsdBn": 1.22 }
+    ],
+    "natCatSummary": "ロイズの伝統的『Names（個人・法人引受会員）』からも長年絶大な信頼を受ける低ボラティリティ＆高利益率シンジケート。近年はサイバー・バインディングオーソリティ提携も拡大。",
+    "strengths": [
+      "ロイズ航空保険・宇宙保険・戦争リスクの「リード・アンダーライター」としての歴史的地位",
+      "短期の規模拡大より10年スパンでの引受黒字にこだわる超保守的アンダーライティング文化",
+      "Rob James氏の航空UWチーム招聘やBoost社との提携など、現代的リスクへの適応力も高い"
+    ],
+    "weaknesses": [
+      "単一シンジケート規模（£947M）のため超巨大リスクはコンソーシアムや再保険でカバー",
+      "ロイズ全体の人件費・コンプライアンスコスト上昇による事業費率圧力"
+    ],
+    "strategicTakeaway": "ロイズの『いぶし銀』的トップランナー。華々しいM&Aよりも、各分野（航空・宇宙・マリン・戦争）の最高峰UWに権限を委ねて着実にCR 85%前後を叩き出す。「Atriumがリードに立つなら追随する（Follow）」シンジケートが多いこと自体が最大の無形資産。",
+    "growthEngines": [
+      "航空（エアライン・一般航空・製品製造）UWチーム拡充",
+      "宇宙（Space）および非ダメージBI等の特殊リスク",
+      "優良デジタルMGA向けバインディング・パートナー提携"
+    ],
+    "aviationSpaceDetail": "ロイズの航空・宇宙ボックスの代表格。航空機体・賠償・Warのみならず、衛星・打ち上げリスクでも長年リーダー陣の一角を担う。2025〜26年にかけて航空アンダーライターを追加採用し、選別市場下での優良契約確保に動いている。"
+  },
+  {
+    "id": "airbus",
+    "name": "Airbus SE",
+    "englishName": "Airbus SE",
+    "ticker": "AIR.PA",
+    "group": "aerospace",
+    "groupLabel": "航空宇宙（機体・宇宙）",
+    "metricType": "aerospace",
+    "hq": "オランダ / フランス・トゥールーズ",
+    "latestPeriod": "FY2025 / 9M 2026更新",
+    "accountingNote": "IFRS（営業利益率は調整後EBIT Margin表示）",
+    "irUrl": "https://www.airbus.com/en/investors/financial-results",
+    "aviationStance": "納入数793機で圧倒的首位",
+    "aviationStanceTone": "positive",
+    "aviationScore": 96,
+    "highlight": "FY25売上€73.4B・調整後EBIT €7.1B（利益率9.7%）・納入793機で世界の空を席巻。2026年は870機納入計画で独走態勢。",
+    "kpis": {
+      "combinedRatio": null,
+      "operatingMarginPct": 9.7,
+      "lossRatio": null,
+      "expenseRatio": null,
+      "crDeltaYoY": 0.9,
+      "revenueUsdBn": 79.5,
+      "revenueLocal": "売上 €73.4B / 調整後EBIT €7.1B",
+      "revenueGrowthPct": 7.5,
+      "netProfitLocal": "商業機納入 793機 (2026目標 870機)",
+      "roePct": 21.4,
+      "catImpactPts": 2.0,
+      "resilienceScore": 91
+    },
+    "history": [
+      { "year": "FY23", "margin": 8.9, "revenueUsdBn": 70.8 },
+      { "year": "FY24", "margin": 8.8, "revenueUsdBn": 74.0 },
+      { "year": "FY25", "margin": 9.7, "revenueUsdBn": 79.5 }
+    ],
+    "natCatSummary": "エンジン（Pratt & Whitney GTF等）およびサプライチェーン部品供給遅延が最大のボトルネックだが、A320neoファミリーの圧倒的受注残により価格交渉力は極めて強い。",
+    "strengths": [
+      "A320neo / A321XLRが世界の単通路機市場を事実上リード、Boeingに対する納入・信頼優位",
+      "Defence & Space部門の事業構造改革が進み、H1'26も大幅増益を達成",
+      "潤沢なネットキャッシュと€52.6B規模の商業機売上基盤"
+    ],
+    "weaknesses": [
+      "エンジン・内装品サプライヤーのボトルネックによる生産レート引き上げの遅れリスク",
+      "衛星製造（OneSat等）の過去の赤字プロジェクトからの完全黒字定着"
+    ],
+    "strategicTakeaway": "世界の航空機体マーケットの覇者として、2026年の870機納入計画へ向け供給網の掌握に全力。航空保険会社にとっては「A321XLRなどの新型長距離単通路機の価値上昇（Hull Value増）」と「新型機整備部品の修理コスト高騰」という形でダイレクトに保険料率へ波及する存在。",
+    "growthEngines": [
+      "A320neo / A321XLRの生産レート引き上げ（月産75機体制へ）",
+      "A350ワイドボディ・貨物型の需要回復",
+      "Defence & Space部門（衛星・欧州防衛）の収益化"
+    ],
+    "aviationSpaceDetail": "機体製造PL（製造物責任）保険の巨大プログラムを抱えるほか、傘下のAirbus Defence and Spaceは欧州の主要衛星メーカーであり、SpainSat NG等の宇宙保険市場における被保険者・技術標準のど真ん中に位置する。"
+  },
+  {
+    "id": "boeing",
+    "name": "Boeing",
+    "englishName": "The Boeing Company",
+    "ticker": "BA",
+    "group": "aerospace",
+    "groupLabel": "航空宇宙（機体・宇宙）",
+    "metricType": "aerospace",
+    "hq": "米国・バージニア州アーリントン",
+    "latestPeriod": "FY2025 / H1 2026更新",
+    "accountingNote": "US GAAP（再生途上：納入回復と過去最高受注残$682B）",
+    "irUrl": "https://investors.boeing.com/",
+    "aviationStance": "回復加速・製造品質が焦点",
+    "aviationStanceTone": "cautious",
+    "aviationScore": 94,
+    "highlight": "FY25売上$89.5B・商業機納入600機と2018年以来の高水準へ回復！受注残は過去最高の$682B（6,100機超）だが収益黒字化が次の関門。",
+    "kpis": {
+      "combinedRatio": null,
+      "operatingMarginPct": -2.4,
+      "lossRatio": null,
+      "expenseRatio": null,
+      "crDeltaYoY": 4.2,
+      "revenueUsdBn": 89.5,
+      "revenueLocal": "売上 $89.5B / 受注残 $682B (6,100機超)",
+      "revenueGrowthPct": 19.5,
+      "netProfitLocal": "商業機納入 600機 (2018年以来最多)",
+      "roePct": -8.5,
+      "catImpactPts": 5.0,
+      "resilienceScore": 68
+    },
+    "history": [
+      { "year": "FY23", "margin": -1.0, "revenueUsdBn": 77.8 },
+      { "year": "FY24", "margin": -6.6, "revenueUsdBn": 74.9 },
+      { "year": "FY25", "margin": -2.4, "revenueUsdBn": 89.5 }
+    ],
+    "natCatSummary": "FAAによる737 MAX増産上限監視と防衛固定価格契約の損失処理が重荷だったが、2025年は600機納入まで急回復しH1'26にかけて赤字幅を大きく縮小。",
+    "strengths": [
+      "過去最高$682B（約100兆円規模）の受注残と787/777Xのワイドボディ需要が長期キャッシュを約束",
+      "Kelly Ortberg新CEO体制での安全・品質文化の立て直しとスピリット・エアロシステムズ統合",
+      "防衛・宇宙・グローバルサービス（BGS）の高収益メンテナンス事業"
+    ],
+    "weaknesses": [
+      "737 MAX・777X認証および防衛固定契約・Starliner宇宙船の追加コスト懸念",
+      "高い負債水準とフリーキャッシュフローの完全プラス転換への時間"
+    ],
+    "strategicTakeaway": "『需要は無限（受注残$682B）、課題は100%工場の品質とキャッシュ創出』。航空保険（製造物責任PL）にとっては依然として最も厳格な審査対象だが、納入が600機まで戻ったことは世界のエアライン・サプライチェーンの健全化にとって最大の朗報。",
+    "growthEngines": [
+      "737 MAX / 787の安定増産とB777X型式証明",
+      "Boeing Global Services（高利益率アフターマーケット）",
+      "Spirit AeroSystems統合による品質一元管理"
+    ],
+    "aviationSpaceDetail": "世界のエアラインフリートの約半数を占める機体メーカーであり、Boeingの製造物責任保険（Aerospace Products Liability）の更改条件は航空宇宙保険市場全体のベンチマーク。Starliner等宇宙部門の動向も宇宙保険関係者の注視対象。"
+  },
+  {
+    "id": "ana",
+    "name": "ANAホールディングス",
+    "englishName": "ANA Holdings Inc.",
+    "ticker": "9202.T",
+    "group": "aerospace",
+    "groupLabel": "航空宇宙（エアライン）",
+    "metricType": "aerospace",
+    "hq": "日本・東京",
+    "latestPeriod": "FY2025 (2026年3月期)",
+    "accountingNote": "日本基準（売上規模日本一・国際線＆Peach＆貨物）",
+    "irUrl": "https://www.ana.co.jp/group/investors/",
+    "aviationStance": "フリート拡大・規模首位",
+    "aviationStanceTone": "positive",
+    "aviationScore": 83,
+    "highlight": "FY25売上¥2兆5,392億で過去最高更新、営業利益¥2,174億（利益率8.6%）。インバウンド＋貨物（NCA統合含む）で攻勢。",
+    "kpis": {
+      "combinedRatio": null,
+      "operatingMarginPct": 8.6,
+      "lossRatio": null,
+      "expenseRatio": null,
+      "crDeltaYoY": -0.5,
+      "revenueUsdBn": 16.6,
+      "revenueLocal": "売上 ¥2兆5,392億 / 営業利益 ¥2,174億",
+      "revenueGrowthPct": 12.2,
+      "netProfitLocal": "純利益 ¥1,690億",
+      "roePct": 14.8,
+      "catImpactPts": 2.5,
+      "resilienceScore": 84
+    },
+    "history": [
+      { "year": "FY23", "margin": 10.1, "revenueUsdBn": 13.8 },
+      { "year": "FY24", "margin": 8.7, "revenueUsdBn": 14.8 },
+      { "year": "FY25", "margin": 8.6, "revenueUsdBn": 16.6 }
+    ],
+    "natCatSummary": "為替（円安）と機材整備・人件費インフレがコスト押し上げ要因だが、国際線旅客単価と訪日需要が吸収。機体価格上昇に伴いフリート保険付保額（Agreed Value）も上昇傾向。",
+    "strengths": [
+      "国内航空売上トップ（¥2.54兆）の圧倒的ネットワークとスターアライアンス国際線",
+      "Peach（LCC）・AirJapanのマルチブランドと日本貨物航空（NCA）統合による貨物シナジー",
+      "羽田国際線発着枠の優位性"
+    ],
+    "weaknesses": [
+      "JAL（10.8%）に比べると営業利益率（8.6%）の差と整備・人件費コストの重さ",
+      "Boeing/Airbus新造機の納入遅延による機材繰り調整"
+    ],
+    "strategicTakeaway": "日本のエアラインの中で『規模と路線網の拡大』を最も積極的に追う戦略。貨物事業強化とインバウンド増は航空機運航回数・機体価値（Hull Value）を押し上げ、日本の航空保険マーケットにおける最重要バイヤーの地位をさらに強固にしている。",
+    "growthEngines": [
+      "アジア・北米国際線の高単価需要取り込み",
+      "日本貨物航空（NCA）統合後のグローバル貨物網",
+      "非航空（マイル・商社・空港サービス）拡大"
+    ],
+    "aviationSpaceDetail": "日本の航空機体・賠償保険（Airline Hull & Liability）における最大級の契約者（フリート約240機超規模）。毎年秋〜冬のロンドン・東京市場における航空保険更改では、ANAとJALの更改結果がアジア太平洋地域の料率トレンドを占う重要指標となる。"
+  },
+  {
+    "id": "jal",
+    "name": "日本航空 (JAL)",
+    "englishName": "Japan Airlines Co., Ltd.",
+    "ticker": "9201.T",
+    "group": "aerospace",
+    "groupLabel": "航空宇宙（エアライン）",
+    "metricType": "aerospace",
+    "hq": "日本・東京",
+    "latestPeriod": "FY2025 (2026年3月期)",
+    "accountingNote": "IFRS（EBIT基準・利益率10.8%の高収益経営）",
+    "irUrl": "https://www.jal.com/ja/investor/",
+    "aviationStance": "高収益・非航空＆保険参入",
+    "aviationStanceTone": "positive",
+    "aviationScore": 84,
+    "highlight": "売上¥2兆125億ながらEBITは¥2,180億（利益率10.8%！）とANAを上回る高収益を達成。さらに『保険事業』等の非航空領域を拡張中。",
+    "kpis": {
+      "combinedRatio": null,
+      "operatingMarginPct": 10.8,
+      "lossRatio": null,
+      "expenseRatio": null,
+      "crDeltaYoY": 1.1,
+      "revenueUsdBn": 13.2,
+      "revenueLocal": "売上 ¥2兆125億 / EBIT ¥2,180億",
+      "revenueGrowthPct": 11.4,
+      "netProfitLocal": "純利益 ¥1,376億",
+      "roePct": 14.2,
+      "catImpactPts": 2.2,
+      "resilienceScore": 86
+    },
+    "history": [
+      { "year": "FY23", "margin": 8.8, "revenueUsdBn": 11.1 },
+      { "year": "FY24", "margin": 9.7, "revenueUsdBn": 12.1 },
+      { "year": "FY25", "margin": 10.8, "revenueUsdBn": 13.2 }
+    ],
+    "natCatSummary": "国際線とZIPAIRの好調に加え、A350-1000等の最新鋭省燃費機材への更新でコスト効率を向上。強固な自己資本で株主還元も拡大。",
+    "strengths": [
+      "EBITマージン10.8%と日系エアライン随一の高収益体質（破綻再生後の徹底した採算管理DNA）",
+      "ZIPAIR（中長距離LCC）の成功とA350-1000旗艦機の競争力",
+      "マイル・ライフ・保険事業（JAL少額短期保険等）の非航空収益ピラー育成"
+    ],
+    "weaknesses": [
+      "国際線・国内線の総席数規模ではANAグループに一歩譲る",
+      "新造機（A350/737 MAX）納入スケジュールと機材更新投資の負担"
+    ],
+    "strategicTakeaway": "『売上規模のANA、利益率と株主還元のJAL』という明確な対比。特筆すべきはIR資料にも明記された非航空領域（マイル・金融・保険ビジネス）への積極展開であり、単なるエアラインの枠を超えたライフスタイル×モビリティ経済圏へ進化している。",
+    "growthEngines": [
+      "A350-1000による欧米高単価ビジネスクラス拡大",
+      "ZIPAIR / Spring JapanのLCCインバウンド",
+      "マイル・金融・保険など非航空事業の利益貢献"
+    ],
+    "aviationSpaceDetail": "A350など最新複合材機体の運航比率が高く、機体保険（Hull）では最新鋭機の高額修理コスト・部品供給リードタイムへのリスク管理が鍵。同時に自ら旅行・キャンセル保険等の顧客向け保険事業を手掛ける点もユニーク。"
+  }
+]
