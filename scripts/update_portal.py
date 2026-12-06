@@ -96,11 +96,25 @@ FEEDS = [
         "limit": 3,
     },
     {
-        "name": "Google News (Aerospace Earnings)",
-        "url": "https://news.google.com/rss/search?q=(Boeing+OR+Airbus+OR+ANA+OR+JAL)+(earnings+OR+deliveries+OR+profit+OR+backlog)&hl=en-US&gl=US&ceid=US:en",
+        "name": "Google News (Aerospace & Airline Earnings)",
+        "url": "https://news.google.com/rss/search?q=(Boeing+OR+Airbus+OR+ANA+OR+JAL+OR+Delta+OR+United+OR+Lufthansa+OR+Emirates+OR+%22Singapore+Airlines%22)+(earnings+OR+deliveries+OR+profit+OR+backlog+OR+fleet)&hl=en-US&gl=US&ceid=US:en",
         "default_cat": "oem_space",
         "lang": "en",
+        "limit": 4,
+    },
+    {
+        "name": "Google News (JP Airlines)",
+        "url": "https://news.google.com/rss/search?q=%E3%82%BD%E3%83%A9%E3%82%B7%E3%83%89%E3%82%A8%E3%82%A2+OR+%E3%82%A8%E3%82%A2%E3%83%89%E3%82%A5+OR+%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9E%E3%83%BC%E3%82%AF+OR+%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC+OR+%E3%83%AA%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%8A%E3%83%AB%E3%83%97%E3%83%A9%E3%82%B9%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%B9+%E6%B1%BA%E7%AE%97+OR+%E8%B7%AF%E7%B7%9A&hl=ja&gl=JP&ceid=JP:ja",
+        "default_cat": "airlines",
+        "lang": "ja",
         "limit": 3,
+    },
+    {
+        "name": "Google News (Aviation & Space Incidents)",
+        "url": "https://news.google.com/rss/search?q=(%22NTSB%22+OR+%22AAIB%22+OR+crash+OR+%22hull+loss%22+OR+%22emergency+landing%22)+(aircraft+OR+jet+OR+Boeing+OR+Airbus+OR+satellite)&hl=en-US&gl=US&ceid=US:en",
+        "default_cat": "accidents",
+        "lang": "en",
+        "limit": 4,
     },
     {
         "name": "Google News (Reinsurance / Lloyd's)",
@@ -132,6 +146,16 @@ COMPANY_PATTERNS = {
     "boeing": [r"\bboeing\b", r"\b737\b", r"\b787\b", r"\b777x\b"],
     "ana": [r"\bana\s+holdings\b", r"\ball\s+nippon\b", r"全日空", r"anaホールディングス"],
     "jal": [r"\bjal\b", r"japan\s*airlines", r"日本航空"],
+    "skymark": [r"\bskymark\b", r"スカイマーク"],
+    "solaseed": [r"\bsolaseed\b", r"ソラシドエア", r"ソラシド", r"リージョナルプラスウイングス", r"regionalplus"],
+    "airdo": [r"\bair\s*do\b", r"\bairdo\b", r"エアドゥ", r"エア・ドゥ", r"リージョナルプラスウイングス", r"regionalplus"],
+    "starflyer": [r"\bstarflyer\b", r"star\s*flyer", r"スターフライヤー"],
+    "delta": [r"delta\s*air\s*lines", r"\bdelta\b", r"デルタ航空"],
+    "united": [r"united\s*airlines", r"united\s*air\s*lines", r"ユナイテッド航空"],
+    "lufthansa": [r"\blufthansa\b", r"ルフトハンザ"],
+    "af-klm": [r"air\s*france[\-\s]*klm", r"\bklm\b", r"エールフランス"],
+    "sia": [r"singapore\s*airlines", r"シンガポール航空"],
+    "emirates": [r"\bemirates\b", r"エミレーツ"],
 }
 
 COMPANY_DISPLAY = {
@@ -155,6 +179,16 @@ COMPANY_DISPLAY = {
     "boeing": "Boeing",
     "ana": "ANA",
     "jal": "JAL",
+    "skymark": "スカイマーク",
+    "solaseed": "ソラシドエア",
+    "airdo": "AIRDO",
+    "starflyer": "スターフライヤー",
+    "delta": "Delta Air Lines",
+    "united": "United Airlines",
+    "lufthansa": "Lufthansa Group",
+    "af-klm": "Air France-KLM",
+    "sia": "Singapore Airlines",
+    "emirates": "Emirates",
 }
 
 
@@ -487,20 +521,174 @@ def main() -> int:
     merged_updates = (new_flashes + existing_updates)[:16]
     UPDATES_PATH.write_text(json.dumps(merged_updates, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    # Auto-append newly discovered accidents into data/incidents.json
+    incidents_path = NEWS_PATH.parent / "incidents.json"
+    existing_incidents = json.loads(incidents_path.read_text(encoding="utf-8")) if incidents_path.exists() else []
+    existing_inc_urls = {x.get("url", "") for x in existing_incidents if x.get("url")}
+    new_incidents = []
+    for art in new_articles:
+        if art.get("category") != "accidents":
+            continue
+        url = art.get("url", "")
+        if not url or url in existing_inc_urls:
+            continue
+        existing_inc_urls.add(url)
+        orig_title = art.get("titleOriginal") or art.get("titleEn") or art.get("title") or ""
+        title_ja = art.get("titleJa") or orig_title
+        summary_lines = art.get("summaryLines") or []
+        blob = f"{orig_title} {title_ja} {' '.join(summary_lines)}"
+        blob_lower = blob.lower()
+        is_space = bool(re.search(r"satellite|launch|rocket|orbit|衛星|ロケット", blob_lower))
+        if re.search(r"fatal|killed|dead|death|死亡|犠牲", blob_lower):
+            sev, sev_lbl = "fatal", "死亡・重大事故"
+        elif is_space:
+            sev, sev_lbl = "space_loss", "衛星・打上げ損害"
+        elif re.search(r"hull loss|written off|destroyed|total loss|全損", blob_lower):
+            sev, sev_lbl = "hull_loss", "機体全損"
+        else:
+            sev, sev_lbl = "incident", "重大インシデント"
+        reg_m = re.search(r"\b(N[0-9]{1,5}[A-Z]{0,2}|JA[0-9]{3,4}[A-Z]{0,2}|VT-[A-Z]{3}|EI-[A-Z]{3}|G-[A-Z]{4}|F-[A-Z]{4}|D-[A-Z]{4}|VH-[A-Z]{3})\b", blob)
+        model_m = re.search(
+            r"(Boeing\s*7[0-9]{2}(?:-[0-9A-Z]+)?|B7[0-9]{2}|Airbus\s*A3[0-9]{2}(?:-[0-9A-Z]+)?|A3[0-9]{2}|CRJ-?[0-9]{3}|MD-?[0-9]{2}|ATR\s*[0-9]{2}|Embraer\s*E[0-9]{3}|Falcon\s*9|Ariane\s*[56]|Vega-C|H3)",
+            blob,
+            re.IGNORECASE,
+        )
+        cids = art.get("companyIds") or []
+        is_jp_cov = bool(re.search(r"[\u3040-\u30ff\u4e00-\u9faf]{4,}", orig_title)) or any(
+            d in art.get("source", "").lower() for d in ("nhk", "nikkei", "kyodo", "jiji", "asahi", "yomiuri")
+        )
+        cleaned_lines = [re.sub(r"^【[^】]+】", "", s) for s in summary_lines if s]
+        new_incidents.append(
+            {
+                "id": "inc-" + art["id"],
+                "date": art.get("date", ""),
+                "severity": sev,
+                "severityLabel": sev_lbl,
+                "domain": "space" if is_space else "aviation",
+                "impact": int(art.get("impact", 3)),
+                "pinned": False,
+                "title": title_ja[:96],
+                "operator": COMPANY_DISPLAY.get(cids[0], "要確認 (報道参照)") if cids else "要確認 (自動抽出)",
+                "aircraftModel": model_m.group(1) if model_m else ("衛星・打上げ機 (報道参照)" if is_space else "報道参照 (機種確認中)"),
+                "registration": reg_m.group(1) if reg_m else "調査・公表待ち",
+                "location": "報道ソース参照 (自動収集)",
+                "fatalities": 0,
+                "injuries": 0,
+                "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+                "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+                "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+                "japanCoverageStatus": "major_jp" if is_jp_cov else "unreported_jp",
+                "japanCoverageLabel": "日本メディア報道あり" if is_jp_cov else "海外報道中心 (国内報道未確認)",
+                "japanCoverageDetail": (
+                    "国内ニュースソースまたは日本語RSSにて報道を確認。"
+                    if is_jp_cov
+                    else "海外の航空・保険メディア / 調査関連フィードより自動抽出。"
+                ),
+                "summary": cleaned_lines[0] if cleaned_lines else title_ja,
+                "detailedReport": cleaned_lines + ([f"原題: {orig_title}"] if orig_title else []),
+                "insuranceImpactAnalysis": (
+                    cleaned_lines[2] if len(cleaned_lines) > 2 else "航空・宇宙保険マーケットおよび再保険レイヤーへの影響は詳細確認中。"
+                ),
+                "companyIds": cids,
+                "source": art.get("source", ""),
+                "url": url,
+            }
+        )
+
+    merged_incidents = new_incidents + existing_incidents
+    pinned_inc = [x for x in merged_incidents if x.get("pinned")]
+    unpinned_inc = [x for x in merged_incidents if not x.get("pinned")]
+    unpinned_inc.sort(key=lambda x: x.get("date", ""), reverse=True)
+    final_incidents = pinned_inc + unpinned_inc[: max(0, 24 - len(pinned_inc))]
+    final_incidents.sort(key=lambda x: (x.get("date", ""), 1 if x.get("pinned") else 0), reverse=True)
+    incidents_path.write_text(json.dumps(final_incidents, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Auto-append newly discovered people moves into data/people_moves.json
+    people_path = NEWS_PATH.parent / "people_moves.json"
+    existing_people = json.loads(people_path.read_text(encoding="utf-8")) if people_path.exists() else []
+    existing_ppl_urls = {x.get("url", "") for x in existing_people if x.get("url")}
+    new_people = []
+    for art in new_articles:
+        if art.get("category") != "people":
+            continue
+        url = art.get("url", "")
+        if not url or url in existing_ppl_urls:
+            continue
+        existing_ppl_urls.add(url)
+        orig_title = art.get("titleOriginal") or art.get("titleEn") or art.get("title") or ""
+        title_ja = art.get("titleJa") or orig_title
+        summary_lines = art.get("summaryLines") or []
+        blob = f"{orig_title} {title_ja}"
+        blob_lower = blob.lower()
+        if re.search(r"promot|elevat|昇格", blob_lower):
+            mtype, mlbl = "promotion", "昇格・新役職"
+        elif re.search(r"launch|open|establish|設立|新設", blob_lower):
+            mtype, mlbl = "launch", "新設・立上げ"
+        elif re.search(r"reorg|restructur|再編", blob_lower):
+            mtype, mlbl = "reorg", "組織再編・人事"
+        else:
+            mtype, mlbl = "hire", "新規採用・移籍"
+        if re.search(r"broker|marsh|willis|gallagher|aon|acrisure|ブローカー", blob_lower):
+            dom, dlbl = "broker", "ブローカー"
+        elif re.search(r"underwrit|cuo|syndicate|hull|space|引受", blob_lower):
+            dom, dlbl = "underwriting", "引受 (UW)"
+        elif re.search(r"airline|airbus|boeing|aerospace|航空", blob_lower):
+            dom, dlbl = "aerospace", "航空宇宙産業"
+        else:
+            dom, dlbl = "executive", "経営・役員"
+        name_m = re.search(r"\b([A-Z][a-z]+\s+[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]+)?)\b", orig_title)
+        person_name = name_m.group(1) if name_m and name_m.group(1) not in {"Air France", "New York", "Hong Kong", "Singapore Airlines"} else title_ja[:34]
+        cids = art.get("companyIds") or []
+        cleaned_lines = [re.sub(r"^【[^】]+】", "", s) for s in summary_lines if s]
+        new_people.append(
+            {
+                "id": "ppl-" + art["id"],
+                "date": art.get("date", ""),
+                "personName": person_name,
+                "moveType": mtype,
+                "moveTypeLabel": mlbl,
+                "domain": dom,
+                "domainLabel": dlbl,
+                "location": "Tokyo / Japan" if re.search(r"[\u3040-\u30ff\u4e00-\u9faf]{4,}", orig_title) else "London / Global",
+                "fromOrg": "前職・元所属 (報道参照)",
+                "fromRole": "要詳細確認",
+                "toOrg": COMPANY_DISPLAY.get(cids[0], art.get("source", "保険・航空宇宙関連機関")) if cids else "保険・航空宇宙業界 (報道参照)",
+                "toRole": title_ja[:64],
+                "significance": " / ".join(cleaned_lines[:2]) if cleaned_lines else title_ja,
+                "companyIds": cids,
+                "source": art.get("source", ""),
+                "url": url,
+                "pinned": False,
+            }
+        )
+
+    merged_people = new_people + existing_people
+    pinned_ppl = [x for x in merged_people if x.get("pinned")]
+    unpinned_ppl = [x for x in merged_people if not x.get("pinned")]
+    unpinned_ppl.sort(key=lambda x: x.get("date", ""), reverse=True)
+    final_people = pinned_ppl + unpinned_ppl[: max(0, 24 - len(pinned_ppl))]
+    final_people.sort(key=lambda x: (x.get("date", ""), 1 if x.get("pinned") else 0), reverse=True)
+    people_path.write_text(json.dumps(final_people, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     # Update Market Pulse metadata
     pulse = json.loads(PULSE_PATH.read_text(encoding="utf-8")) if PULSE_PATH.exists() else {}
     now_jst = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
+    companies_path = NEWS_PATH.parent / "companies.json"
+    companies_count = len(json.loads(companies_path.read_text(encoding="utf-8"))) if companies_path.exists() else 30
     pulse["lastUpdatedJst"] = now_jst.strftime("%Y-%m-%d %H:%M JST")
     pulse["nextRunJst"] = "毎日 06:00 JST (GitHub Actions 自動更新)"
     pulse["automationMode"] = "Gemini 2.5 + RSS Auto-Ingest" if gemini_map else "RSS Auto-Ingest + JP Auto-Brief"
     pulse["totalArticles"] = len(final_news)
+    pulse["totalIncidents"] = len(final_incidents)
+    pulse["totalPeopleMoves"] = len(final_people)
+    pulse["totalCompanies"] = companies_count
     pulse["autoFetchedCount"] = sum(1 for a in final_news if str(a.get("id", "")).startswith("auto-"))
     pulse["feedStats"] = feed_stats
     PULSE_PATH.write_text(json.dumps(pulse, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print(
         f"Updated portal: +{len(new_articles)} new articles "
-        f"(total={len(final_news)}, new_ir_flashes={len(new_flashes)}), "
+        f"(total={len(final_news)}, incidents={len(final_incidents)}, people={len(final_people)}, new_ir_flashes={len(new_flashes)}), "
         f"timestamp={pulse['lastUpdatedJst']}"
     )
     return 0

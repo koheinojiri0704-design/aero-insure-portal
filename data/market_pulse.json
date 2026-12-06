@@ -1,5 +1,5 @@
 {
-  "lastUpdatedJst": "2026-12-06 07:47 JST",
+  "lastUpdatedJst": "2026-12-06 09:01 JST",
   "nextRunJst": "毎日 06:00 JST (GitHub Actions 自動更新)",
   "automationMode": "RSS Auto-Ingest + JP Auto-Brief",
   "metrics": [
@@ -33,7 +33,7 @@
     }
   ],
   "totalArticles": 44,
-  "autoFetchedCount": 30,
+  "autoFetchedCount": 32,
   "feedStats": [
     {
       "name": "Reinsurance News",
@@ -67,8 +67,8 @@
     },
     {
       "name": "Google News (Aviation/Space Insurance)",
-      "status": "ok",
-      "fetched": 4
+      "status": "error: HTTPError",
+      "fetched": 0
     },
     {
       "name": "Google News (Aviation People Moves)",
@@ -81,14 +81,27 @@
       "fetched": 3
     },
     {
-      "name": "Google News (Aerospace Earnings)",
+      "name": "Google News (Aerospace & Airline Earnings)",
+      "status": "ok",
+      "fetched": 4
+    },
+    {
+      "name": "Google News (JP Airlines)",
       "status": "ok",
       "fetched": 3
+    },
+    {
+      "name": "Google News (Aviation & Space Incidents)",
+      "status": "error: HTTPError",
+      "fetched": 0
     },
     {
       "name": "Google News (Reinsurance / Lloyd's)",
       "status": "ok",
       "fetched": 4
     }
-  ]
+  ],
+  "totalIncidents": 9,
+  "totalPeopleMoves": 10,
+  "totalCompanies": 30
 }

@@ -1,12 +1,5 @@
 window.AeroCharts = (() => {
-  const SERIES_COLORS = ['#0D7377', '#1D4ED8', '#D97706', '#B91C1C'];
-  const GROUP_COLORS = {
-    domestic: '#1D4ED8',
-    global_direct: '#0C2D48',
-    reinsurer: '#0D7377',
-    lloyds: '#D97706',
-    aerospace: '#047857'
-  };
+  const FALLBACK_COLORS = ['#0D7377', '#1D4ED8', '#D97706', '#B91C1C'];
 
   function esc(str) {
     return String(str ?? '')
@@ -16,10 +9,30 @@ window.AeroCharts = (() => {
       .replace(/"/g, '&quot;');
   }
 
+  function isDarkTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark';
+  }
+
+  function getBrandColor(company, idx = 0) {
+    if (!company) return FALLBACK_COLORS[idx % FALLBACK_COLORS.length];
+    if (isDarkTheme()) {
+      return company.brandColorDark || company.brandColor || FALLBACK_COLORS[idx % FALLBACK_COLORS.length];
+    }
+    return company.brandColor || FALLBACK_COLORS[idx % FALLBACK_COLORS.length];
+  }
+
+  function getExpenseContrastColor(brandHex) {
+    const low = String(brandHex || '').toLowerCase();
+    if (['#1e293b', '#94a3b8', '#27272a', '#a1a1aa'].includes(low)) {
+      return '#D97706';
+    }
+    return isDarkTheme() ? '#64748B' : '#94A3B8';
+  }
+
   function shortLabel(name) {
     return String(name || '')
-      .replace(/\s*\(.*?\)/g, '')
-      .replace('ホールディングス', 'HD')
+      .replace(/\s*[（(].*?[）)]/g, '')
+      .replace('ホールディングス', '')
       .replace('日本航空', 'JAL')
       .replace(' 市場全体', '')
       .replace('HD', '')
@@ -29,6 +42,7 @@ window.AeroCharts = (() => {
   function renderCompanyHistorySvg(company) {
     const hist = company.history || [];
     if (!hist.length) return '<p class="muted-text">履歴データなし</p>';
+    const brand = getBrandColor(company);
 
     if (company.metricType === 'aerospace') {
       const w = 360;
@@ -37,7 +51,7 @@ window.AeroCharts = (() => {
       const innerW = w - pad.left - pad.right;
       const innerH = h - pad.top - pad.bottom;
       const vals = hist.map((d) => Number(d.margin || 0));
-      const minV = Math.min(-8, Math.floor(Math.min(...vals) - 2));
+      const minV = Math.min(-4, Math.floor(Math.min(...vals) - 2));
       const maxV = Math.max(14, Math.ceil(Math.max(...vals) + 2));
       const yScale = (v) => pad.top + ((maxV - v) / (maxV - minV)) * innerH;
       const zeroY = yScale(0);
@@ -52,10 +66,10 @@ window.AeroCharts = (() => {
         const yVal = yScale(val);
         const topY = val >= 0 ? yVal : zeroY;
         const barH = Math.max(2, Math.abs(yVal - zeroY));
-        const fill = val >= 0 ? '#0D7377' : '#B91C1C';
+        const fill = val >= 0 ? brand : (isDarkTheme() ? '#F87171' : '#B91C1C');
         const labelY = val >= 0 ? topY - 6 : topY + barH + 14;
         bars += `
-          <rect x="${x.toFixed(1)}" y="${topY.toFixed(1)}" width="${barW}" height="${barH.toFixed(1)}" rx="5" fill="${fill}" opacity="0.9"></rect>
+          <rect x="${x.toFixed(1)}" y="${topY.toFixed(1)}" width="${barW}" height="${barH.toFixed(1)}" rx="5" fill="${fill}" opacity="0.92"></rect>
           <text x="${cx.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">${val.toFixed(1)}%</text>
           <text x="${cx.toFixed(1)}" y="${h - 10}" text-anchor="middle" font-size="11.5" fill="var(--text-muted)">${esc(d.year)}</text>
         `;
@@ -72,6 +86,7 @@ window.AeroCharts = (() => {
       `;
     }
 
+    const expFill = getExpenseContrastColor(brand);
     const w = 360;
     const h = 225;
     const pad = { top: 30, right: 20, bottom: 34, left: 42 };
@@ -99,7 +114,6 @@ window.AeroCharts = (() => {
       const lossH = Math.max(2, yBase - yLossTop);
       const expH = Math.max(2, yLossTop - yCr);
 
-      // Avoid crossing the 100% dashed line: place label safely above 100% line if close, or with solid pill halo
       let labelY = yCr - 8;
       let tickLine = '';
       if (Math.abs(labelY - y100) < 11) {
@@ -108,8 +122,8 @@ window.AeroCharts = (() => {
       }
 
       bars += `
-        <rect x="${x.toFixed(1)}" y="${yLossTop.toFixed(1)}" width="${barW}" height="${lossH.toFixed(1)}" fill="#0D7377" rx="2"></rect>
-        <rect x="${x.toFixed(1)}" y="${yCr.toFixed(1)}" width="${barW}" height="${expH.toFixed(1)}" fill="#D97706" rx="2"></rect>
+        <rect x="${x.toFixed(1)}" y="${yLossTop.toFixed(1)}" width="${barW}" height="${lossH.toFixed(1)}" fill="${brand}" rx="2"></rect>
+        <rect x="${x.toFixed(1)}" y="${yCr.toFixed(1)}" width="${barW}" height="${expH.toFixed(1)}" fill="${expFill}" rx="2"></rect>
         ${tickLine}
         <rect x="${(cx - 22).toFixed(1)}" y="${(labelY - 11).toFixed(1)}" width="44" height="15" rx="4" fill="var(--bg-card)" opacity="0.94"></rect>
         <text x="${cx.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor">${cr.toFixed(1)}%</text>
@@ -128,8 +142,8 @@ window.AeroCharts = (() => {
         ${bars}
       </svg>
       <div style="display:flex;justify-content:center;gap:14px;font-size:11px;margin-top:4px;color:var(--text-muted);">
-        <span><span style="display:inline-block;width:9px;height:9px;background:#0D7377;border-radius:2px;margin-right:4px;"></span>損害率 (Loss)</span>
-        <span><span style="display:inline-block;width:9px;height:9px;background:#D97706;border-radius:2px;margin-right:4px;"></span>事業費率 (Expense)</span>
+        <span><span style="display:inline-block;width:9px;height:9px;background:${brand};border-radius:2px;margin-right:4px;"></span>損害率 (Loss)</span>
+        <span><span style="display:inline-block;width:9px;height:9px;background:${expFill};border-radius:2px;margin-right:4px;"></span>事業費率 (Expense)</span>
       </div>
     `;
   }
@@ -137,12 +151,13 @@ window.AeroCharts = (() => {
   function renderCompanyRevenueSvg(company) {
     const hist = company.history || [];
     if (!hist.length) return '';
+    const brand = getBrandColor(company);
     const w = 360;
     const h = 225;
     const pad = { top: 30, right: 20, bottom: 34, left: 46 };
     const innerW = w - pad.left - pad.right;
     const innerH = h - pad.top - pad.bottom;
-    const maxV = Math.max(1, ...hist.map((d) => Number(d.revenueUsdBn || 0))) * 1.18;
+    const maxV = Math.max(0.5, ...hist.map((d) => Number(d.revenueUsdBn || 0))) * 1.18;
     const yScale = (v) => pad.top + ((maxV - v) / maxV) * innerH;
     const yBase = yScale(0);
     const barW = 48;
@@ -155,18 +170,20 @@ window.AeroCharts = (() => {
       const x = cx - barW / 2;
       const y = yScale(val);
       const bh = Math.max(2, yBase - y);
+      const valStr = val < 2 ? `$${val.toFixed(2)}B` : `$${val.toFixed(1)}B`;
       bars += `
-        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW}" height="${bh.toFixed(1)}" rx="5" fill="#1D4ED8" opacity="0.88"></rect>
-        <text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor">$${val.toFixed(1)}B</text>
+        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW}" height="${bh.toFixed(1)}" rx="5" fill="${brand}" opacity="0.9"></rect>
+        <text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor">${valStr}</text>
         <text x="${cx.toFixed(1)}" y="${h - 10}" text-anchor="middle" font-size="11.5" fill="var(--text-muted)">${esc(d.year)}</text>
       `;
     });
 
+    const midLabel = maxV < 2 ? `$${(maxV * 0.5).toFixed(2)}B` : `$${(maxV * 0.5).toFixed(0)}B`;
     return `
       <svg viewBox="0 0 ${w} ${h}" width="100%" style="max-width:${w}px;display:block;margin:0 auto;" role="img" aria-label="事業規模USD換算推移">
         <line x1="${pad.left}" y1="${yBase.toFixed(1)}" x2="${w - pad.right}" y2="${yBase.toFixed(1)}" stroke="var(--border-strong)" />
         <line x1="${pad.left}" y1="${yScale(maxV * 0.5).toFixed(1)}" x2="${w - pad.right}" y2="${yScale(maxV * 0.5).toFixed(1)}" stroke="var(--border-color)" stroke-dasharray="2 3" />
-        <text x="${pad.left - 6}" y="${(yScale(maxV * 0.5) + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--text-muted)">$${(maxV * 0.5).toFixed(0)}B</text>
+        <text x="${pad.left - 6}" y="${(yScale(maxV * 0.5) + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--text-muted)">${midLabel}</text>
         ${bars}
       </svg>
     `;
@@ -177,9 +194,9 @@ window.AeroCharts = (() => {
     const allInsurers = companies.every((c) => c.metricType === 'insurer');
     const allAero = companies.every((c) => c.metricType === 'aerospace');
 
-    const w = 540;
+    const w = 550;
     const h = 256;
-    const pad = { top: 26, right: 64, bottom: 34, left: 48 };
+    const pad = { top: 26, right: 76, bottom: 34, left: 48 };
     const innerW = w - pad.left - pad.right;
     const innerH = h - pad.top - pad.bottom;
 
@@ -195,7 +212,7 @@ window.AeroCharts = (() => {
       getter = (d) => Number(d.cr || 0);
     } else if (allAero) {
       const vals = companies.flatMap((c) => (c.history || []).map((d) => Number(d.margin || 0)));
-      minV = Math.floor(Math.min(...vals, -4) - 2);
+      minV = Math.floor(Math.min(...vals, -3) - 2);
       maxV = Math.ceil(Math.max(...vals, 12) + 2);
       refVal = 0;
       refLabel = '0% 損益分岐';
@@ -231,7 +248,7 @@ window.AeroCharts = (() => {
     const refY = yScale(refVal);
     grid += `
       <line x1="${pad.left}" y1="${refY.toFixed(1)}" x2="${w - pad.right}" y2="${refY.toFixed(1)}" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="5 3" />
-      <text x="${w - pad.right}" y="${(refY - 5).toFixed(1)}" text-anchor="end" font-size="10.5" font-weight="700" fill="#B91C1C">${refLabel}</text>
+      <text x="${pad.left + 6}" y="${(refY - 5).toFixed(1)}" text-anchor="start" font-size="10.5" font-weight="700" fill="#B91C1C">${refLabel}</text>
     `;
 
     let xLabels = '';
@@ -242,9 +259,13 @@ window.AeroCharts = (() => {
     let paths = '';
     let legend = '';
     const endLabels = [];
+    const usedColors = new Set();
 
     companies.forEach((c, idx) => {
-      const color = SERIES_COLORS[idx % SERIES_COLORS.length];
+      const color = getBrandColor(c, idx);
+      const isDash = usedColors.has(color);
+      usedColors.add(color);
+
       const pts = (c.history || []).map((d, i) => ({
         x: xScale(i),
         y: yScale(getter(d, c)),
@@ -252,9 +273,9 @@ window.AeroCharts = (() => {
       }));
       if (!pts.length) return;
       const dAttr = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
-      paths += `<path d="${dAttr}" fill="none" stroke="${color}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />`;
+      paths += `<path d="${dAttr}" fill="none" stroke="${color}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" ${isDash ? 'stroke-dasharray="6 3"' : ''} />`;
       pts.forEach((p, i) => {
-        paths += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" fill="${color}" stroke="var(--bg-card)" stroke-width="1.5" />`;
+        paths += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.3" fill="${color}" stroke="var(--bg-card)" stroke-width="1.5" />`;
         if (i === pts.length - 1) {
           endLabels.push({
             x: p.x,
@@ -267,24 +288,23 @@ window.AeroCharts = (() => {
       });
       legend += `
         <span style="display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;">
-          <span style="width:10px;height:10px;border-radius:3px;background:${color};display:inline-block;"></span>
+          <span style="width:12px;height:4px;border-radius:2px;background:${color};display:inline-block;"></span>
           ${esc(c.name)}
         </span>
       `;
     });
 
-    // Collision-avoidance on right-hand end labels (minimum 14px vertical separation)
     endLabels.sort((a, b) => a.y - b.y);
     for (let i = 1; i < endLabels.length; i++) {
-      if (endLabels[i].y - endLabels[i - 1].y < 14) {
-        endLabels[i].y = endLabels[i - 1].y + 14;
+      if (endLabels[i].y - endLabels[i - 1].y < 15) {
+        endLabels[i].y = endLabels[i - 1].y + 15;
       }
     }
     const maxLabelY = h - pad.bottom;
     for (let i = endLabels.length - 1; i >= 0; i--) {
       if (endLabels[i].y > maxLabelY) endLabels[i].y = maxLabelY;
-      if (i > 0 && endLabels[i].y - endLabels[i - 1].y < 14) {
-        endLabels[i - 1].y = endLabels[i].y - 14;
+      if (i > 0 && endLabels[i].y - endLabels[i - 1].y < 15) {
+        endLabels[i - 1].y = endLabels[i].y - 15;
       }
     }
 
@@ -306,28 +326,31 @@ window.AeroCharts = (() => {
   function renderCompareBreakdownSvg(companies) {
     if (!companies.length) return '';
     const insurers = companies.filter((c) => c.metricType === 'insurer');
-    const w = 540;
+    const w = 564;
     const rowH = 44;
 
     if (insurers.length === companies.length) {
-      const pad = { top: 20, right: 56, bottom: 28, left: 132 };
+      const pad = { top: 20, right: 56, bottom: 28, left: 146 };
       const h = pad.top + pad.bottom + companies.length * rowH;
       const innerW = w - pad.left - pad.right;
       const maxX = 112;
       const xScale = (v) => pad.left + (v / maxX) * innerW;
       const x100 = xScale(100);
+      const neutralExp = isDarkTheme() ? '#475569' : '#94A3B8';
       let rows = '';
       companies.forEach((c, i) => {
         const y = pad.top + i * rowH + 8;
         const loss = Number(c.kpis.lossRatio || 0);
         const exp = Number(c.kpis.expenseRatio || 0);
         const cr = Number(c.kpis.combinedRatio || loss + exp);
+        const brand = getBrandColor(c, i);
+        const expColor = getExpenseContrastColor(brand);
         const wLoss = Math.max(2, xScale(loss) - pad.left);
         const wExp = Math.max(2, xScale(loss + exp) - xScale(loss));
         rows += `
           <text x="${pad.left - 8}" y="${y + 15}" text-anchor="end" font-size="11.5" font-weight="700" fill="currentColor">${esc(shortLabel(c.name))}</text>
-          <rect x="${pad.left}" y="${y}" width="${wLoss.toFixed(1)}" height="22" rx="3" fill="#0D7377" />
-          <rect x="${(pad.left + wLoss).toFixed(1)}" y="${y}" width="${wExp.toFixed(1)}" height="22" rx="3" fill="#D97706" />
+          <rect x="${pad.left}" y="${y}" width="${wLoss.toFixed(1)}" height="22" rx="3" fill="${brand}" />
+          <rect x="${(pad.left + wLoss).toFixed(1)}" y="${y}" width="${wExp.toFixed(1)}" height="22" rx="3" fill="${expColor}" />
           <text x="${(pad.left + wLoss + wExp + 6).toFixed(1)}" y="${y + 15}" font-size="11.5" font-weight="800" fill="currentColor">${cr.toFixed(1)}%</text>
         `;
       });
@@ -338,28 +361,28 @@ window.AeroCharts = (() => {
           ${rows}
         </svg>
         <div style="display:flex;gap:14px;font-size:11px;color:var(--text-muted);margin-top:4px;">
-          <span><span style="display:inline-block;width:9px;height:9px;background:#0D7377;border-radius:2px;margin-right:4px;"></span>損害率 (Loss Ratio)</span>
-          <span><span style="display:inline-block;width:9px;height:9px;background:#D97706;border-radius:2px;margin-right:4px;"></span>事業費率 (Expense Ratio)</span>
+          <span>■ 各社ブランドカラー = 損害率 (Loss Ratio)</span>
+          <span><span style="display:inline-block;width:9px;height:9px;background:${neutralExp};border-radius:2px;margin-right:4px;"></span>事業費率 (Expense Ratio)</span>
         </div>
       `;
     }
 
-    // Aerospace or mixed: reserve pad.right = 132 so "$89.5B (+19.5%)" never clips!
-    const pad = { top: 20, right: 132, bottom: 24, left: 120 };
+    const pad = { top: 20, right: 128, bottom: 24, left: 146 };
     const h = pad.top + pad.bottom + companies.length * rowH;
     const innerW = w - pad.left - pad.right;
-    const maxRev = Math.max(10, ...companies.map((c) => Number(c.kpis.revenueUsdBn || 0))) * 1.08;
+    const maxRev = Math.max(0.5, ...companies.map((c) => Number(c.kpis.revenueUsdBn || 0))) * 1.08;
     const xScale = (v) => pad.left + (v / maxRev) * innerW;
     let rows = '';
     companies.forEach((c, i) => {
       const y = pad.top + i * rowH + 8;
       const rev = Number(c.kpis.revenueUsdBn || 0);
-      const bw = Math.max(4, xScale(rev) - pad.left);
-      const color = SERIES_COLORS[i % SERIES_COLORS.length];
+      const bw = Math.max(6, xScale(rev) - pad.left);
+      const color = getBrandColor(c, i);
+      const revStr = rev < 2 ? `$${rev.toFixed(2)}B` : `$${rev.toFixed(1)}B`;
       rows += `
         <text x="${pad.left - 8}" y="${y + 15}" text-anchor="end" font-size="11.5" font-weight="700" fill="currentColor">${esc(shortLabel(c.name))}</text>
-        <rect x="${pad.left}" y="${y}" width="${bw.toFixed(1)}" height="22" rx="4" fill="${color}" opacity="0.9" />
-        <text x="${(pad.left + bw + 8).toFixed(1)}" y="${y + 15}" font-size="11.5" font-weight="800" fill="currentColor">$${rev.toFixed(1)}B (${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%)</text>
+        <rect x="${pad.left}" y="${y}" width="${bw.toFixed(1)}" height="22" rx="4" fill="${color}" opacity="0.92" />
+        <text x="${(pad.left + bw + 8).toFixed(1)}" y="${y + 15}" font-size="11.5" font-weight="800" fill="currentColor">${revStr} (${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%)</text>
       `;
     });
     return `
@@ -373,10 +396,10 @@ window.AeroCharts = (() => {
     if (!companies.length) return '';
     const w = 540;
     const h = 232;
-    const pad = { top: 26, right: 20, bottom: 42, left: 46 };
+    const pad = { top: 26, right: 20, bottom: 42, left: 48 };
     const innerW = w - pad.left - pad.right;
     const innerH = h - pad.top - pad.bottom;
-    const maxV = Math.max(5, ...companies.map((c) => Number(c.kpis.revenueUsdBn || 0))) * 1.18;
+    const maxV = Math.max(0.5, ...companies.map((c) => Number(c.kpis.revenueUsdBn || 0))) * 1.18;
     const yScale = (v) => pad.top + ((maxV - v) / maxV) * innerH;
     const yBase = yScale(0);
     const step = innerW / companies.length;
@@ -388,22 +411,24 @@ window.AeroCharts = (() => {
       const cx = pad.left + step * idx + step / 2;
       const x = cx - barW / 2;
       const y = yScale(rev);
-      const bh = Math.max(3, yBase - y);
-      const color = SERIES_COLORS[idx % SERIES_COLORS.length];
+      const bh = Math.max(4, yBase - y);
+      const color = getBrandColor(c, idx);
       const lbl = shortLabel(c.name);
+      const valStr = rev < 2 ? `$${rev.toFixed(2)}B` : `$${rev.toFixed(1)}B`;
       bars += `
-        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="5" fill="${color}" opacity="0.9"></rect>
-        <text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor">$${rev.toFixed(1)}B</text>
+        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="5" fill="${color}" opacity="0.92"></rect>
+        <text x="${cx.toFixed(1)}" y="${(y - 7).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="currentColor">${valStr}</text>
         <text x="${cx.toFixed(1)}" y="${h - 14}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text-muted)">${esc(lbl)}</text>
       `;
     });
 
+    const midLabel = maxV < 2 ? `$${(maxV * 0.5).toFixed(2)}B` : `$${(maxV * 0.5).toFixed(0)}B`;
     return `
       <svg viewBox="0 0 ${w} ${h}" width="100%" style="min-width:320px;display:block;" role="img" aria-label="USD換算事業規模比較">
         <line x1="${pad.left}" y1="${yBase.toFixed(1)}" x2="${w - pad.right}" y2="${yBase.toFixed(1)}" stroke="var(--border-strong)" />
         <text x="${pad.left - 6}" y="${yBase + 4}" text-anchor="end" font-size="10" fill="var(--text-muted)">$0B</text>
         <line x1="${pad.left}" y1="${yScale(maxV * 0.5).toFixed(1)}" x2="${w - pad.right}" y2="${yScale(maxV * 0.5).toFixed(1)}" stroke="var(--border-color)" stroke-dasharray="2 3" />
-        <text x="${pad.left - 6}" y="${(yScale(maxV * 0.5) + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--text-muted)">$${(maxV * 0.5).toFixed(0)}B</text>
+        <text x="${pad.left - 6}" y="${(yScale(maxV * 0.5) + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--text-muted)">${midLabel}</text>
         ${bars}
       </svg>
     `;
@@ -459,12 +484,11 @@ window.AeroCharts = (() => {
         c,
         cx: xScale(cr),
         cy: yScale(g),
-        r: Math.max(9, Math.min(25, 6 + Math.sqrt(Number(c.kpis.revenueUsdBn || 5)) * 2.0)),
+        r: Math.max(8, Math.min(19, 5.5 + Math.sqrt(Number(c.kpis.revenueUsdBn || 5)) * 1.65)),
         label: shortLabel(c.name)
       };
     });
 
-    // Place labels greedily using 8 candidate anchors around each bubble to avoid collisions
     const placedBoxes = nodes.map((n) => ({
       x1: n.cx - n.r,
       y1: n.cy - n.r,
@@ -481,10 +505,8 @@ window.AeroCharts = (() => {
     }
 
     const labelNodes = [];
-    // Sort highest/largest first
     [...nodes].sort((a, b) => b.r - a.r).forEach((n) => {
       const textW = Math.max(36, n.label.length * 7.2);
-      const textH = 14;
       const candidates = [
         { x: n.cx, y: n.cy - n.r - 6, anchor: 'middle', leader: false },
         { x: n.cx, y: n.cy + n.r + 14, anchor: 'middle', leader: false },
@@ -529,14 +551,14 @@ window.AeroCharts = (() => {
     });
 
     let bubbles = '';
-    nodes.forEach((n) => {
-      const color = GROUP_COLORS[n.c.group] || '#0D7377';
+    nodes.forEach((n, idx) => {
+      const color = getBrandColor(n.c, idx);
       const isSelected = n.c.id === selectedId;
       const stroke = isSelected ? '#F59E0B' : '#FFFFFF';
       const sw = isSelected ? 3.2 : 1.6;
       bubbles += `
         <g class="map-bubble" data-bubble-id="${esc(n.c.id)}" style="cursor:pointer;">
-          <circle cx="${n.cx.toFixed(1)}" cy="${n.cy.toFixed(1)}" r="${n.r.toFixed(1)}" fill="${color}" fill-opacity="0.82" stroke="${stroke}" stroke-width="${sw}" />
+          <circle cx="${n.cx.toFixed(1)}" cy="${n.cy.toFixed(1)}" r="${n.r.toFixed(1)}" fill="${color}" fill-opacity="0.86" stroke="${stroke}" stroke-width="${sw}" />
         </g>
       `;
     });
@@ -570,7 +592,7 @@ window.AeroCharts = (() => {
 
         <rect x="12" y="34" width="142" height="156" rx="10" fill="var(--bg-elevated)" stroke="#047857" stroke-width="2" />
         <text x="83" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#047857">1. 航空・宇宙事業者</text>
-        <text x="83" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">ANA / JAL</text>
+        <text x="83" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">ANA / JAL / Delta / SIA</text>
         <text x="83" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Airbus / Boeing</text>
         <text x="83" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">SpaceX / 衛星事業者</text>
         <text x="83" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">機体(Hull)・賠償(PL)</text>
@@ -582,7 +604,7 @@ window.AeroCharts = (() => {
         <rect x="184" y="34" width="128" height="156" rx="10" fill="var(--bg-elevated)" stroke="#1D4ED8" stroke-width="2" />
         <text x="248" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#1D4ED8">2. ブローカー</text>
         <text x="248" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Marsh / WTW</text>
-        <text x="248" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Gallagher / Aon</text>
+        <text x="248" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Gallagher / Acrisure</text>
         <text x="248" y="132" text-anchor="middle" font-size="10" fill="var(--text-muted)">世界中のキャパ調達</text>
         <text x="248" y="148" text-anchor="middle" font-size="10" fill="var(--text-muted)">スリップ設計・料率交渉</text>
         <text x="248" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">GA料率 -5〜6%誘導</text>
@@ -621,14 +643,14 @@ window.AeroCharts = (() => {
 
         <rect x="12" y="208" width="758" height="64" rx="8" fill="var(--bg-subtle)" stroke="var(--border-color)" />
         <text x="26" y="231" font-size="11.5" font-weight="800" fill="var(--navy)">2026〜2027 マーケットの力学：</text>
-        <text x="206" y="231" font-size="11" fill="var(--text-secondary)">① ロシア航空機リース訴訟（英国高等法院判決）後の再編・War条項厳格化</text>
-        <text x="26" y="253" font-size="11" fill="var(--text-secondary)">② 再保険の過剰利益（CR 70-80%台）が2027年1月更改でソフト化圧力へ波及 vs 修理インフレ＆宇宙大型損失（SpainSat等）が下支え</text>
+        <text x="206" y="231" font-size="11" fill="var(--text-secondary)">① Air India AI171($475-609M)やSpainSat NG II($400M)等の大型損害が再保険料率の極端な軟化を抑制</text>
+        <text x="26" y="253" font-size="11" fill="var(--text-secondary)">② ロシア航空機リース判決後のWar条項厳格化 ＆ Marsh/Gallagher/Acrisure等ブローカー間の人材争奪戦が加速</text>
       </svg>
     `;
   }
 
   return {
-    SERIES_COLORS,
+    getBrandColor,
     renderCompanyHistorySvg,
     renderCompanyRevenueSvg,
     renderCompareCrTrendSvg,
