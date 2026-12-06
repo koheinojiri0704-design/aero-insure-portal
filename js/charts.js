@@ -200,7 +200,7 @@ window.AeroCharts = (() => {
     const innerW = w - pad.left - pad.right;
     const innerH = h - pad.top - pad.bottom;
 
-    const years = ['FY23', 'FY24', 'FY25'];
+    const years = ['2023年度', '2024年度', '2025年度'];
     let minV, maxV, refVal, refLabel, getter;
 
     if (allInsurers) {
@@ -225,7 +225,7 @@ window.AeroCharts = (() => {
       minV = Math.floor(Math.min(...vals, 95) - 4);
       maxV = Math.ceil(Math.max(...vals, 115) + 4);
       refVal = 100;
-      refLabel = 'FY23=100';
+      refLabel = '2023年度=100';
       getter = (d, c) => {
         const base = Number((c.history && c.history[0] && c.history[0].revenueUsdBn) || 1);
         return (Number(d.revenueUsdBn || base) / base) * 100;
@@ -465,7 +465,7 @@ window.AeroCharts = (() => {
 
     [94, 90, 86, 82, 78].forEach((cr) => {
       const x = xScale(cr);
-      grid += `<text x="${x.toFixed(1)}" y="${h - 26}" text-anchor="middle" font-size="10.5" fill="var(--text-muted)">CR ${cr}%</text>`;
+      grid += `<text x="${x.toFixed(1)}" y="${h - 26}" text-anchor="middle" font-size="10.5" fill="var(--text-muted)">${cr}%</text>`;
     });
     [2, 4, 6, 8].forEach((g) => {
       const y = yScale(g);
@@ -473,8 +473,8 @@ window.AeroCharts = (() => {
     });
 
     grid += `
-      <text x="${pad.left + innerW / 2}" y="${h - 7}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-secondary)">← CR高い（引受マージン薄） ｜ 引受収益力（CR低い＝右ほど優秀） →</text>
-      <text x="15" y="${pad.top + innerH / 2}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-secondary)" transform="rotate(-90 15 ${pad.top + innerH / 2})">増収率 (YoY %)</text>
+      <text x="${pad.left + innerW / 2}" y="${h - 7}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-secondary)">← コンバインドレシオ高い（マージン薄） ｜ 引受収益力（低いほど優秀） →</text>
+      <text x="15" y="${pad.top + innerH / 2}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-secondary)" transform="rotate(-90 15 ${pad.top + innerH / 2})">増収率（前年比 %）</text>
     `;
 
     const nodes = insurers.map((c) => {
@@ -595,9 +595,9 @@ window.AeroCharts = (() => {
         <text x="83" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">ANA / JAL / Delta / SIA</text>
         <text x="83" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Airbus / Boeing</text>
         <text x="83" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">SpaceX / 衛星事業者</text>
-        <text x="83" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">機体(Hull)・賠償(PL)</text>
+        <text x="83" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">機体・賠償責任保険</text>
         <text x="83" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">打上げ・軌道上リスク</text>
-        <text x="83" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">宇宙保険規模 ~$550M</text>
+        <text x="83" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">宇宙保険規模 約$550M</text>
 
         <line x1="154" y1="112" x2="180" y2="112" stroke="#0D7377" stroke-width="2.2" marker-end="url(#arrowHead)" />
 
@@ -605,9 +605,9 @@ window.AeroCharts = (() => {
         <text x="248" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#1D4ED8">2. ブローカー</text>
         <text x="248" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Marsh / WTW</text>
         <text x="248" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Gallagher / Acrisure</text>
-        <text x="248" y="132" text-anchor="middle" font-size="10" fill="var(--text-muted)">世界中のキャパ調達</text>
+        <text x="248" y="132" text-anchor="middle" font-size="10" fill="var(--text-muted)">世界中の引受枠調達</text>
         <text x="248" y="148" text-anchor="middle" font-size="10" fill="var(--text-muted)">スリップ設計・料率交渉</text>
-        <text x="248" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">GA料率 -5〜6%誘導</text>
+        <text x="248" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">一般航空 5〜6%ソフト化</text>
 
         <line x1="312" y1="112" x2="338" y2="112" stroke="#0D7377" stroke-width="2.2" marker-end="url(#arrowHead)" />
 
@@ -615,10 +615,10 @@ window.AeroCharts = (() => {
         <text x="414" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="var(--navy)">3. 元受・国内3メガ</text>
         <text x="414" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Allianz / AXA XL</text>
         <text x="414" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Chubb / AIG</text>
-        <text x="414" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">東京海上・MS・SOMPO</text>
-        <text x="414" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">主幹事(Lead)と共同引受</text>
+        <text x="414" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">東京海上・三井住友・損保J</text>
+        <text x="414" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">主幹事と共同引受</text>
         <text x="414" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">国内案件＋海外子会社網</text>
-        <text x="414" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#0D7377">世界航空市場 ~$5.55B</text>
+        <text x="414" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#0D7377">世界航空市場 約$5.55B</text>
 
         <line x1="486" y1="112" x2="512" y2="112" stroke="#0D7377" stroke-width="2.2" marker-end="url(#arrowHead)" />
 
@@ -626,9 +626,9 @@ window.AeroCharts = (() => {
         <text x="577" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#B45309">4. ロイズ市場</text>
         <text x="577" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">TMK 510 / Atrium 609</text>
         <text x="577" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Beazley / Hiscox</text>
-        <text x="577" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Lancashire / Amlin</text>
-        <text x="577" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">価格設定の本丸</text>
-        <text x="577" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">コンソーシアム協調</text>
+        <text x="577" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Lancashire / MS Amlin</text>
+        <text x="577" y="144" text-anchor="middle" font-size="10" fill="var(--text-muted)">価格設定の中枢</text>
+        <text x="577" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">シンジケート協調</text>
         <text x="577" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#B91C1C">航空のみ準備金積増</text>
 
         <line x1="638" y1="112" x2="664" y2="112" stroke="#0D7377" stroke-width="2.2" marker-end="url(#arrowHead)" />
@@ -639,12 +639,72 @@ window.AeroCharts = (() => {
         <text x="719" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Swiss Re</text>
         <text x="719" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Hannover Re</text>
         <text x="719" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">SCOR</text>
-        <text x="719" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="#0D7377">CR 78〜84%台</text>
+        <text x="719" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="#0D7377">合算率 78〜84%台</text>
 
         <rect x="12" y="208" width="758" height="64" rx="8" fill="var(--bg-subtle)" stroke="var(--border-color)" />
         <text x="26" y="231" font-size="11.5" font-weight="800" fill="var(--navy)">2026〜2027 マーケットの力学：</text>
-        <text x="206" y="231" font-size="11" fill="var(--text-secondary)">① Air India AI171($475-609M)やSpainSat NG II($400M)等の大型損害が再保険料率の極端な軟化を抑制</text>
-        <text x="26" y="253" font-size="11" fill="var(--text-secondary)">② ロシア航空機リース判決後のWar条項厳格化 ＆ Marsh/Gallagher/Acrisure等ブローカー間の人材争奪戦が加速</text>
+        <text x="206" y="231" font-size="11" fill="var(--text-secondary)">① Air India 171便やSpainSat NG II(4億ドル)等の大型損害が再保険料率の極端なソフト化を抑制</text>
+        <text x="26" y="253" font-size="11" fill="var(--text-secondary)">② ロシア航空機リース判決後の戦争危険条項厳格化 ＆ Marsh・Gallagher・Acrisure等の人材獲得戦が加速</text>
+      </svg>
+    `;
+  }
+
+  function renderMsigArchitectureSvg() {
+    return `
+      <svg viewBox="0 0 780 330" width="100%" style="min-width:560px;display:block;" role="img" aria-label="三井住友海上グループ 2027年新体制アーキテクチャ図解">
+        <defs>
+          <marker id="msigArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+            <path d="M0,0 L8,4 L0,8 Z" fill="#005BAC" />
+          </marker>
+        </defs>
+
+        <!-- Holding Company -->
+        <rect x="140" y="12" width="500" height="64" rx="12" fill="var(--bg-elevated)" stroke="#005BAC" stroke-width="2.4" />
+        <text x="390" y="36" text-anchor="middle" font-size="14" font-weight="800" fill="#005BAC">三井住友海上グループ株式会社（2027年4月 商号変更予定）</text>
+        <text x="390" y="57" text-anchor="middle" font-size="11" font-weight="600" fill="var(--text-secondary)">統一ブランド「MSIG」・海外事業運営機能を持株会社へ集約・2030年度修正利益目標 8,000億円</text>
+
+        <!-- Connectors -->
+        <line x1="250" y1="76" x2="132" y2="106" stroke="#005BAC" stroke-width="1.8" marker-end="url(#msigArrow)" />
+        <line x1="390" y1="76" x2="390" y2="106" stroke="#005BAC" stroke-width="1.8" marker-end="url(#msigArrow)" />
+        <line x1="530" y1="76" x2="648" y2="106" stroke="#005BAC" stroke-width="1.8" marker-end="url(#msigArrow)" />
+
+        <!-- Pillar 1: Domestic -->
+        <rect x="14" y="110" width="236" height="206" rx="10" fill="var(--bg-elevated)" stroke="#047857" stroke-width="2" />
+        <text x="132" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#047857">1. 国内中核（2027年4月合併）</text>
+        <text x="132" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">三井住友海上あいおい損害保険</text>
+        <text x="132" y="176" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">存続会社：三井住友海上／シナジー年1,500億円</text>
+        <line x1="32" y1="188" x2="232" y2="188" stroke="var(--border-color)" />
+        <text x="132" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">三井住友海上ダイレクト（改称）</text>
+        <text x="132" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">三井住友海上リスク総研（改称）</text>
+        <text x="132" y="246" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">生保2社も2028年10月合併向け協議</text>
+        <text x="132" y="264" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">第1〜第3線管理・業務改善計画を完全統合</text>
+        <rect x="28" y="278" width="208" height="26" rx="6" fill="rgba(4,120,87,0.12)" />
+        <text x="132" y="295" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">宇宙保険50年超：月保険・JAXA宇宙旅行</text>
+
+        <!-- Pillar 2: Global Platforms -->
+        <rect x="268" y="110" width="244" height="206" rx="10" fill="var(--bg-elevated)" stroke="#005BAC" stroke-width="2" />
+        <text x="390" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#005BAC">2. 海外5大直轄プラットフォーム</text>
+        <text x="390" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">MS Amlin（ロイズ2001・合算率85.4%）</text>
+        <text x="390" y="176" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">C. Dart新CEO／キャットボンド1.5億ドル</text>
+        <text x="390" y="198" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">MSIG UK（建設・海上貨物新設）</text>
+        <text x="390" y="216" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">MS Amlinとの二枚看板引受で非日系開拓</text>
+        <text x="390" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">MS Reinsurance（1〜9月期 40億ドル）</text>
+        <text x="390" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">MSIG USA（保証・余剰ライン新設）</text>
+        <rect x="282" y="278" width="216" height="26" rx="6" fill="rgba(0,91,172,0.12)" />
+        <text x="390" y="295" text-anchor="middle" font-size="10.5" font-weight="800" fill="#005BAC">MSIG Asia（15市場）／ MS First Capital</text>
+
+        <!-- Pillar 3: Capital & Alliances -->
+        <rect x="530" y="110" width="236" height="206" rx="10" fill="var(--bg-elevated)" stroke="#7C3AED" stroke-width="2" />
+        <text x="648" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7C3AED">3. 政策株売却 → 成長投資</text>
+        <text x="648" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">W. R. Berkley 15%出資完了</text>
+        <text x="648" y="176" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">約5,650億円／北米スペシャルティ協業</text>
+        <line x1="548" y1="188" x2="748" y2="188" stroke="var(--border-color)" />
+        <text x="648" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Barings 18%持分取得合意</text>
+        <text x="648" y="224" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">約2,234億円／運用資産4,210億ドル超</text>
+        <text x="648" y="246" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">政策保有株ゼロ化で資本効率を飛躍改善</text>
+        <text x="648" y="264" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">2026年度 配当170円・自社株買い2,700億円</text>
+        <rect x="544" y="278" width="208" height="26" rx="6" fill="rgba(124,58,237,0.12)" />
+        <text x="648" y="295" text-anchor="middle" font-size="10.5" font-weight="800" fill="#7C3AED">引受×運用の両輪収益モデルへ</text>
       </svg>
     `;
   }
@@ -657,6 +717,7 @@ window.AeroCharts = (() => {
     renderCompareBreakdownSvg,
     renderCompareScaleSvg,
     renderPositioningMapSvg,
-    renderEcosystemDiagramSvg
+    renderEcosystemDiagramSvg,
+    renderMsigArchitectureSvg
   };
 })();

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>AERO·INSURE BRIEF | 航空宇宙×損保・ロイズ 朝刊＆決算図解ポータル</title>
-  <meta name="description" content="航空宇宙ニュース朝刊、航空・宇宙事故トラッカー、人物ウォッチ、国内外損保・再保険・ロイズ・エアライン30社決算図解＆横比較ポータル" />
+  <meta name="description" content="航空宇宙ニュース朝刊、航空・宇宙事故トラッカー、人物ウォッチ、三井住友海上グループ深掘り、国内外損保・再保険・ロイズ・エアライン30社決算図解ポータル" />
   <meta name="theme-color" content="#0C2D48" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -27,7 +27,7 @@
             <span class="brand-name">AERO·INSURE BRIEF</span>
             <span class="edition-tag">TOKYO × LONDON</span>
           </div>
-          <p class="brand-sub">航空宇宙朝刊 · 事故損害 · 人物ウォッチ · 30社決算図解</p>
+          <p class="brand-sub">航空宇宙朝刊 · 事故損害 · 人物ウォッチ · MSIG深掘り · 30社決算</p>
         </div>
       </div>
 
@@ -67,7 +67,11 @@
         </button>
         <button class="nav-tab" data-tab="people" type="button">
           <span>人物ウォッチ</span>
-          <small>UW/ブローカー異動</small>
+          <small>引受・ブローカー異動</small>
+        </button>
+        <button class="nav-tab" data-tab="msig" type="button">
+          <span>MSIG深掘り</span>
+          <small>三井住友海上グループ</small>
         </button>
         <button class="nav-tab" data-tab="earnings" type="button">
           <span>決算図解</span>
@@ -81,16 +85,12 @@
           <span>地図・順位</span>
           <small>バブル図・序列</small>
         </button>
-        <button class="nav-tab" data-tab="notes" type="button">
-          <span>ネタ帳＆IR</span>
-          <small id="notes-badge-desktop">週次ストック</small>
-        </button>
       </div>
     </nav>
   </header>
 
   <main id="main-content" class="main-shell" tabindex="-1">
-    <h1 class="sr-only">AERO·INSURE BRIEF — 航空宇宙朝刊・事故損害・人物ウォッチ＆30社決算図解</h1>
+    <h1 class="sr-only">AERO·INSURE BRIEF — 航空宇宙朝刊・事故損害・人物ウォッチ・MSIG深掘り＆30社決算図解</h1>
     <div id="view-container" class="view-container">
       <div class="loading-state">データを読み込んでいます...</div>
     </div>
@@ -136,18 +136,19 @@
       </svg>
       <span>人物</span>
     </button>
+    <button class="mobile-tab" data-tab="msig" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        <path d="M9 12l2 2 4-4"></path>
+      </svg>
+      <span>MSIG</span>
+    </button>
     <button class="mobile-tab" data-tab="earnings" data-analytics-group="true" type="button">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <rect x="3" y="3" width="18" height="18" rx="2"></rect>
         <path d="M8 15v-4M12 15V8M16 15v-6"></path>
       </svg>
       <span>決算</span>
-    </button>
-    <button class="mobile-tab" data-tab="notes" type="button">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"></path>
-      </svg>
-      <span id="notes-badge-mobile">ネタ帳</span>
     </button>
   </nav>
 

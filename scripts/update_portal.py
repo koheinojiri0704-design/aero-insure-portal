@@ -76,14 +76,14 @@ FEEDS = [
     },
     {
         "name": "Google News (Aviation/Space Insurance)",
-        "url": "https://news.google.com/rss/search?q=aviation+insurance+OR+space+insurance+OR+%22Lloyd%27s%22+aviation&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=aviation+insurance+OR+space+insurance+OR+Lloyds+aviation&hl=en-US&gl=US&ceid=US:en",
         "default_cat": "reinsurance",
         "lang": "en",
         "limit": 4,
     },
     {
         "name": "Google News (Aviation People Moves)",
-        "url": "https://news.google.com/rss/search?q=(%22appointed%22+OR+%22joins%22+OR+%22names%22)+(%22aviation%22+OR+%22space%22)+(%22underwriter%22+OR+%22broker%22+OR+%22insurance%22)&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=(appointed+OR+joins+OR+names)+(aviation+OR+space)+(underwriter+OR+broker+OR+insurance)&hl=en-US&gl=US&ceid=US:en",
         "default_cat": "people",
         "lang": "en",
         "limit": 3,
@@ -94,6 +94,20 @@ FEEDS = [
         "default_cat": "reinsurance",
         "lang": "ja",
         "limit": 3,
+    },
+    {
+        "name": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+        "url": f"https://news.google.com/rss/search?q={urllib.parse.quote_plus('\"MS Amlin\" OR \"MSIG UK\" OR \"MS Reinsurance\" OR \"MSIG USA\" OR \"MSIG Asia\" OR \"Mitsui Sumitomo Insurance\"')}&hl=en-US&gl=US&ceid=US:en",
+        "default_cat": "reinsurance",
+        "lang": "en",
+        "limit": 5,
+    },
+    {
+        "name": "Google News (三井住友海上 / MS&AD)",
+        "url": f"https://news.google.com/rss/search?q={urllib.parse.quote_plus('三井住友海上 OR \"MS&AD\" OR 三井住友海上あいおい OR \"MS Amlin\" OR MSIG')}&hl=ja&gl=JP&ceid=JP:ja",
+        "default_cat": "reinsurance",
+        "lang": "ja",
+        "limit": 4,
     },
     {
         "name": "Google News (Aerospace & Airline Earnings)",
@@ -111,7 +125,7 @@ FEEDS = [
     },
     {
         "name": "Google News (Aviation & Space Incidents)",
-        "url": "https://news.google.com/rss/search?q=(%22NTSB%22+OR+%22AAIB%22+OR+crash+OR+%22hull+loss%22+OR+%22emergency+landing%22)+(aircraft+OR+jet+OR+Boeing+OR+Airbus+OR+satellite)&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=aircraft+crash+OR+NTSB+aviation+OR+aviation+accident+OR+satellite+launch+failure&hl=en-US&gl=US&ceid=US:en",
         "default_cat": "accidents",
         "lang": "en",
         "limit": 4,
@@ -127,7 +141,7 @@ FEEDS = [
 
 COMPANY_PATTERNS = {
     "tokio-marine": [r"tokio\s*marine", r"tmk", r"kiln", r"東京海上"],
-    "ms-ad": [r"ms&ad", r"ms\s*amlin", r"mitsui\s*sumitomo", r"aioi", r"三井住友海上", r"あいおい"],
+    "ms-ad": [r"ms&ad", r"ms\s*amlin", r"msig\s*(?:uk|usa|asia|europe|mb)", r"\bmsig\b", r"ms\s*reinsurance", r"ms\s*first\s*capital", r"mitsui\s*sumitomo", r"aioi", r"三井住友海上", r"三井住友海上あいおい", r"あいおい"],
     "sompo": [r"\bsompo\b", r"損保ジャパン"],
     "chubb": [r"\bchubb\b"],
     "allianz": [r"\ballianz\b", r"\bagcs\b"],
@@ -349,14 +363,31 @@ def translate_en_to_ja(text: str) -> str:
         return text
 
 
+def normalize_insurance_ja(text: str) -> str:
+    if not text:
+        return text
+    s = str(text)
+    s = s.replace("軟化", "ソフト化").replace("硬化", "ハード化")
+    s = re.sub(r"\bCR\b", "コンバインドレシオ", s)
+    s = re.sub(r"\b(?:H1|1H)[\x27\u2019]26\b", "2026年上期", s)
+    s = re.sub(r"\b(?:H2|2H)[\x27\u2019]26\b", "2026年下期", s)
+    s = re.sub(r"\bH1\b", "上期", s)
+    s = re.sub(r"\bH2\b", "下期", s)
+    s = re.sub(r"\bYoY\b", "前年比", s)
+    s = re.sub(r"\bUW\b", "引受", s)
+    s = s.replace("War条項", "戦争危険条項")
+    return s
+
+
 def build_rule_based_summary(raw_item: dict, title_ja: str, desc_ja: str, category: str, company_ids: list[str], is_earnings: bool) -> list[str]:
     comp_names = "・".join(COMPANY_DISPLAY[c] for c in company_ids[:3] if c in COMPANY_DISPLAY)
-    fact = f"【事実】{title_ja}"
+    fact = normalize_insurance_ja(f"【事実】{title_ja}")
 
     clean_desc = desc_ja.strip()
-    if clean_desc and clean_desc != title_ja and len(clean_desc) > 15:
+    is_dup_desc = bool(clean_desc and title_ja and (clean_desc[:18] in title_ja or title_ja[:18] in clean_desc))
+    if clean_desc and not is_dup_desc and len(clean_desc) > 15:
         snippet = clean_desc[:115] + ("…" if len(clean_desc) > 115 else "")
-        bg = f"【背景】{snippet}"
+        bg = normalize_insurance_ja(f"【背景】{snippet}")
     else:
         bg_map = {
             "accidents": f"【背景】{raw_item['source']}が報じた運航・安全関連の最新インシデント／リスク動向。",
@@ -368,13 +399,13 @@ def build_rule_based_summary(raw_item: dict, title_ja: str, desc_ja: str, catego
         bg = bg_map.get(category, "【背景】航空宇宙・保険マーケットに関する最新の海外専門メディア報道。")
 
     if is_earnings and comp_names:
-        implication = f"【市場示唆】{comp_names}の収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。"
+        implication = f"【市場示唆】{comp_names}の収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
     elif category == "accidents":
-        implication = "【市場示唆】機体・賠償・War条項の損害実績や引受審査の厳格化につながる可能性を注視。"
+        implication = "【市場示唆】機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。"
     elif category == "oem_space":
         implication = "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
     elif category == "people":
-        implication = "【市場示唆】人材の移動先に各社の引受強化領域とキャパシティ戦略が表れやすく、実務上の要チェック情報。"
+        implication = "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
     else:
         implication = f"【市場示唆】{comp_names + 'をはじめとする' if comp_names else ''}グローバル引受市場の料率サイクルと競争環境を把握する材料。"
 
@@ -397,7 +428,9 @@ def enrich_with_gemini(candidates: list[dict], api_key: str) -> dict[str, dict] 
     ]
     prompt = (
         "あなたは航空宇宙・損害保険・再保険・ロイズ市場の専門アナリストです。"
-        "以下の英語/日本語ニュース記事それぞれについて、JSON配列で返してください。\n"
+        "日本の損保実務家がすっと読める自然な日本語で、以下のルールを守りJSON配列で返してください：\n"
+        "- 保険料率の表現は「ソフト化」「ハード化」を用い、「軟化」「硬化」は使わない。\n"
+        "- CR・H1・H2・FY・YoY・UW・GWP・GA・OEM 等の英語略語は使わず、「コンバインドレシオ」「上期/下期」「2026年度」「前年比」「引受」「総収入保険料」「一般航空」「機体メーカー」など自然な日本語にする。\n"
         "各要素のキー: id, titleJa(自然な日本語見出し40字前後), "
         "summaryLines(必ず3要素の配列: ['【事実】...', '【背景】...', '【市場示唆】...']、各65字以内), "
         "category('accidents'|'airlines'|'oem_space'|'reinsurance'|'people'), "
@@ -459,15 +492,16 @@ def main() -> int:
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     gemini_map = enrich_with_gemini(raw_candidates, gemini_key) if raw_candidates and gemini_key else None
 
+    raw_titles = {raw["id"]: raw["title"] for raw in raw_candidates}
     new_articles = []
-    for raw in raw_candidates[:18]:
+    for raw in raw_candidates[:26]:
         full_text = f"{raw['title']} {raw['desc']}"
         company_ids = detect_companies(full_text)
         g = gemini_map.get(raw["id"]) if gemini_map else None
 
         if g:
-            title_ja = g.get("titleJa") or raw["title"]
-            summary_lines = g.get("summaryLines") or []
+            title_ja = normalize_insurance_ja(g.get("titleJa") or raw["title"])
+            summary_lines = [normalize_insurance_ja(line) for line in (g.get("summaryLines") or [])]
             category = g.get("category") or classify_category(full_text, raw["default_cat"])
             impact = int(g.get("impact") or 3)
             is_earnings = bool(g.get("isEarnings"))
@@ -475,8 +509,10 @@ def main() -> int:
             category = classify_category(full_text, raw["default_cat"])
             is_earnings = detect_is_earnings(full_text)
             impact = score_impact(full_text, company_ids, is_earnings, category)
-            title_ja = translate_en_to_ja(raw["title"]) if raw["lang"] == "en" else raw["title"]
-            desc_ja = translate_en_to_ja(raw["desc"]) if raw["lang"] == "en" and raw["desc"] else raw["desc"]
+            raw_title_ja = translate_en_to_ja(raw["title"]) if raw["lang"] == "en" else raw["title"]
+            raw_desc_ja = translate_en_to_ja(raw["desc"]) if raw["lang"] == "en" and raw["desc"] else raw["desc"]
+            title_ja = normalize_insurance_ja(raw_title_ja)
+            desc_ja = normalize_insurance_ja(raw_desc_ja)
             summary_lines = build_rule_based_summary(raw, title_ja, desc_ja, category, company_ids, is_earnings)
 
         article = {
@@ -513,8 +549,10 @@ def main() -> int:
                     "date": art["date"],
                     "companyId": cid,
                     "companyName": COMPANY_DISPLAY.get(cid, cid),
-                    "headline": art["titleJa"][:72],
-                    "deltaNote": (art["summaryLines"][2] if len(art["summaryLines"]) > 2 else art["source"]).replace("【市場示唆】", ""),
+                    "headline": normalize_insurance_ja(art["titleJa"])[:72],
+                    "deltaNote": normalize_insurance_ja(
+                        (art["summaryLines"][2] if len(art["summaryLines"]) > 2 else art["source"]).replace("【市場示唆】", "")
+                    ),
                     "url": art["url"],
                 }
             )
@@ -533,8 +571,8 @@ def main() -> int:
         if not url or url in existing_inc_urls:
             continue
         existing_inc_urls.add(url)
-        orig_title = art.get("titleOriginal") or art.get("titleEn") or art.get("title") or ""
-        title_ja = art.get("titleJa") or orig_title
+        orig_title = raw_titles.get(art["id"]) or art.get("titleEn") or ""
+        title_ja = normalize_insurance_ja(art.get("titleJa") or orig_title)
         summary_lines = art.get("summaryLines") or []
         blob = f"{orig_title} {title_ja} {' '.join(summary_lines)}"
         blob_lower = blob.lower()
@@ -557,7 +595,7 @@ def main() -> int:
         is_jp_cov = bool(re.search(r"[\u3040-\u30ff\u4e00-\u9faf]{4,}", orig_title)) or any(
             d in art.get("source", "").lower() for d in ("nhk", "nikkei", "kyodo", "jiji", "asahi", "yomiuri")
         )
-        cleaned_lines = [re.sub(r"^【[^】]+】", "", s) for s in summary_lines if s]
+        cleaned_lines = [normalize_insurance_ja(re.sub(r"^【[^】]+】", "", s)) for s in summary_lines if s]
         new_incidents.append(
             {
                 "id": "inc-" + art["id"],
@@ -615,8 +653,8 @@ def main() -> int:
         if not url or url in existing_ppl_urls:
             continue
         existing_ppl_urls.add(url)
-        orig_title = art.get("titleOriginal") or art.get("titleEn") or art.get("title") or ""
-        title_ja = art.get("titleJa") or orig_title
+        orig_title = raw_titles.get(art["id"]) or art.get("titleEn") or ""
+        title_ja = normalize_insurance_ja(art.get("titleJa") or orig_title)
         summary_lines = art.get("summaryLines") or []
         blob = f"{orig_title} {title_ja}"
         blob_lower = blob.lower()
@@ -631,7 +669,7 @@ def main() -> int:
         if re.search(r"broker|marsh|willis|gallagher|aon|acrisure|ブローカー", blob_lower):
             dom, dlbl = "broker", "ブローカー"
         elif re.search(r"underwrit|cuo|syndicate|hull|space|引受", blob_lower):
-            dom, dlbl = "underwriting", "引受 (UW)"
+            dom, dlbl = "underwriting", "航空・宇宙引受"
         elif re.search(r"airline|airbus|boeing|aerospace|航空", blob_lower):
             dom, dlbl = "aerospace", "航空宇宙産業"
         else:
@@ -639,7 +677,7 @@ def main() -> int:
         name_m = re.search(r"\b([A-Z][a-z]+\s+[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]+)?)\b", orig_title)
         person_name = name_m.group(1) if name_m and name_m.group(1) not in {"Air France", "New York", "Hong Kong", "Singapore Airlines"} else title_ja[:34]
         cids = art.get("companyIds") or []
-        cleaned_lines = [re.sub(r"^【[^】]+】", "", s) for s in summary_lines if s]
+        cleaned_lines = [normalize_insurance_ja(re.sub(r"^【[^】]+】", "", s)) for s in summary_lines if s]
         new_people.append(
             {
                 "id": "ppl-" + art["id"],
@@ -649,7 +687,7 @@ def main() -> int:
                 "moveTypeLabel": mlbl,
                 "domain": dom,
                 "domainLabel": dlbl,
-                "location": "Tokyo / Japan" if re.search(r"[\u3040-\u30ff\u4e00-\u9faf]{4,}", orig_title) else "London / Global",
+                "location": "日本・東京" if re.search(r"[\u3040-\u30ff\u4e00-\u9faf]{4,}", orig_title) else "ロンドン / グローバル",
                 "fromOrg": "前職・元所属 (報道参照)",
                 "fromRole": "要詳細確認",
                 "toOrg": COMPANY_DISPLAY.get(cids[0], art.get("source", "保険・航空宇宙関連機関")) if cids else "保険・航空宇宙業界 (報道参照)",
@@ -670,6 +708,68 @@ def main() -> int:
     final_people.sort(key=lambda x: (x.get("date", ""), 1 if x.get("pinned") else 0), reverse=True)
     people_path.write_text(json.dumps(final_people, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    # Auto-append MSIG / Mitsui Sumitomo group news into data/msig_news.json
+    msig_news_path = NEWS_PATH.parent / "msig_news.json"
+    existing_msig = json.loads(msig_news_path.read_text(encoding="utf-8")) if msig_news_path.exists() else []
+    existing_msig_urls = {x.get("url", "") for x in existing_msig if x.get("url")}
+    new_msig = []
+    for art in new_articles:
+        url = art.get("url", "")
+        if not url or url in existing_msig_urls:
+            continue
+        orig_title = raw_titles.get(art["id"]) or art.get("titleEn") or ""
+        hay = f"{orig_title} {art.get('titleJa', '')} {' '.join(art.get('summaryLines') or [])}".lower()
+        is_msig_item = (
+            "ms-ad" in (art.get("companyIds") or [])
+            or "msig" in art.get("source", "").lower()
+            or "三井住友海上" in art.get("source", "")
+            or bool(re.search(r"ms\s*amlin|msig|ms\s*reinsurance|mitsui\s*sumitomo|三井住友海上|ms&ad", hay))
+        )
+        if not is_msig_item:
+            continue
+        existing_msig_urls.add(url)
+        if re.search(r"ms\s*amlin|2001", hay):
+            etag = "MS Amlin"
+        elif re.search(r"msig\s*uk", hay):
+            etag = "MSIG UK"
+        elif re.search(r"ms\s*reinsurance|ms\s*re\b", hay):
+            etag = "MS Reinsurance"
+        elif re.search(r"msig\s*usa", hay):
+            etag = "MSIG USA"
+        elif re.search(r"msig\s*asia|first\s*capital", hay):
+            etag = "MSIG Asia"
+        elif re.search(r"berkley|barings", hay):
+            etag = "三井住友海上・提携"
+        elif re.search(r"space|jaxa|ispace|宇宙|衛星", hay):
+            etag = "三井住友海上・宇宙"
+        else:
+            etag = "三井住友海上・グループ"
+        title_val = normalize_insurance_ja(art.get("titleJa", ""))
+        cleaned_lines = [normalize_insurance_ja(re.sub(r"^【[^】]+】", "", s)) for s in (art.get("summaryLines") or []) if s]
+        body_lines = [s for s in cleaned_lines[1:3] if s and s[:16] not in title_val]
+        if not body_lines and len(cleaned_lines) > 2:
+            body_lines = [cleaned_lines[2]]
+        new_msig.append(
+            {
+                "id": "msig-" + art["id"],
+                "date": art.get("date", ""),
+                "entityTag": etag,
+                "titleJa": title_val,
+                "summary": " / ".join(body_lines),
+                "url": url,
+                "source": art.get("source", ""),
+                "pinned": False,
+            }
+        )
+
+    merged_msig = new_msig + existing_msig
+    pinned_msig = [x for x in merged_msig if x.get("pinned")]
+    unpinned_msig = [x for x in merged_msig if not x.get("pinned")]
+    unpinned_msig.sort(key=lambda x: x.get("date", ""), reverse=True)
+    final_msig = pinned_msig + unpinned_msig[: max(0, 24 - len(pinned_msig))]
+    final_msig.sort(key=lambda x: (x.get("date", ""), 1 if x.get("pinned") else 0), reverse=True)
+    msig_news_path.write_text(json.dumps(final_msig, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     # Update Market Pulse metadata
     pulse = json.loads(PULSE_PATH.read_text(encoding="utf-8")) if PULSE_PATH.exists() else {}
     now_jst = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
@@ -681,6 +781,7 @@ def main() -> int:
     pulse["totalArticles"] = len(final_news)
     pulse["totalIncidents"] = len(final_incidents)
     pulse["totalPeopleMoves"] = len(final_people)
+    pulse["totalMsigNews"] = len(final_msig)
     pulse["totalCompanies"] = companies_count
     pulse["autoFetchedCount"] = sum(1 for a in final_news if str(a.get("id", "")).startswith("auto-"))
     pulse["feedStats"] = feed_stats
@@ -688,7 +789,7 @@ def main() -> int:
 
     print(
         f"Updated portal: +{len(new_articles)} new articles "
-        f"(total={len(final_news)}, incidents={len(final_incidents)}, people={len(final_people)}, new_ir_flashes={len(new_flashes)}), "
+        f"(total={len(final_news)}, incidents={len(final_incidents)}, people={len(final_people)}, msig={len(final_msig)}, new_ir_flashes={len(new_flashes)}), "
         f"timestamp={pulse['lastUpdatedJst']}"
     )
     return 0

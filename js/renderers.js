@@ -46,7 +46,7 @@ window.AeroRenderers = (() => {
 
   const PEOPLE_DOMAIN_FILTERS = {
     all: 'すべて',
-    underwriting: '航空・宇宙UW',
+    underwriting: '航空・宇宙引受',
     broker: 'ブローカー',
     executive: '損保・再保険経営'
   };
@@ -112,9 +112,10 @@ window.AeroRenderers = (() => {
       <section class="section-header">
         <div>
           <h2 class="section-title">航空宇宙 × 保険マーケット 朝刊ブリーフィング</h2>
-          <p class="section-desc">通勤前5分で「事実・背景・市場示唆」を掴み、週次ネタ帳へワンタップ保存。${esc(pulse?.nextRunJst || '毎日06:00 JST自動更新')}</p>
+          <p class="section-desc">通勤前5分で「事実・背景・市場示唆」を直感把握。${esc(pulse?.nextRunJst || '毎日06:00 JST自動更新')}</p>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn-outline" style="flex:0 0 auto;padding:6px 10px;" data-tab="msig">MSIG深掘り →</button>
           <button type="button" class="btn-outline" style="flex:0 0 auto;padding:6px 10px;" data-tab="incidents">事故・損害 (${state.incidents.length}件) →</button>
           <button type="button" class="btn-outline" style="flex:0 0 auto;padding:6px 10px;" data-tab="people">人物ウォッチ (${state.peopleMoves.length}件) →</button>
         </div>
@@ -160,7 +161,7 @@ window.AeroRenderers = (() => {
 
         <div class="search-controls-row">
           <div class="search-input-wrap">
-            <input id="news-search-input" class="search-input" type="search" placeholder="キーワード検索（例: ロイズ, 宇宙, 東京海上, ソラシド, SpaceX...）" value="${esc(state.newsQuery)}" />
+            <input id="news-search-input" class="search-input" type="search" placeholder="キーワード検索（例: ロイズ, 宇宙, 三井住友海上, ソラシド, SpaceX...）" value="${esc(state.newsQuery)}" />
           </div>
           <button id="btn-toggle-high-impact" type="button" class="toggle-chip ${state.onlyHighImpact ? 'active' : ''}">★4以上のみ</button>
           <button id="btn-toggle-earnings-news" type="button" class="toggle-chip ${state.onlyEarningsNews ? 'active' : ''}">IR・決算関連</button>
@@ -170,7 +171,6 @@ window.AeroRenderers = (() => {
       ${filtered.length ? `
         <div class="news-grid">
           ${filtered.map((item) => {
-            const isSaved = Boolean(state.savedNotes[item.id]);
             const catLabel = CATEGORY_LABELS[item.category] || item.category;
             return `
               <article class="news-card">
@@ -178,7 +178,7 @@ window.AeroRenderers = (() => {
                   <div class="news-meta-top">
                     <div class="news-badges">
                       <span class="cat-badge cat-${esc(item.category)}">${esc(catLabel)}</span>
-                      ${item.isEarnings ? '<span class="ir-badge">IR/決算</span>' : ''}
+                      ${item.isEarnings ? '<span class="ir-badge">IR・決算</span>' : ''}
                       <span class="muted-text num" style="margin:0;">${esc(item.date)} · ${esc(item.source)}</span>
                     </div>
                     ${renderImpactMeter(item.impact)}
@@ -200,9 +200,6 @@ window.AeroRenderers = (() => {
                     }).join('')}
                   </div>
                   <div class="news-actions">
-                    <button type="button" class="star-btn ${isSaved ? 'saved' : ''}" data-toggle-star="${esc(item.id)}">
-                      ${isSaved ? '★ ネタ帳済' : '☆ ネタ帳'}
-                    </button>
                     <a class="source-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">元記事 ↗</a>
                   </div>
                 </div>
@@ -319,7 +316,7 @@ window.AeroRenderers = (() => {
                   <span class="spec-cell-val" style="color:${inc.fatalities > 0 ? 'var(--crimson)' : 'var(--emerald)'};">${esc(inc.casualtyDetail)}</span>
                 </div>
                 <div class="spec-cell">
-                  <span class="spec-cell-label">機体(Hull) / 賠償見込</span>
+                  <span class="spec-cell-label">機体損害 / 賠償見込</span>
                   <span class="spec-cell-val num">${esc(inc.estimatedHullLoss)}<br><span class="muted-text" style="font-size:10.5px;">賠償: ${esc(inc.estimatedLiabilityLoss)}</span></span>
                 </div>
               </div>
@@ -345,7 +342,6 @@ window.AeroRenderers = (() => {
 
   function renderIncidentModalBody(inc, state) {
     const companyMap = Object.fromEntries(state.companies.map((c) => [c.id, c]));
-    const isSaved = Boolean(state.savedNotes[inc.id]);
     return `
       <div class="incident-specs-grid incident-specs-grid-3">
         <div class="spec-cell">
@@ -376,11 +372,11 @@ window.AeroRenderers = (() => {
 
       <div class="sw-grid">
         <div class="spec-cell" style="border-left:4px solid var(--amber);">
-          <span class="spec-cell-label">機体・衛星損害見込額（Hull / Satellite）</span>
+          <span class="spec-cell-label">機体・衛星損害見込額</span>
           <span class="spec-cell-val num" style="font-size:14px;">${esc(inc.estimatedHullLoss)}</span>
         </div>
         <div class="spec-cell" style="border-left:4px solid var(--crimson);">
-          <span class="spec-cell-label">賠償損害見込額（Liability / Third Party）</span>
+          <span class="spec-cell-label">賠償損害見込額</span>
           <span class="spec-cell-val num" style="font-size:14px;">${esc(inc.estimatedLiabilityLoss)}</span>
         </div>
       </div>
@@ -415,9 +411,6 @@ window.AeroRenderers = (() => {
       ` : ''}
 
       <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:6px;border-top:1px solid var(--border-color);">
-        <button type="button" class="star-btn ${isSaved ? 'saved' : ''}" data-toggle-star="${esc(inc.id)}">
-          ${isSaved ? '★ ネタ帳に保存済' : '☆ 週次ネタ帳に保存'}
-        </button>
         <a href="${esc(inc.url)}" target="_blank" rel="noopener noreferrer" class="btn-solid" style="text-align:center;text-decoration:none;flex:1;">公式・元記事を見る (${esc(inc.source)}) ↗</a>
       </div>
     `;
@@ -564,10 +557,10 @@ window.AeroRenderers = (() => {
           <label style="font-size:12px;font-weight:700;color:var(--text-muted);display:flex;align-items:center;gap:6px;">
             並び替え:
             <select id="company-sort-select" class="select-control">
-              <option value="cr" ${state.companySort === 'cr' ? 'selected' : ''}>収益性順（保険CR低い順 / 航空利益率順）</option>
-              <option value="scale" ${state.companySort === 'scale' ? 'selected' : ''}>事業規模順（USD換算）</option>
+              <option value="cr" ${state.companySort === 'cr' ? 'selected' : ''}>収益性順（コンバインドレシオ低い順 / 航空利益率順）</option>
+              <option value="scale" ${state.companySort === 'scale' ? 'selected' : ''}>事業規模順（米ドル換算）</option>
               <option value="aviation" ${state.companySort === 'aviation' ? 'selected' : ''}>航空・宇宙影響度順</option>
-              <option value="growth" ${state.companySort === 'growth' ? 'selected' : ''}>増収率順（YoY）</option>
+              <option value="growth" ${state.companySort === 'growth' ? 'selected' : ''}>増収率順（前年比）</option>
             </select>
           </label>
           <span class="muted-text" style="margin:0;">※各カード左の丸印およびグラフは各社ブランドカラーを表示</span>
@@ -580,7 +573,7 @@ window.AeroRenderers = (() => {
           const isSelected = state.compareIds.includes(c.id);
           const brand = window.AeroCharts.getBrandColor(c);
           const cr = c.kpis.combinedRatio;
-          const mainMetricLabel = isIns ? 'Combined Ratio' : '営業利益率/EBIT';
+          const mainMetricLabel = isIns ? 'コンバインドレシオ' : '営業利益率';
           const mainMetricVal = isIns ? `${Number(cr).toFixed(1)}%` : `${Number(c.kpis.operatingMarginPct).toFixed(1)}%`;
           const delta = Number(c.kpis.crDeltaYoY || 0);
           const deltaStr = `前年差 ${delta > 0 ? '+' : ''}${delta.toFixed(1)}pt`;
@@ -609,12 +602,12 @@ window.AeroRenderers = (() => {
                   <span class="kpi-cell-sub num" style="color:var(--text-muted);">${deltaStr}</span>
                 </div>
                 <div class="kpi-cell">
-                  <span class="kpi-cell-label">規模 (USD換算)</span>
+                  <span class="kpi-cell-label">事業規模 (ドル換算)</span>
                   <span class="kpi-cell-value num">${revStr}</span>
-                  <span class="kpi-cell-sub num" style="color:${c.kpis.revenueGrowthPct >= 0 ? 'var(--emerald)' : 'var(--crimson)'};">YoY ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%</span>
+                  <span class="kpi-cell-sub num" style="color:${c.kpis.revenueGrowthPct >= 0 ? 'var(--emerald)' : 'var(--crimson)'};">前年比 ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%</span>
                 </div>
                 <div class="kpi-cell">
-                  <span class="kpi-cell-label">ROE / 航空影響</span>
+                  <span class="kpi-cell-label">自己資本利益率 / 航空</span>
                   <span class="kpi-cell-value num">${c.kpis.roePct}%</span>
                   <span class="kpi-cell-sub" style="color:var(--teal);">航空宇宙 ${c.aviationScore}/100</span>
                 </div>
@@ -623,11 +616,11 @@ window.AeroRenderers = (() => {
               <div class="cr-meter-wrap">
                 <div class="cr-meter-labels">
                   <span>${isIns ? `損害率 ${c.kpis.lossRatio}% / 事業費率 ${c.kpis.expenseRatio}%` : esc(c.kpis.revenueLocal)}</span>
-                  <span class="num">${isIns ? '100%分岐線' : `YoY ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%`}</span>
+                  <span class="num">${isIns ? '100%分岐線' : `前年比 ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}%`}</span>
                 </div>
                 <div class="cr-bar-track">
                   <div class="cr-bar-fill" style="width:${barPct.toFixed(1)}%;background:${brand};"></div>
-                  ${isIns ? '<div class="cr-marker-100" style="left:80%;" title="CR 100% ライン"></div>' : ''}
+                  ${isIns ? '<div class="cr-marker-100" style="left:80%;" title="コンバインドレシオ 100% ライン"></div>' : ''}
                 </div>
               </div>
 
@@ -687,7 +680,7 @@ window.AeroRenderers = (() => {
       ${selected.length ? `
         <div class="charts-two-col">
           <div class="panel">
-            <h3 class="panel-title">3年推移トレンド（${selected.every((c) => c.metricType === 'insurer') ? 'Combined Ratio' : selected.every((c) => c.metricType === 'aerospace') ? '営業利益率' : '事業規模指数'}）</h3>
+            <h3 class="panel-title">3年推移トレンド（${selected.every((c) => c.metricType === 'insurer') ? 'コンバインドレシオ' : selected.every((c) => c.metricType === 'aerospace') ? '営業利益率' : '事業規模指数'}）</h3>
             <div class="svg-scroll-wrap">${window.AeroCharts.renderCompareCrTrendSvg(selected)}</div>
           </div>
           <div class="panel">
@@ -697,7 +690,7 @@ window.AeroRenderers = (() => {
         </div>
 
         <div class="panel">
-          <h3 class="panel-title">USD換算 事業規模・増収率比較</h3>
+          <h3 class="panel-title">米ドル換算 事業規模・増収率比較</h3>
           <div class="svg-scroll-wrap">${window.AeroCharts.renderCompareScaleSvg(selected)}</div>
         </div>
 
@@ -722,16 +715,16 @@ window.AeroRenderers = (() => {
                   ${selected.map((c) => `<td><strong>${esc(c.highlight)}</strong></td>`).join('')}
                 </tr>
                 <tr>
-                  <td class="row-label">CR / 利益率</td>
-                  ${selected.map((c) => `<td class="num"><strong>${c.kpis.combinedRatio != null ? `${c.kpis.combinedRatio}%` : `${c.kpis.operatingMarginPct}%`}</strong><br><span class="muted-text">${c.kpis.combinedRatio != null ? `損害${c.kpis.lossRatio}% / 費${c.kpis.expenseRatio}%` : '営業利益率/EBIT'}</span></td>`).join('')}
+                  <td class="row-label">合算率 / 利益率</td>
+                  ${selected.map((c) => `<td class="num"><strong>${c.kpis.combinedRatio != null ? `${c.kpis.combinedRatio}%` : `${c.kpis.operatingMarginPct}%`}</strong><br><span class="muted-text">${c.kpis.combinedRatio != null ? `損害率 ${c.kpis.lossRatio}% / 事業費率 ${c.kpis.expenseRatio}%` : '営業利益率'}</span></td>`).join('')}
                 </tr>
                 <tr>
-                  <td class="row-label">事業規模 (USD)</td>
+                  <td class="row-label">事業規模 (ドル)</td>
                   ${selected.map((c) => `<td class="num"><strong>${c.kpis.revenueUsdBn < 2 ? `$${Number(c.kpis.revenueUsdBn).toFixed(2)}B` : `$${Number(c.kpis.revenueUsdBn).toFixed(1)}B`}</strong><br><span class="muted-text">${esc(c.kpis.revenueLocal)}</span></td>`).join('')}
                 </tr>
                 <tr>
-                  <td class="row-label">増収率 / ROE</td>
-                  ${selected.map((c) => `<td class="num">YoY ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}% / ROE ${c.kpis.roePct}%</td>`).join('')}
+                  <td class="row-label">増収率 / 資本効率</td>
+                  ${selected.map((c) => `<td class="num">前年比 ${c.kpis.revenueGrowthPct > 0 ? '+' : ''}${c.kpis.revenueGrowthPct}% / 自己資本利益率 ${c.kpis.roePct}%</td>`).join('')}
                 </tr>
                 <tr>
                   <td class="row-label">利益トピック</td>
@@ -801,7 +794,7 @@ window.AeroRenderers = (() => {
       <section class="section-header">
         <div>
           <h2 class="section-title">業界ランキング ＆ 戦略ポジショニング地図</h2>
-          <p class="section-desc">保険CR・エアライン営業利益率・規模・航空宇宙影響度を企業カラーで可視化。</p>
+          <p class="section-desc">コンバインドレシオ・航空営業利益率・規模・航空宇宙影響度を企業カラーで可視化。</p>
         </div>
       </section>
 
@@ -810,11 +803,11 @@ window.AeroRenderers = (() => {
           <span>30社 総合リーダーボード</span>
         </div>
         <div class="pill-strip" style="margin-bottom:12px;">
-          <button type="button" class="filter-pill ${mode === 'cr' ? 'active' : ''}" data-rank-mode="cr">保険 CR優秀順</button>
+          <button type="button" class="filter-pill ${mode === 'cr' ? 'active' : ''}" data-rank-mode="cr">保険 合算率優秀順</button>
           <button type="button" class="filter-pill ${mode === 'air_margin' ? 'active' : ''}" data-rank-mode="air_margin">航空・宇宙 営業利益率</button>
-          <button type="button" class="filter-pill ${mode === 'scale' ? 'active' : ''}" data-rank-mode="scale">事業規模 (USD換算)</button>
+          <button type="button" class="filter-pill ${mode === 'scale' ? 'active' : ''}" data-rank-mode="scale">事業規模 (ドル換算)</button>
           <button type="button" class="filter-pill ${mode === 'aviation' ? 'active' : ''}" data-rank-mode="aviation">航空・宇宙影響度</button>
-          <button type="button" class="filter-pill ${mode === 'roe' ? 'active' : ''}" data-rank-mode="roe">ROE・資本収益性</button>
+          <button type="button" class="filter-pill ${mode === 'roe' ? 'active' : ''}" data-rank-mode="roe">自己資本利益率</button>
           <button type="button" class="filter-pill ${mode === 'resilience' ? 'active' : ''}" data-rank-mode="resilience">災害・サイクル耐性</button>
         </div>
 
@@ -851,7 +844,7 @@ window.AeroRenderers = (() => {
             <div style="flex:1 1 280px;">
               <strong>${brandDot(activeBubble)} ${esc(activeBubble.name)}</strong> <span class="company-group-pill">${esc(activeBubble.groupLabel)}</span>
               <p style="margin:4px 0 0;font-size:12.5px;">${esc(activeBubble.highlight)}</p>
-              <span class="muted-text num">CR: ${activeBubble.kpis.combinedRatio ?? '-'}% · 規模: $${activeBubble.kpis.revenueUsdBn}B · 増収率: +${activeBubble.kpis.revenueGrowthPct}%</span>
+              <span class="muted-text num">コンバインドレシオ: ${activeBubble.kpis.combinedRatio ?? '-'}% · 規模: $${activeBubble.kpis.revenueUsdBn}B · 増収率: +${activeBubble.kpis.revenueGrowthPct}%</span>
             </div>
             <button type="button" class="btn-primary-sm" data-open-company="${esc(activeBubble.id)}">詳細図解を開く →</button>
           </div>
@@ -867,118 +860,202 @@ window.AeroRenderers = (() => {
     `;
   }
 
-  function renderNotesView(state) {
-    const savedList = Object.entries(state.savedNotes)
-      .map(([id, note]) => {
-        const art = state.news.find((n) => n.id === id);
-        if (art) return { id, note, kind: 'news', title: art.titleJa, date: art.date, badge: CATEGORY_LABELS[art.category] || art.category, sub: (art.summaryLines || [])[2] || '', url: art.url, impact: art.impact };
-        const inc = state.incidents.find((i) => i.id === id);
-        if (inc) return { id, note, kind: 'incident', title: `${inc.title} [${inc.registration}]`, date: inc.date, badge: inc.severityLabel, sub: inc.estimatedHullLoss, url: inc.url, impact: inc.impact };
-        return null;
-      })
-      .filter(Boolean);
+  function renderMsigView(state) {
+    const deep = state.msigDeep || {};
+    const metrics = deep.headlineMetrics || [];
+    const entities = deep.entities || [];
+    const timeline = deep.timeline || [];
+    const pillars = deep.strategicPillars || [];
+    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
 
-    const editingId = state.editingCompanyId || state.companies[0]?.id;
-    const editingComp = state.companies.find((c) => c.id === editingId) || state.companies[0];
-    const pulse = state.marketPulse || {};
+    const sec = state.msigSection || 'all';
+    const showOverseas = sec === 'all' || sec === 'platforms';
+    const showStrategy = sec === 'all' || sec === 'strategy';
+    const showNews = sec === 'all' || sec === 'news';
+
+    // Combine dedicated msig_news.json + any MS&AD items from daily news.json (deduped by URL)
+    const seenUrls = new Set();
+    const combinedNews = [];
+    (state.msigNews || []).forEach((item) => {
+      if (item.url && !seenUrls.has(item.url)) {
+        seenUrls.add(item.url);
+        combinedNews.push(item);
+      }
+    });
+    (state.news || []).forEach((art) => {
+      const hay = `${art.titleJa || ''} ${art.titleEn || ''} ${(art.summaryLines || []).join(' ')}`;
+      const isMsig = (art.companyIds || []).includes('ms-ad') || /三井住友海上|ms\s*amlin|msig|ms\s*reinsurance|w\.?\s*r\.?\s*berkley|barings/i.test(hay);
+      if (isMsig && art.url && !seenUrls.has(art.url)) {
+        seenUrls.add(art.url);
+        combinedNews.push({
+          id: art.id,
+          date: art.date,
+          entityTag: '自動収集・関連報道',
+          titleJa: art.titleJa,
+          summary: (art.summaryLines || []).slice(1).map((s) => s.replace(/^【[^】]+】/, '')).join(' / '),
+          url: art.url,
+          source: art.source,
+          pinned: false
+        });
+      }
+    });
+    combinedNews.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+
+    const msCompany = state.companies.find((c) => c.id === 'ms-ad');
 
     return `
-      <section class="section-header">
-        <div>
-          <h2 class="section-title">週次ニュース・ネタ帳 ＆ IR PDF更新スタジオ</h2>
-          <p class="section-desc">朝刊・事故トラッカーで★保存した記事にメモを残してMarkdown一括コピー。決算期のIR PDF反映もここから。</p>
+      <div class="msig-hero-banner">
+        <span class="msig-hero-kicker">GROUP DEEP DIVE · 三井住友海上 / MSIG 徹底解剖</span>
+        <h2 class="msig-hero-title">${esc(deep.groupTitle || '三井住友海上グループ（MSIG）深掘りインテリジェンス')}</h2>
+        <p class="msig-hero-sub">${esc(deep.groupSubtitle || '')}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;">
+          <span style="font-size:11px;opacity:0.88;">基準時点: ${esc(deep.asOf || '最新公表値準拠')}</span>
+          ${msCompany ? `<button type="button" class="btn-primary-sm" style="background:#FFFFFF;color:#003E7E;" data-open-company="ms-ad">MS&amp;AD 決算図解カードを開く →</button>` : ''}
+          <button type="button" class="btn-ghost-sm" style="color:#FFFFFF;border-color:rgba(255,255,255,0.45);" data-compare-preset="domestic">国内3メガ横比較へ →</button>
         </div>
-      </section>
+      </div>
 
-      <div class="notes-grid">
-        <div class="panel">
-          <div class="panel-title">
-            <span>週次ネタ帳 (${savedList.length}件)</span>
-            <div style="display:flex;gap:6px;">
-              <button id="btn-copy-markdown" type="button" class="btn-primary-sm">Markdownコピー</button>
+      <div class="pulse-grid">
+        ${metrics.map((m) => `
+          <div class="pulse-card">
+            <span class="pulse-label">${esc(m.label)}</span>
+            <span class="pulse-value num">${esc(m.value)}</span>
+            <span class="pulse-delta tone-${esc(m.tone || 'navy')}">${esc(m.delta)}</span>
+          </div>
+        `).join('')}
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="pill-strip" role="tablist" aria-label="MSIG深掘り表示切替">
+          <button type="button" class="filter-pill ${sec === 'all' ? 'active' : ''}" data-msig-section="all">すべて表示</button>
+          <button type="button" class="filter-pill ${sec === 'platforms' ? 'active' : ''}" data-msig-section="platforms">海外拠点＆資本提携 (${entities.length})</button>
+          <button type="button" class="filter-pill ${sec === 'strategy' ? 'active' : ''}" data-msig-section="strategy">2027年合併・戦略＆年表</button>
+          <button type="button" class="filter-pill ${sec === 'news' ? 'active' : ''}" data-msig-section="news">グループ最新動向 (${combinedNews.length}件)</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <span>2027年4月発足「三井住友海上グループ」全体構造 ＆ 海外直轄アーキテクチャ</span>
+          <span class="muted-text">国内統合 × 海外5大プラットフォーム × 資本提携</span>
+        </div>
+        <div class="svg-scroll-wrap">
+          ${window.AeroCharts.renderMsigArchitectureSvg()}
+        </div>
+      </div>
+
+      ${showOverseas ? `
+        <section class="section-header" style="margin-top:4px;">
+          <div>
+            <h3 class="section-title">海外プラットフォーム（MS Amlin・MSIG UK・MS Reinsurance 等）＆ 2大資本提携</h3>
+            <p class="section-desc">日系企業向け中心からロイズ・ロンドン・チューリッヒ・北米・ASEAN市場の非日系スペシャルティ覇権を狙う各社の実態</p>
+          </div>
+        </section>
+
+        <div class="msig-entity-grid">
+          ${entities.map((ent) => {
+            const accent = dark ? (ent.accentColorDark || ent.accentColor) : (ent.accentColor || '#005BAC');
+            return `
+              <article class="msig-entity-card" style="border-top:4px solid ${accent};">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap;">
+                  <div>
+                    <span class="msig-badge">${esc(ent.role)}</span>
+                    <h4 class="news-title" style="margin-top:6px;">${esc(ent.name)}</h4>
+                    <div class="muted-text" style="font-size:11px;">拠点: ${esc(ent.location)}</div>
+                  </div>
+                </div>
+
+                <div style="font-size:11.5px;color:var(--text-secondary);background:var(--bg-elevated);padding:7px 10px;border-radius:var(--radius-sm);">
+                  <strong>経営陣：</strong> ${esc(ent.leadership)}
+                </div>
+
+                <div class="msig-kpi-strip">
+                  ${(ent.kpis || []).map((k) => `
+                    <div class="msig-kpi-item">
+                      <span class="msig-kpi-label">${esc(k.label)}</span>
+                      <span class="msig-kpi-val num" style="color:${accent};">${esc(k.value)}</span>
+                      <span class="msig-kpi-sub">${esc(k.sub)}</span>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <ul class="msig-points-list">
+                  ${(ent.deepPoints || []).map((pt) => `<li>${esc(pt)}</li>`).join('')}
+                </ul>
+
+                <div class="callout-box" style="margin:0;border-left-color:${accent};">
+                  <strong>今後の注目論点・課題：</strong> ${esc(ent.watchpoints)}
+                </div>
+
+                <div style="display:flex;justify-content:flex-end;">
+                  <a class="source-link" href="${esc(ent.officialUrl)}" target="_blank" rel="noopener noreferrer">公式・詳細リリースを見る ↗</a>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${showStrategy ? `
+        <div class="charts-two-col">
+          <div class="panel">
+            <h3 class="panel-title">国内統合・ガバナンス刷新・航空宇宙4大テーマ深掘り</h3>
+            <div class="msig-pillar-grid" style="grid-template-columns:1fr;">
+              ${pillars.map((pl) => `
+                <article class="msig-pillar-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                    <strong style="font-size:13.5px;">${esc(pl.title)}</strong>
+                    <span class="msig-badge" style="flex-shrink:0;">${esc(pl.badge)}</span>
+                  </div>
+                  <p style="margin:0;font-size:12.5px;line-height:1.62;color:var(--text-secondary);">${esc(pl.summary)}</p>
+                </article>
+              `).join('')}
             </div>
           </div>
-          ${savedList.length ? `
-            <div style="display:flex;flex-direction:column;gap:10px;">
-              ${savedList.map((item) => `
-                <div class="note-item">
-                  <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
-                    <div>
-                      <span class="cat-badge ${item.kind === 'incident' ? 'cat-accidents' : 'cat-reinsurance'}">${esc(item.badge)}</span>
-                      <span class="muted-text num"> ${esc(item.date)} · ★${item.impact}</span>
-                      <div style="font-weight:800;font-size:13.5px;margin-top:4px;">${esc(item.title)}</div>
-                    </div>
-                    <button type="button" class="btn-ghost-sm" data-toggle-star="${esc(item.id)}">削除</button>
+
+          <div class="panel">
+            <h3 class="panel-title">2025年〜2028年 グループ大変革ロードマップ</h3>
+            <div class="msig-timeline">
+              ${timeline.map((item) => `
+                <div class="msig-timeline-item">
+                  <div class="msig-timeline-top">
+                    <strong class="num" style="font-size:12.5px;color:#005BAC;">${esc(item.date)}</strong>
+                    <span class="tag-pill">${esc(item.tag)}</span>
                   </div>
-                  <input class="note-memo-input" type="text" data-note-memo="${esc(item.id)}" placeholder="自分の1行メモ・顧客への提案ポイントを入力..." value="${esc(item.note.memo || '')}" />
-                  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px;">
-                    <span class="muted-text">${esc(item.sub)}</span>
-                    <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;white-space:nowrap;">元記事 ↗</a>
-                  </div>
+                  <div style="font-weight:800;font-size:13px;">${esc(item.title)}</div>
+                  <p style="margin:0;font-size:12px;line-height:1.55;color:var(--text-secondary);">${esc(item.detail)}</p>
                 </div>
               `).join('')}
             </div>
-          ` : '<div class="empty-box">まだネタ帳に記事がありません。「朝刊」や「事故・損害」で☆保存するとここにストックされます。</div>'}
-        </div>
-
-        <div style="display:flex;flex-direction:column;gap:14px;">
-          <div class="panel">
-            <h3 class="panel-title">IR PDF・決算データ クイック更新スタジオ</h3>
-            <p class="muted-text" style="margin-bottom:10px;">
-              決算期はAntigravityに公開IR PDFを渡して「更新して」と頼むか、<code>python3 scripts/parse_ir_pdf.py your_ir.pdf --company id --write</code> を実行して更新できます。
-            </p>
-            ${editingComp ? `
-              <form id="ir-edit-form" class="form-grid">
-                <label class="field-label">
-                  対象企業を選択 (全30社)
-                  <select id="ir-edit-company" class="field-input">
-                    ${state.companies.map((c) => `<option value="${esc(c.id)}" ${c.id === editingComp.id ? 'selected' : ''}>${esc(c.name)} (${esc(c.latestPeriod)})</option>`).join('')}
-                  </select>
-                </label>
-                <div class="form-grid form-grid-2">
-                  <label class="field-label">
-                    最新決算期
-                    <input name="latestPeriod" class="field-input" value="${esc(editingComp.latestPeriod)}" />
-                  </label>
-                  <label class="field-label">
-                    ${editingComp.metricType === 'insurer' ? 'Combined Ratio (%)' : '営業利益率 (%)'}
-                    <input name="mainRatio" type="number" step="0.1" class="field-input num" value="${esc(editingComp.metricType === 'insurer' ? editingComp.kpis.combinedRatio : editingComp.kpis.operatingMarginPct)}" />
-                  </label>
-                </div>
-                <div class="form-grid form-grid-2">
-                  <label class="field-label">
-                    事業規模 (USD Bn)
-                    <input name="revenueUsdBn" type="number" step="0.01" class="field-input num" value="${esc(editingComp.kpis.revenueUsdBn)}" />
-                  </label>
-                  <label class="field-label">
-                    増収率 (YoY %)
-                    <input name="revenueGrowthPct" type="number" step="0.1" class="field-input num" value="${esc(editingComp.kpis.revenueGrowthPct)}" />
-                  </label>
-                </div>
-                <label class="field-label">
-                  一言ハイライトカード
-                  <textarea name="highlight" rows="2" class="field-textarea">${esc(editingComp.highlight)}</textarea>
-                </label>
-                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
-                  <button type="submit" class="btn-primary-sm">この端末に即時反映</button>
-                  <button id="btn-download-companies" type="button" class="btn-outline" style="flex:0 0 auto;">companies.json を書出し</button>
-                  <button id="btn-reset-overrides" type="button" class="btn-ghost-sm">ローカル上書リセット</button>
-                </div>
-              </form>
-            ` : ''}
           </div>
+        </div>
+      ` : ''}
 
-          <div class="panel">
-            <h3 class="panel-title">毎日06:00 JST 自動更新 ＆ iPhoneホーム画面</h3>
-            <div class="callout-box callout-box-teal" style="margin-bottom:10px;">
-              <div><strong>最終更新：</strong> <span class="num">${esc(pulse.lastUpdatedJst || '読込中')}</span></div>
-              <div><strong>収録規模：</strong> 企業${state.companies.length}社 · 事故${state.incidents.length}件 · 人物${state.peopleMoves.length}件 · 朝刊${state.news.length}本</div>
-              <div><strong>スケジュール：</strong> ${esc(pulse.nextRunJst || '毎日 06:00 JST (GitHub Actions)')}</div>
+      ${showNews ? `
+        <div class="panel">
+          <div class="panel-title">
+            <span>三井住友海上グループ・MS Amlin・MSIG UK・MS Re 関連ニュース (${combinedNews.length}件)</span>
+            <span class="muted-text">毎日06:00 JST 自動収集＆キュレーション</span>
+          </div>
+          ${combinedNews.length ? `
+            <div class="msig-news-list">
+              ${combinedNews.map((n) => `
+                <article class="msig-news-row">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                      <span class="msig-badge">${esc(n.entityTag || 'MSIGグループ')}</span>
+                      <span class="muted-text num" style="margin:0;">${esc(n.date)} · ${esc(n.source)}</span>
+                    </div>
+                    <a class="source-link" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;white-space:nowrap;">記事を読む ↗</a>
+                  </div>
+                  <div style="font-weight:800;font-size:13.5px;line-height:1.45;">${esc(n.titleJa)}</div>
+                  ${n.summary ? `<p style="margin:0;font-size:12px;color:var(--text-secondary);line-height:1.55;">${esc(n.summary)}</p>` : ''}
+                </article>
+              `).join('')}
             </div>
-            <button id="btn-open-pwa-from-notes" type="button" class="btn-solid" style="width:100%;">iPhoneホーム画面への追加手順を見る</button>
-          </div>
+          ` : '<div class="empty-box">関連ニュースを読み込んでいます...</div>'}
         </div>
-      </div>
+      ` : ''}
     `;
   }
 
@@ -997,18 +1074,18 @@ window.AeroRenderers = (() => {
 
       <div class="kpi-trio">
         <div class="kpi-cell">
-          <span class="kpi-cell-label">${isIns ? 'Combined Ratio' : '営業利益率 / EBIT'}</span>
+          <span class="kpi-cell-label">${isIns ? 'コンバインドレシオ' : '営業利益率'}</span>
           <span class="kpi-cell-value num">${isIns ? `${company.kpis.combinedRatio}%` : `${company.kpis.operatingMarginPct}%`}</span>
-          <span class="kpi-cell-sub">${isIns ? `損害 ${company.kpis.lossRatio}% / 事業費 ${company.kpis.expenseRatio}%` : esc(company.accountingNote)}</span>
+          <span class="kpi-cell-sub">${isIns ? `損害率 ${company.kpis.lossRatio}% / 事業費率 ${company.kpis.expenseRatio}%` : esc(company.accountingNote)}</span>
         </div>
         <div class="kpi-cell">
-          <span class="kpi-cell-label">規模 (USD換算)</span>
+          <span class="kpi-cell-label">事業規模 (ドル換算)</span>
           <span class="kpi-cell-value num">${revStr}</span>
           <span class="kpi-cell-sub">${esc(company.kpis.revenueLocal)}</span>
         </div>
         <div class="kpi-cell">
-          <span class="kpi-cell-label">利益トピック / ROE</span>
-          <span class="kpi-cell-value num">ROE ${company.kpis.roePct}%</span>
+          <span class="kpi-cell-label">利益トピック / 資本効率</span>
+          <span class="kpi-cell-value num">自己資本利益率 ${company.kpis.roePct}%</span>
           <span class="kpi-cell-sub">${esc(company.kpis.netProfitLocal)}</span>
         </div>
       </div>
@@ -1019,7 +1096,7 @@ window.AeroRenderers = (() => {
           ${window.AeroCharts.renderCompanyHistorySvg(company)}
         </div>
         <div class="panel">
-          <h4 class="panel-title" style="font-size:13.5px;">事業規模（USD換算）3年推移</h4>
+          <h4 class="panel-title" style="font-size:13.5px;">事業規模（米ドル換算）3年推移</h4>
           ${window.AeroCharts.renderCompanyRevenueSvg(company)}
         </div>
       </div>
@@ -1045,7 +1122,7 @@ window.AeroRenderers = (() => {
       </div>
 
       <div>
-        <div style="font-size:12.5px;font-weight:800;margin-bottom:6px;">伸ばしている領域（Growth Engines）</div>
+        <div style="font-size:12.5px;font-weight:800;margin-bottom:6px;">伸ばしている領域</div>
         <div class="engine-tags">
           ${(company.growthEngines || []).map((g) => `<span class="engine-tag">${esc(g)}</span>`).join('')}
         </div>
@@ -1088,6 +1165,7 @@ window.AeroRenderers = (() => {
       ` : ''}
 
       <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:6px;border-top:1px solid var(--border-color);">
+        ${company.id === 'ms-ad' ? `<button type="button" class="btn-primary-sm" style="background:#005BAC;color:#FFFFFF;" data-open-msig="true">MSIG深掘りページを開く →</button>` : ''}
         <button type="button" class="btn-outline ${isSelected ? 'selected' : ''}" data-toggle-compare="${esc(company.id)}">
           ${isSelected ? '✓ 横比較に追加済' : '＋ 横比較ラボに追加'}
         </button>
@@ -1102,10 +1180,10 @@ window.AeroRenderers = (() => {
     renderIncidentsView,
     renderIncidentModalBody,
     renderPeopleView,
+    renderMsigView,
     renderEarningsView,
     renderCompareView,
     renderRankingsView,
-    renderNotesView,
     renderCompanyModalBody
   };
 })();

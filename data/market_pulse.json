@@ -1,13 +1,13 @@
 {
-  "lastUpdatedJst": "2026-12-06 09:01 JST",
+  "lastUpdatedJst": "2026-12-06 09:55 JST",
   "nextRunJst": "毎日 06:00 JST (GitHub Actions 自動更新)",
   "automationMode": "RSS Auto-Ingest + JP Auto-Brief",
   "metrics": [
     {
       "id": "aviation-market",
-      "label": "航空保険市況 (H1-H2'26)",
-      "value": "選別軟化 / War高止まり",
-      "delta": "GA Q2 -5〜6% / Aerospace横ばい",
+      "label": "航空保険市況 （2026年上期〜下期）",
+      "value": "選別ソフト化 / 戦争危険高止まり",
+      "delta": "一般航空 第2四半期 -5〜6% / Aerospace横ばい",
       "tone": "amber"
     },
     {
@@ -19,21 +19,21 @@
     },
     {
       "id": "lloyds-cr",
-      "label": "Lloyd's 市場平均 CR",
-      "value": "87.6% (FY25) → 90.8% (H1'26)",
+      "label": "Lloyd's 市場平均 コンバインドレシオ",
+      "value": "87.6% (2025年度) → 90.8% (2026年上期)",
       "delta": "基礎損害率 +2.8pt (51.1%)",
       "tone": "navy"
     },
     {
       "id": "reins-cr",
-      "label": "欧州4大再保険 P&C CR",
+      "label": "欧州4大再保険 損保コンバインドレシオ",
       "value": "78.5% 〜 84.8%",
       "delta": "2027/1月更改は-5〜10%ソフト化観測",
       "tone": "positive"
     }
   ],
   "totalArticles": 44,
-  "autoFetchedCount": 32,
+  "autoFetchedCount": 38,
   "feedStats": [
     {
       "name": "Reinsurance News",
@@ -67,8 +67,8 @@
     },
     {
       "name": "Google News (Aviation/Space Insurance)",
-      "status": "error: HTTPError",
-      "fetched": 0
+      "status": "ok",
+      "fetched": 4
     },
     {
       "name": "Google News (Aviation People Moves)",
@@ -79,6 +79,16 @@
       "name": "Google News (国内損保・決算)",
       "status": "ok",
       "fetched": 3
+    },
+    {
+      "name": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+      "status": "ok",
+      "fetched": 5
+    },
+    {
+      "name": "Google News (三井住友海上 / MS&AD)",
+      "status": "ok",
+      "fetched": 4
     },
     {
       "name": "Google News (Aerospace & Airline Earnings)",
@@ -92,8 +102,8 @@
     },
     {
       "name": "Google News (Aviation & Space Incidents)",
-      "status": "error: HTTPError",
-      "fetched": 0
+      "status": "ok",
+      "fetched": 4
     },
     {
       "name": "Google News (Reinsurance / Lloyd's)",
@@ -101,7 +111,8 @@
       "fetched": 4
     }
   ],
-  "totalIncidents": 9,
-  "totalPeopleMoves": 10,
-  "totalCompanies": 30
+  "totalIncidents": 13,
+  "totalPeopleMoves": 17,
+  "totalCompanies": 30,
+  "totalMsigNews": 17
 }

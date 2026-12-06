@@ -1,19 +1,18 @@
 (() => {
   const STORAGE_KEYS = {
     theme: 'aero_insure_theme_v1',
-    notes: 'aero_insure_notes_v1',
     compare: 'aero_insure_compare_v1',
-    overrides: 'aero_insure_company_overrides_v1',
     watchedPeople: 'aero_insure_watched_people_v1'
   };
 
   const state = {
     activeTab: 'morning',
     companies: [],
-    baseCompanies: [],
     news: [],
     incidents: [],
     peopleMoves: [],
+    msigDeep: null,
+    msigNews: [],
     earningsUpdates: [],
     marketPulse: null,
     newsCategory: 'all',
@@ -26,14 +25,13 @@
     peopleDomain: 'all',
     peopleQuery: '',
     onlyWatchedPeople: false,
+    msigSection: 'all',
     companyGroup: 'all',
     companySort: 'cr',
     compareIds: ['tokio-marine', 'ms-ad', 'sompo'],
     rankingMode: 'cr',
-    mapSelectedId: 'tokio-marine',
-    savedNotes: {},
+    mapSelectedId: 'ms-ad',
     watchedPeople: {},
-    editingCompanyId: 'tokio-marine',
     modalCompanyId: null,
     modalIncidentId: null
   };
@@ -83,27 +81,6 @@
     }, 2600);
   }
 
-  function applyOverrides(baseList) {
-    const overrides = loadStorage(STORAGE_KEYS.overrides, {});
-    return baseList.map((comp) => {
-      const ov = overrides[comp.id];
-      if (!ov) return structuredClone(comp);
-      const merged = structuredClone(comp);
-      if (ov.latestPeriod) merged.latestPeriod = ov.latestPeriod;
-      if (ov.highlight) merged.highlight = ov.highlight;
-      if (ov.revenueUsdBn != null) merged.kpis.revenueUsdBn = Number(ov.revenueUsdBn);
-      if (ov.revenueGrowthPct != null) merged.kpis.revenueGrowthPct = Number(ov.revenueGrowthPct);
-      if (ov.mainRatio != null) {
-        if (merged.metricType === 'insurer') {
-          merged.kpis.combinedRatio = Number(ov.mainRatio);
-        } else {
-          merged.kpis.operatingMarginPct = Number(ov.mainRatio);
-        }
-      }
-      return merged;
-    });
-  }
-
   async function fetchJson(url) {
     let res = await fetch(url, { cache: 'no-store' }).catch(() => null);
     if (!res || !res.ok) {
@@ -116,20 +93,23 @@
   }
 
   async function loadAllData() {
-    const [companiesData, newsData, incidentsData, peopleData, updatesData, pulseData] = await Promise.all([
+    const [companiesData, newsData, incidentsData, peopleData, msigDeepData, msigNewsData, updatesData, pulseData] = await Promise.all([
       fetchJson('./data/companies.json'),
       fetchJson('./data/news.json'),
       fetchJson('./data/incidents.json').catch(() => []),
       fetchJson('./data/people_moves.json').catch(() => []),
+      fetchJson('./data/msig_deep.json').catch(() => null),
+      fetchJson('./data/msig_news.json').catch(() => []),
       fetchJson('./data/earnings_updates.json').catch(() => []),
       fetchJson('./data/market_pulse.json').catch(() => null)
     ]);
 
-    state.baseCompanies = companiesData;
-    state.companies = applyOverrides(state.baseCompanies);
+    state.companies = companiesData;
     state.news = newsData;
     state.incidents = incidentsData;
     state.peopleMoves = peopleData;
+    state.msigDeep = msigDeepData;
+    state.msigNews = msigNewsData;
     state.earningsUpdates = updatesData;
     state.marketPulse = pulseData;
 
@@ -137,14 +117,6 @@
     if (badgeText && state.marketPulse?.lastUpdatedJst) {
       badgeText.textContent = state.marketPulse.lastUpdatedJst;
     }
-  }
-
-  function updateNotesBadges() {
-    const count = Object.keys(state.savedNotes).length;
-    const desk = document.getElementById('notes-badge-desktop');
-    const mob = document.getElementById('notes-badge-mobile');
-    if (desk) desk.textContent = count ? `${count}件保存` : '週次ストック';
-    if (mob) mob.textContent = count ? `ネタ(${count})` : 'ネタ帳';
   }
 
   function updateCompareDock() {
@@ -258,22 +230,6 @@
     }
   }
 
-  function toggleStar(itemId) {
-    if (state.savedNotes[itemId]) {
-      delete state.savedNotes[itemId];
-      showToast('ネタ帳から削除しました');
-    } else {
-      state.savedNotes[itemId] = { savedAt: new Date().toISOString().slice(0, 10), memo: '' };
-      showToast('週次ネタ帳に保存しました ★');
-    }
-    saveStorage(STORAGE_KEYS.notes, state.savedNotes);
-    updateNotesBadges();
-    render();
-    if (state.modalIncidentId) {
-      openIncidentModal(state.modalIncidentId);
-    }
-  }
-
   function toggleWatchPerson(personId) {
     if (state.watchedPeople[personId]) {
       delete state.watchedPeople[personId];
@@ -286,57 +242,6 @@
     render();
   }
 
-  async function copyWeeklyMarkdown() {
-    const entries = Object.entries(state.savedNotes)
-      .map(([id, note]) => {
-        const art = state.news.find((n) => n.id === id);
-        if (art) return { note, title: art.titleJa, source: art.source, date: art.date, url: art.url, impact: art.impact, lines: art.summaryLines || [] };
-        const inc = state.incidents.find((i) => i.id === id);
-        if (inc) return { note, title: `${inc.title} [${inc.registration}]`, source: inc.source, date: inc.date, url: inc.url, impact: inc.impact, lines: [`機種: ${inc.aircraftModel} / 場所: ${inc.location}`, `死傷: ${inc.casualtyDetail}`, `Hull: ${inc.estimatedHullLoss} / 賠償: ${inc.estimatedLiabilityLoss}`] };
-        return null;
-      })
-      .filter(Boolean);
-
-    if (!entries.length) {
-      showToast('コピーする記事がありません');
-      return;
-    }
-
-    const today = new Date().toISOString().slice(0, 10);
-    const lines = [`# 航空宇宙・保険 週次ニュースネタ帳 (${today})`, ''];
-    entries.forEach((e, idx) => {
-      lines.push(`## ${idx + 1}. ${e.title} [★${e.impact}]`);
-      lines.push(`- 出典: ${e.source} (${e.date}) — ${e.url}`);
-      e.lines.forEach((s) => lines.push(`- ${s}`));
-      if (e.note.memo) lines.push(`- **自分メモ:** ${e.note.memo}`);
-      lines.push('');
-    });
-
-    const md = lines.join('\n');
-    try {
-      await navigator.clipboard.writeText(md);
-      showToast('週次ネタ帳Markdownをコピーしました');
-    } catch {
-      const ta = document.createElement('textarea');
-      ta.value = md;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      ta.remove();
-      showToast('週次ネタ帳Markdownをコピーしました');
-    }
-  }
-
-  function downloadCompaniesJson() {
-    const blob = new Blob([JSON.stringify(state.companies, null, 2)], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'companies.json';
-    a.click();
-    URL.revokeObjectURL(a.href);
-    showToast('更新版 companies.json をダウンロードしました');
-  }
-
   function render() {
     const container = document.getElementById('view-container');
     if (!container) return;
@@ -347,17 +252,16 @@
       container.innerHTML = window.AeroRenderers.renderIncidentsView(state);
     } else if (state.activeTab === 'people') {
       container.innerHTML = window.AeroRenderers.renderPeopleView(state);
+    } else if (state.activeTab === 'msig') {
+      container.innerHTML = window.AeroRenderers.renderMsigView(state);
     } else if (state.activeTab === 'earnings') {
       container.innerHTML = window.AeroRenderers.renderEarningsView(state);
     } else if (state.activeTab === 'compare') {
       container.innerHTML = window.AeroRenderers.renderCompareView(state);
     } else if (state.activeTab === 'rankings') {
       container.innerHTML = window.AeroRenderers.renderRankingsView(state);
-    } else if (state.activeTab === 'notes') {
-      container.innerHTML = window.AeroRenderers.renderNotesView(state);
     }
 
-    updateNotesBadges();
     updateCompareDock();
   }
 
@@ -366,6 +270,21 @@
       const tabBtn = e.target.closest('[data-tab]');
       if (tabBtn) {
         switchTab(tabBtn.dataset.tab);
+        return;
+      }
+
+      const openMsig = e.target.closest('[data-open-msig]');
+      if (openMsig) {
+        closeCompanyModal();
+        closeIncidentModal();
+        switchTab('msig');
+        return;
+      }
+
+      const msigSec = e.target.closest('[data-msig-section]');
+      if (msigSec) {
+        state.msigSection = msigSec.dataset.msigSection;
+        render();
         return;
       }
 
@@ -421,7 +340,11 @@
         if (preset) {
           state.compareIds = [...preset.ids];
           saveStorage(STORAGE_KEYS.compare, state.compareIds);
-          render();
+          if (state.activeTab !== 'compare') {
+            switchTab('compare');
+          } else {
+            render();
+          }
         }
         return;
       }
@@ -437,12 +360,6 @@
       if (bubble) {
         state.mapSelectedId = bubble.dataset.bubbleId;
         render();
-        return;
-      }
-
-      const starBtn = e.target.closest('[data-toggle-star]');
-      if (starBtn) {
-        toggleStar(starBtn.dataset.toggleStar);
         return;
       }
 
@@ -481,29 +398,6 @@
         switchTab('compare');
         return;
       }
-
-      if (e.target.id === 'btn-copy-markdown') {
-        copyWeeklyMarkdown();
-        return;
-      }
-
-      if (e.target.id === 'btn-download-companies') {
-        downloadCompaniesJson();
-        return;
-      }
-
-      if (e.target.id === 'btn-reset-overrides') {
-        localStorage.removeItem(STORAGE_KEYS.overrides);
-        state.companies = applyOverrides(state.baseCompanies);
-        render();
-        showToast('ローカルの仮編集をリセットしました');
-        return;
-      }
-
-      if (e.target.id === 'btn-open-pwa-from-notes') {
-        openPwaModal();
-        return;
-      }
     });
 
     document.addEventListener('input', (e) => {
@@ -534,12 +428,6 @@
           fresh.focus();
           fresh.setSelectionRange(pos, pos);
         }
-      } else if (e.target.dataset.noteMemo) {
-        const id = e.target.dataset.noteMemo;
-        if (state.savedNotes[id]) {
-          state.savedNotes[id].memo = e.target.value;
-          saveStorage(STORAGE_KEYS.notes, state.savedNotes);
-        }
       }
     });
 
@@ -550,29 +438,6 @@
       } else if (e.target.id === 'incident-jp-select') {
         state.incidentJpFilter = e.target.value;
         render();
-      } else if (e.target.id === 'ir-edit-company') {
-        state.editingCompanyId = e.target.value;
-        render();
-      }
-    });
-
-    document.addEventListener('submit', (e) => {
-      if (e.target.id === 'ir-edit-form') {
-        e.preventDefault();
-        const fd = new FormData(e.target);
-        const id = state.editingCompanyId;
-        const overrides = loadStorage(STORAGE_KEYS.overrides, {});
-        overrides[id] = {
-          latestPeriod: String(fd.get('latestPeriod') || '').trim(),
-          mainRatio: Number(fd.get('mainRatio')),
-          revenueUsdBn: Number(fd.get('revenueUsdBn')),
-          revenueGrowthPct: Number(fd.get('revenueGrowthPct')),
-          highlight: String(fd.get('highlight') || '').trim()
-        };
-        saveStorage(STORAGE_KEYS.overrides, overrides);
-        state.companies = applyOverrides(state.baseCompanies);
-        render();
-        showToast('決算数値を更新しました（ブラウザに反映済）');
       }
     });
 
@@ -615,7 +480,6 @@
   async function init() {
     const savedTheme = loadStorage(STORAGE_KEYS.theme, 'light');
     applyTheme(savedTheme);
-    state.savedNotes = loadStorage(STORAGE_KEYS.notes, {});
     state.watchedPeople = loadStorage(STORAGE_KEYS.watchedPeople, {});
     const savedCompare = loadStorage(STORAGE_KEYS.compare, null);
     if (Array.isArray(savedCompare) && savedCompare.length) {

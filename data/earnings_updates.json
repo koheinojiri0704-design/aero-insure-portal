@@ -49,8 +49,8 @@
     "date": "2026-12-04",
     "companyId": "swiss-re",
     "companyName": "Swiss Re",
-    "headline": "2027年財務目標を発表：純利益$4.2B超・P&C Re CR<87%へ",
-    "deltaNote": "H1'26 CR 76.7%の絶好調を踏まえ、競争激化を織り込んだ規律目標を提示。",
+    "headline": "2027年財務目標を発表：純利益$4.2B超・損保再保険コンバインドレシオ<87%へ",
+    "deltaNote": "2026年上期 コンバインドレシオ 76.7%の絶好調を踏まえ、競争激化を織り込んだ規律目標を提示。",
     "url": "https://www.reinsurancene.ws/swiss-re-targets-net-income-of-more-than-4-2bn-in-2027-and-pc-re-combined-ratio-below-87/"
   },
   {
@@ -59,7 +59,7 @@
     "companyId": "sompo",
     "companyName": "SOMPO HD",
     "headline": "IR説明会「変革から飛躍へ」：SIH海外利益が国内を逆転",
-    "deltaNote": "SIH FY25修正利益$1.74B (CR 82.1%)、運用資産$33.1B。AI運用改革を推進。",
+    "deltaNote": "SIH 2025年度修正利益$1.74B (コンバインドレシオ 82.1%)、運用資産$33.1B。AI運用改革を推進。",
     "url": "https://www.sompo-hd.com/-/media/hd/files/doc/pdf/ir/2026/ir_20261119_1.pdf?la=ja-JP"
   },
   {
@@ -67,8 +67,8 @@
     "date": "2026-11-12",
     "companyId": "munich-re",
     "companyName": "Munich Re",
-    "headline": "9M'26純利益€5.7Bで通期目標を€6.6Bへ+€300M上方修正",
-    "deltaNote": "P&C Re CR<80%、Global Specialty Insurance CR<90%の通期見通し。",
+    "headline": "2026年1〜9月期純利益€5.7Bで通期目標を€6.6Bへ+€300M上方修正",
+    "deltaNote": "損保再保険コンバインドレシオ<80%、Global Specialty Insurance コンバインドレシオ90%未満の通期見通し。",
     "url": "https://www.reinsurancene.ws/munich-re-posts-net-result-of-e5-7bn-for-9m26-as-insurance-revenue-rises/"
   },
   {
@@ -76,8 +76,8 @@
     "date": "2026-11-09",
     "companyId": "hannover-re",
     "companyName": "Hannover Re",
-    "headline": "9M'26純利益+6.9%の€2.1B、大型損害は予算€2.3B未満で推移",
-    "deltaNote": "年率ROI 3.7%で通期€2.7B超・P&C CR<87%ガイダンスを確約。",
+    "headline": "2026年1〜9月期純利益+6.9%の€2.1B、大型損害は予算€2.3B未満で推移",
+    "deltaNote": "年率ROI 3.7%で通期€2.7B超・損保コンバインドレシオ<87%ガイダンスを確約。",
     "url": "https://www.reinsurancene.ws/hannover-re-delivers-7-rise-in-net-income-pc-cor-improves-with-large-losses-below-budget/"
   },
   {
@@ -85,7 +85,7 @@
     "date": "2026-11-04",
     "companyId": "lancashire",
     "companyName": "Lancashire",
-    "headline": "9M'26収益$1.41B＆特別配当$182M（$0.75/株）を宣言",
+    "headline": "2026年1〜9月期収益$1.41B＆特別配当$182M（$0.75/株）を宣言",
     "deltaNote": "通期ROE10%台後半を維持しつつ余剰資本を株主還元。",
     "url": "https://www.reinsurancene.ws/lancashires-9m26-insurance-revenue-edges-up-0-7-to-1-41bn-as-premiums-dip/"
   },
@@ -94,7 +94,7 @@
     "date": "2026-09-03",
     "companyId": "lloyds-market",
     "companyName": "Lloyd's Market",
-    "headline": "H1'26 GWP £34.7B・CR 90.8%、基礎損害率は51.1%へ+2.8pt上昇",
+    "headline": "2026年上期 総収入保険料 £34.7B・コンバインドレシオ 90.8%、基礎損害率は51.1%へ+2.8pt上昇",
     "deltaNote": "大型損失減で90.8%確保も、料率低下の稼得影響が表面化し始めている。",
     "url": "https://www.lloyds.com/insights/media-centre/press-releases/lloyds-announces-half-year-results-2026"
   }

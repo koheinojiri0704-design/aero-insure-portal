@@ -1780,3 +1780,205 @@ button {
   color: var(--teal);
 }
 
+/* ============================================================
+   MSIG深掘り (三井住友海上グループ・インテリジェンス)
+   ============================================================ */
+
+.msig-hero-banner {
+  background: linear-gradient(135deg, #003E7E 0%, #005BAC 55%, #0072CE 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-md);
+}
+
+[data-theme="dark"] .msig-hero-banner {
+  background: linear-gradient(135deg, #0F294A 0%, #15437D 55%, #1D5CA8 100%);
+  border: 1px solid rgba(56, 152, 236, 0.35);
+}
+
+.msig-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 3px 10px;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.msig-hero-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #FFFFFF;
+}
+
+.msig-hero-sub {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.msig-entity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 14px;
+}
+
+.msig-entity-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.msig-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 480px) {
+  .msig-kpi-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+.msig-kpi-item {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.msig-kpi-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.msig-kpi-val {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.msig-kpi-sub {
+  font-size: 10.5px;
+  color: var(--text-secondary);
+  line-height: 1.35;
+}
+
+.msig-points-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.msig-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-left: 3px solid #005BAC;
+  padding-left: 14px;
+  margin-left: 4px;
+}
+
+[data-theme="dark"] .msig-timeline {
+  border-left-color: #3898EC;
+}
+
+.msig-timeline-item {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.msig-timeline-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.msig-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+  gap: 12px;
+}
+
+.msig-pillar-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid #005BAC;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="dark"] .msig-pillar-card {
+  border-top-color: #3898EC;
+}
+
+.msig-news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msig-news-row {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.msig-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  background: rgba(0, 91, 172, 0.12);
+  color: #005BAC;
+}
+
+[data-theme="dark"] .msig-badge {
+  background: rgba(56, 152, 236, 0.18);
+  color: #60A5FA;
+}
+
+
