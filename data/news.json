@@ -1,5 +1,253 @@
 [
   {
+    "id": "auto-76498c2ef8c1",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "Data: Airbus Must Make Record December Deliveries To Meet Annual Target - Aviation Week",
+    "titleEn": "Data: Airbus Must Make Record December Deliveries To Meet Annual Target - Aviation Week",
+    "summaryLines": [
+      "【事実】Data: Airbus Must Make Record December Deliveries To Meet Annual Target - Aviation Week",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3N5NVpmR0JqdzVhSm4xcFlQdTZHSGtfOHhwMW5WS3Zmc3lYNEZJZGtzTkJCMzR1YUtqMHpqNEhkdWtOQ2kwVVgzQzBtekk3MTlNWjJjcWZLYV9nYkdIMkdKOXpQcVdCalFrejBCM2RCMUVzMHJaWEV0U1lacFpmLVpwa0tZdVNYemlvbW5TQ2hzdkotVFFkeGVxTFpJVzI5RHFtbmZmR2YwMDRqUG9YTnRYNlY?oc=5",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-630a5a8c9a35",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+    "titleEn": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+    "summaryLines": [
+      "【事実】Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+      "【背景】The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff fr…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-0a063a3b3d61",
+    "date": "2026-12-08",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Pilot who dropped leaflets over Cuba safe after Everglades belly landing",
+    "titleEn": "Pilot who dropped leaflets over Cuba safe after Everglades belly landing",
+    "summaryLines": [
+      "【事実】Pilot who dropped leaflets over Cuba safe after Everglades belly landing",
+      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/havana-leaflet-pilot-florida-everglades-landing",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-ceb8031bdc90",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Air Europa exercises options for 20 Airbus A350-900 aircraft",
+    "titleEn": "Air Europa exercises options for 20 Airbus A350-900 aircraft",
+    "summaryLines": [
+      "【事実】Air Europa exercises options for 20 Airbus A350-900 aircraft",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/air-europa-exercises-options-for-20-airbus-a350-900-aircraft",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f65394aa2e3a",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Royal Navy to launch Talon jet-powered combat drone from carrier in 2027",
+    "titleEn": "Royal Navy to launch Talon jet-powered combat drone from carrier in 2027",
+    "summaryLines": [
+      "【事実】Royal Navy to launch Talon jet-powered combat drone from carrier in 2027",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-c9a08664b317",
+    "date": "2026-12-08",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Standard Chartered Suffers Extended Online Outage After Cyberattacks",
+    "titleEn": "Standard Chartered Suffers Extended Online Outage After Cyberattacks",
+    "summaryLines": [
+      "【事実】Standard Chartered Suffers Extended Online Outage After Cyberattacks",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f626649fabac",
+    "date": "2026-12-08",
+    "category": "people",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "titleEn": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "summaryLines": [
+      "【事実】British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "【背景】Britain’s spy chief warned Saturday of “potentially catastrophic risks” surrounding artificial intelligence and sai…",
+      "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/07/894772.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-9917727c0889",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Airbus deliveries increase 22% to 88 in November - marketscreener.com",
+    "titleEn": "Airbus deliveries increase 22% to 88 in November - marketscreener.com",
+    "summaryLines": [
+      "【事実】Airbus deliveries increase 22% to 88 in November - marketscreener.com",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlVSakVCbU5kUTNzajdtSGp2aTdLdFJHU3pHa1lsdVhvbDZKMmQ2eUdtdmJBa3YyOTVYeTlFMm9GNXdXY3FLTUxwR2lVdmdxZU41d2Z2WUg2QnJ1Y3VGTGZFTnhmOEgzcndTdTdaWVlhQ0oyRzN6V3NPQ2RwaVo4SVVHVERyaGpXQlRrZy05bEtmZVVWQ1Y2eHBVdkhNaEVFSXc?oc=5",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-91f452b5698b",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "November 2026 Commercial Aircraft Manufacturing Intelligence: Production Trends & Delivery Outlook - Forecast International",
+    "titleEn": "November 2026 Commercial Aircraft Manufacturing Intelligence: Production Trends & Delivery Outlook - Forecast International",
+    "summaryLines": [
+      "【事実】November 2026 Commercial Aircraft Manufacturing Intelligence: Production Trends & Delivery Outlook - Forecast International",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOenRwT2V3Wm5sNC11elU2cmlWQ0JFdUlZZzZTcGhHWW5UTFpOTHNpMjlwY2tFMHVBSUtWTjl5YWZPRFJnTkZ0S2lWeEgxcHptMlhfQjl1WGxicnVQWkhPQjhvZDF3RzI1SEtmWEI3eElxN3EydlVlNVJmZi1TYVN6dVlLOW1EcDBWdlRLVS11QjFFd2NTbmp4bkFwRWxQUFdCa2xJUm9mam9UajFRbkF2QmtvZU1ILUlwZkVSdFdTNVlTR3pVcGU5MmFoXzBaQTNva1dUSnQzaEU1blJjY0czd0FveDBVTkE?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-c9f5b2069846",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Airbus delivers 88 aircraft in November but needs busiest month ever to hit 2026 target - Aerospace Global News",
+    "titleEn": "Airbus delivers 88 aircraft in November but needs busiest month ever to hit 2026 target - Aerospace Global News",
+    "summaryLines": [
+      "【事実】Airbus delivers 88 aircraft in November but needs busiest month ever to hit 2026 target - Aerospace Global News",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjc0QkVSRjlYSkVWOVJhMVVVQmdXTmNQNVhqbTBtSm5POVp3RjBWckozTzVRZGN3bWhJaEFTekVENUZzQV9VVVJ1OVFkaktBS1NRRTZJLVNWaEhIZVBJVFBZbzZXYkFld2RPdlkxRTdncjFIN1FlN1luaEo3LWhjUzN3?oc=5",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-49c98d8403c5",
+    "date": "2026-12-07",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft",
+    "titleEn": "China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft",
+    "summaryLines": [
+      "【事実】China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f210d88931c7",
+    "date": "2026-12-07",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "India Supertanker Among Vessels Attacked off UAE During Weekend",
+    "titleEn": "India Supertanker Among Vessels Attacked off UAE During Weekend",
+    "summaryLines": [
+      "【事実】India Supertanker Among Vessels Attacked off UAE During Weekend",
+      "【背景】Indian-flagged crude oil tanker Desh Viraat was targeted on December 5 in an unknown projectile attack at the Fujai…",
+      "【市場示唆】Emiratesをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/07/894757.htm",
+    "companyIds": [
+      "emirates"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-eab114d4fbdf",
+    "date": "2026-12-07",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "MS Reinsurance adds former Everest underwriter to Bermuda team - Intelligent Insurer",
+    "titleEn": "MS Reinsurance adds former Everest underwriter to Bermuda team - Intelligent Insurer",
+    "summaryLines": [
+      "【事実】MS Reinsurance adds former Everest underwriter to Bermuda team - Intelligent Insurer",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHFsNnhVd0RrdEVGNWFBejJaVE5mdlJGeDFOU3RGdFM4ZTNwU2Vxc1BvM3RlQkJibG5Dbnl3T3JVRHBtZGgxVkk4TXFVeWxuVG54Mi0ybmswSnREbXpnSTZDVF9KNWpwOHV6UnVlT3hNMl8xVW94QU1qSERhaVhRQkRsX0NndEwtM2hFd3Q1UUgwSkZrbTZlTkY5X3BQZw?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-746c4ef42996",
     "date": "2026-12-07",
     "category": "reinsurance",
@@ -412,6 +660,26 @@
     "isEarnings": false
   },
   {
+    "id": "auto-ba4f27293e62",
+    "date": "2026-12-04",
+    "category": "reinsurance",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "【フラッシュ】三井住友海上火災保険 海山裕社長 合併で新たな価値提供 - 山陽新聞",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】【フラッシュ】三井住友海上火災保険 海山裕社長 合併で新たな価値提供 - 山陽新聞",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ITjQ3VmpmSWx1SUdCUGFWbG5nalMwTUdLYm93bHFFNnJrWFRGbzcxZ1VLUXU4NXByRHpLNmdQWHNMSng2akJETk1wMjBYWjZGeVE?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-7139de84f3cd",
     "date": "2026-12-04",
     "category": "reinsurance",
@@ -581,272 +849,6 @@
     "source": "Google News (Aerospace & Airline Earnings)",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDlMT3R6dWV0dTZPeHdRc2VrcG1uWnZxV1JfWVN2QnV3YmhoRW9NYVUxc1dsSGxGQ2lTalpWam1GS0JneTJvRVM4bDBXU2ppNnBjMG5YeHA4bFRvYWx3bFVlcW53dnhsRkhLaXpHbDZKeVBxOTBDdkgxWW9aZGxfczVrdzBHYWNuMUw4T25tMzBzb3hLajNwVmd5TmpoVnVmU2ZWMVBVREd4ZE53eWRJVXc0NkFyaUtXY0pzYlJsRzZGd2xvakRPTHAxZjE3VnM?oc=5",
     "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-1feb74739fcb",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "東京海上ダイレクトの自動車保険、2027年1月から継続時のインターネット割引は4500円から8000円と4000円に分かれる - Yahoo!ニュース",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】東京海上ダイレクトの自動車保険、2027年1月から継続時のインターネット割引は4500円から8000円と4000円に分かれる - Yahoo!ニュース",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】東京海上HDをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (国内損保・決算)",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LVpBZjAtNjdEbndNaXFiTnkyNEFzX2hseng4TVBvWl9udXVCei1jS1NjeUJFVDNFMExvQ3p6UDJLR3MyOUNRcVBJTTZfekhCZVZFdGpvVjk5dWJPZ2ZEd3JaVEx0YXZ5aUZjWE5XQ21aVDdKa29ZU0NNN1VJcTQ?oc=5",
-    "companyIds": [
-      "tokio-marine"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-6e81a0c0344a",
-    "date": "2026-12-04",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Cimarron 社、AURORA Resilient Space ミドルウェアに AdaCore の SPARK Pro を選択",
-    "titleEn": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-    "summaryLines": [
-      "【事実】Cimarron 社、AURORA Resilient Space ミドルウェアに AdaCore の SPARK Pro を選択",
-      "【背景】Ada 言語の正式に検証可能なサブセットである SPARK は、軌道上レジリエント アプリケーション向けアドバンスト ユニファイド ランタイム製品、AURORA の制御クリティカル コアとしてシマロンによって採用されました。[…]…",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-55937553ede9",
-    "date": "2026-12-04",
-    "category": "people",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "2027 年の宇宙と宇宙産業への脅威",
-    "titleEn": "The threats to space and the space industry in 2027",
-    "summaryLines": [
-      "【事実】2027 年の宇宙と宇宙産業への脅威",
-      "【背景】このエピソードでは、SpaceNews の年次アイコン アワードで、SpaceNews の Jeff Foust が、True Anomaly の CEO である Even Rogers および Katalyst Space の …",
-      "【市場示唆】人材の移動先に各社の引受強化領域とキャパシティ戦略が表れやすく、実務上の要チェック情報。"
-    ],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-51703bcdc1a8",
-    "date": "2026-12-04",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "打ち上げプレビュー: SpaceX ファルコン 9 ロケットがカナダのレーダー画像衛星をケープカナベラルから打ち上げる",
-    "titleEn": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-    "summaryLines": [
-      "【事実】打ち上げプレビュー: SpaceX ファルコン 9 ロケットがカナダのレーダー画像衛星をケープカナベラルから打ち上げる",
-      "【背景】ケープカナベラル宇宙軍基地のパッド40からのMDAコーラスミッションのファルコン9の打ち上げは、東部標準時午前7時55分（協定世界時1255時）、29分の開始時間に予定されている。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "Spaceflight Now",
-    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-20cba6937237",
-    "date": "2026-12-04",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "フレア航空は、Avia Solutions Groupおよびフェニックスと協力協定を締結",
-    "titleEn": "Flair Airlines signs cooperation agreement with Avia Solutions Group and Phoenix",
-    "summaryLines": [
-      "【事実】フレア航空は、Avia Solutions Groupおよびフェニックスと協力協定を締結",
-      "【背景】フルサービスの航空機リース会社であるフェニックス・アビエーション・キャピタル、カナダで最も手頃な価格で信頼できる航空会社であるフレア航空、そしてアヴィア・ソリューションズ…ポスト・フレア航空がアヴィア・ソリューションズ・グループと…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/flair-airlines-signs-cooperation-agreement-with-avia-solutions-group-and-phoenix",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-dcae758420f9",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "エストニア、ロシアが戦時中にバルト海へのアクセスを失うリスクがあると警告",
-    "titleEn": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
-    "summaryLines": [
-      "【事実】エストニア、ロシアが戦時中にバルト海へのアクセスを失うリスクがあると警告",
-      "【背景】エストニア首相はロシアに対し、戦争が起きた場合にはフィンランド湾が遮断され、ロシア海峡の閉鎖を彷彿とさせる形でモスクワの石油タンカー艦隊が立ち往生するリスクがあると警告した。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/04/894630.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-d7ce92dec5a3",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ウールワース、オーストラリアの顧客1,400万人のデータがサイバー侵害で流出と発表",
-    "titleEn": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
-    "summaryLines": [
-      "【事実】ウールワース、オーストラリアの顧客1,400万人のデータがサイバー侵害で流出と発表",
-      "【背景】オーストラリアのスーパーマーケットチェーン、ウールワースは金曜日、サイバー犯罪者が同国の人口の約半数の個人記録を含むデータベースにアクセスしたと発表した。これは一連の世界的なデータ侵害の最新事例である。この国のトップ食料品店は、ハ…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "seed-scor-exco-dec03",
-    "date": "2026-12-03",
-    "category": "people",
-    "impact": 4,
-    "pinned": true,
-    "titleJa": "SCORが2027-29年次期戦略計画に向けてグループ経営執行委員会メンバーの刷新・人事異動を発表",
-    "titleEn": "SCOR announces Group Executive Committee changes ahead of 27-29 strategic plan",
-    "summaryLines": [
-      "【事実】仏再保険大手SCORは12月3日、2027〜2029年の次期中期戦略計画の策定・実行に向けた経営執行陣刷新を公表。",
-      "【背景】2025年度はP&C成長+7.4%・コンバインドレシオ 82.3%と回復を遂げており、次期計画ではさらなる資本効率とリスク分散を追求する狙い。",
-      "【市場示唆】欧州4大再保険が軒並み2027〜2030年戦略を始動する中、専門ライン（SCOR Business Solutions）の配分変化に注目。"
-    ],
-    "source": "Reinsurance News",
-    "url": "https://www.reinsurancene.ws/scor-announces-group-executive-committee-changes-ahead-of-27-29-strategic-plan/",
-    "companyIds": [
-      "scor"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "seed-dubai-gulf-aviation-dec03",
-    "date": "2026-12-03",
-    "category": "accidents",
-    "impact": 4,
-    "pinned": true,
-    "titleJa": "中東・湾岸地域の航空インフラ運航リスク：地政学緊張下でリスク計画と航空保険・戦争条項の統合が急務に",
-    "titleEn": "Dubai Risk Experts: Planning and Insurance Integration Key to Gulf Aviation Resilience",
-    "summaryLines": [
-      "【事実】ドバイのリスク専門家は、湾岸・中東空域の緊張長期化を受け、運航計画と航空戦争（War Risk）保険の統合管理が不可欠と指摘。",
-      "【背景】AM Bestのロイズ評価でも、中東インフラ標的化が長引けば主要再保険・戦争保険市場であるロイズに損失波及の恐れと警告。",
-      "【市場示唆】一般の機体・賠償料率がソフト化する中でも、紛争周辺空域の機体戦争危険およびAVN52拡張料率は高止まり・条件厳格化が続く。"
-    ],
-    "source": "Avi-Go",
-    "url": "https://avi-go.com/news/articles/73729e2ac5ff2dc8187e6fe26eabc93a",
-    "companyIds": [
-      "lloyds-market",
-      "atrium",
-      "allianz"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b8645158f67e",
-    "date": "2026-12-03",
-    "category": "reinsurance",
-    "impact": 5,
-    "pinned": false,
-    "titleJa": "デール・アンダーライティング・パートナーズの買収を通じて全米がロイズ市場に参入 - 再保険ニュース",
-    "titleEn": "Nationwide to enter Lloyd’s marketplace through Dale Underwriting Partners acquisition - Reinsurance News",
-    "summaryLines": [
-      "【事実】デール・アンダーライティング・パートナーズの買収を通じて全米がロイズ市場に参入 - 再保険ニュース",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】Lloyd's市場をはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Reinsurance / Lloyd's)",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdTBlWk13VElTQW03YnZxa1ZjamM4WlpIblJsS0Y4Y3dBRmRnSWpxX1R0a2Y4VEtrckFOeVdHaVB2MjI5NUk2VXVKUGh0OFlPYVhCV05Lak44UUEzRUZWeGZLTDZTdkZ0d1BmMWo0Znc2QnQxWUZ6MzVXTkU1ZEtGV28yMXVZOGN2Rjgwc0dPVWhJMk4weXo1cmswQndlMlFLRFVMWGM1M2NuWlJCd1R3TlJsNTVlZw?oc=5",
-    "companyIds": [
-      "lloyds-market"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-c552c9770538",
-    "date": "2026-12-03",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "ゼネラリは2025～2027年の目標を上回る業績を目指す：フィッチ - 再保険ニュース",
-    "titleEn": "Generali on track to outperform 2025-2027 targets: Fitch - Reinsurance News",
-    "summaryLines": [
-      "【事実】ゼネラリは2025～2027年の目標を上回る業績を目指す：フィッチ - 再保険ニュース",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Reinsurance / Lloyd's)",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWJSZXVNTmcxdWtWNHNJMEU1eV9RUkVadFJSZmdTNmdWQ2hOVVJDdXhrSWpIQThjZTdrUlRtVGhpSDJUVHpPbmNkYndRYUZ3SnNzYjhSZjVrSUFuSWhIOS1PZ081eFpRa1FrSGxsSHlwWVJyejVORmQ3Q2dfX0JlYU45RldIOFB2b1U0Y2J3?oc=5",
-    "companyIds": [],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-4eafc9f4cfa9",
-    "date": "2026-12-03",
-    "category": "people",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "MSIG USA、今年2回目の契約でIFCの70億ドルの信用保険制度に参加 - 保険事業",
-    "titleEn": "MSIG USA joins IFC's $7 billion credit insurance facility in its second deal this year - Insurance Business",
-    "summaryLines": [
-      "【事実】MSIG USA、今年2回目の契約でIFCの70億ドルの信用保険制度に参加 - 保険事業",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYkdTWElXQ3JLU1NwWUhPZ0ZOa1lPdnhDa2gwSHpGTDYzUmZVT2w1ME1XYnZHckdTY3pySlJIY3Rkb1JfVFpNTW9UdldyVE1kMF9xTWtOYmFJVWR5b29ZSUxhaTEzQndzZWxjTFdmZXZlMmJqcl93SkR5dVR6b1hZd1I2d0FJVVBnRmU0X19jYmQ3RzJRdGVueDF4WDNQWk9CY2FHdmFmajlKQnE4LWl2Y0Z6c2dubnpQelVuZXNEVHBhSTdCS2xCbmRxMkxxYm40ejI0WmlSYnZGWlRIREk1U25qOHR3ck9FckxJ?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b744f3bb6150",
-    "date": "2026-12-03",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "インドの航空会社、航空保険料の高騰に直面 - Business Insurance",
-    "titleEn": "Indian airlines face rising aviation premiums - Business Insurance",
-    "summaryLines": [
-      "【事実】インドの航空会社、航空保険料の高騰に直面 - Business Insurance",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzY4VmZlSjlqUFVIRzdjYWtVd0tEMUQ4ZTdqR09HZ3RCWWtTSnJUcWlrQ3ZjRWtkQ1A5TXJtRnE1eWJGNlkyb2pfRjFPZnc2bFh1WjFsX1dqNU4taVNkWF9HVXNnV2hTVnkzM1JhN1I3eGlUXy10U0wzMnduRGhWcDNuVmtEWG8?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-beb8ba0c1177",
-    "date": "2026-12-03",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "MS Reinsurance、投資プラットフォームの開発支援にマーシュ氏を任命 - Captive Insurance Times",
-    "titleEn": "MS Reinsurance appoints Marsh to help develop investment platform - Captive Insurance Times",
-    "summaryLines": [
-      "【事実】MS Reinsurance、投資プラットフォームの開発支援にマーシュ氏を任命 - Captive Insurance Times",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjJOazUyb0pOazVwWFZWc3I2Vk9QUVVnbnhEeFlhUkNJVzlFLXgzbDVrVFF2NEo5Q0dLa1p4ejUxY3hRM2JxdHRrQW9ET0tsQWpmTDk3RzhJT0czYWhEcDJRUGlCSVNES1JnTm9kLTNtbkhKYXRRZzlaMVBqR1lFWERSZFlzYmNRZmJ5Ym5XTXo1dFljelBGNEUwcVc5SUZscnBCa1ctUmpyNVgwRXRfQVVQdDNvVWdJNWVHaGZja0ZuMDd1OHpFNWRKX0NUaDVUVHNmUkptLWtCM2UxUlhV?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
     "isEarnings": false
   }
 ]

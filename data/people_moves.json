@@ -1,5 +1,24 @@
 [
   {
+    "id": "ppl-auto-f626649fabac",
+    "date": "2026-12-08",
+    "personName": "British Spy Chief",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "保険・航空宇宙業界 (報道参照)",
+    "toRole": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber D",
+    "significance": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead / Britain’s spy chief warned Saturday of “potentially catastrophic risks” surrounding artificial intelligence and sai…",
+    "companyIds": [],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/07/894772.htm",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-5a6a2f0adc6d",
     "date": "2026-12-04",
     "personName": "MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社",
@@ -163,6 +182,25 @@
     "source": "Insurance Business UK",
     "url": "https://www.insurancebusinessmag.com/uk/news/construction-engineering/msig-uk-adds-construction-and-marine-cargo-to-its-london-market-buildout-596617.aspx",
     "pinned": true
+  },
+  {
+    "id": "ppl-auto-692b3768bbad",
+    "date": "2026-11-01",
+    "personName": "Insurance Business",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "保険・航空宇宙業界 (報道参照)",
+    "toRole": "Genworth names Upton as CEO as McInerney retires after 14 years ",
+    "significance": "Genworth names Upton as CEO as McInerney retires after 14 years - Insurance Business / 専門種目（航空・宇宙・スペシャルティ）におけるアンダーライター／経営幹部の人材異動。",
+    "companyIds": [],
+    "source": "Google News (Aviation People Moves)",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTW8ya01WMTU3bXMxWEhwQk5YSkY4dWRnMTA1Zk1PS1pDX2hDSmRub0VpcTVNN2JYR3ZsQzBwUHVpNEV6eDVBb0NDY1hYTHNnMVhOZ25zalVyUEFSblBPT3RQZVlWb3B4cGg4bHFJY3BWN2F1Tm9pRDJMbTNhWTBDVG5EMWtOX2R4dVRQeWtqUUs5cVplR3dqZU1ZNngxd0laWjVZNEVoOG81SndOOHpPQVJLOUstUUdQemx5MEhDdkJCRnZaZk4zMXFmRWhoYW8?oc=5",
+    "pinned": false
   },
   {
     "id": "pm-gallagher-saunders-2026",
