@@ -1,5 +1,38 @@
 [
   {
+    "id": "inc-auto-ca68b8df3a89",
+    "date": "2026-12-09",
+    "severity": "incident",
+    "severityLabel": "重大インシデント",
+    "domain": "aviation",
+    "impact": 3,
+    "pinned": false,
+    "title": "ネスレ、スイスの新たな事件でサイバー攻撃の可能性を調査",
+    "operator": "要確認 (自動抽出)",
+    "aircraftModel": "報道参照 (機種確認中)",
+    "registration": "調査・公表待ち",
+    "location": "報道ソース参照 (自動収集)",
+    "fatalities": 0,
+    "injuries": 0,
+    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+    "japanCoverageStatus": "unreported_jp",
+    "japanCoverageLabel": "海外報道中心 (国内報道未確認)",
+    "japanCoverageDetail": "海外の航空・保険メディア / 調査関連フィードより自動抽出。",
+    "summary": "ネスレ、スイスの新たな事件でサイバー攻撃の可能性を調査",
+    "detailedReport": [
+      "ネスレ、スイスの新たな事件でサイバー攻撃の可能性を調査",
+      "ネスレSAは「サイバーセキュリティ事件」の可能性を調査しており、世界最大の食品メーカーはハッカーの標的となっているスイスの大企業リストの中で最も新しい企業となった。キットカットバーとマギーのメーカー…",
+      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+      "原題: Nestle Probes Possible Cyberattack in New Swiss Incident"
+    ],
+    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+    "companyIds": [],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm"
+  },
+  {
     "id": "inc-da62-eitcn-2026",
     "date": "2026-11-30",
     "severity": "incident",

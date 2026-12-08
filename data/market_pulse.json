@@ -1,5 +1,5 @@
 {
-  "lastUpdatedJst": "2026-12-08 06:50 JST",
+  "lastUpdatedJst": "2026-12-09 06:48 JST",
   "nextRunJst": "毎日 06:00 JST (GitHub Actions 自動更新)",
   "automationMode": "RSS Auto-Ingest + JP Auto-Brief",
   "metrics": [
@@ -33,7 +33,7 @@
     }
   ],
   "totalArticles": 44,
-  "autoFetchedCount": 40,
+  "autoFetchedCount": 44,
   "feedStats": [
     {
       "name": "Reinsurance News",
@@ -111,8 +111,8 @@
       "fetched": 4
     }
   ],
-  "totalIncidents": 15,
-  "totalPeopleMoves": 19,
+  "totalIncidents": 16,
+  "totalPeopleMoves": 20,
   "totalCompanies": 30,
   "totalMsigNews": 24
 }

@@ -1,5 +1,153 @@
 [
   {
+    "id": "auto-2f238b90cced",
+    "date": "2026-12-09",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Craft Prospect はスマート、セキュア、スペースの基盤を構築します",
+    "titleEn": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "summaryLines": [
+      "【事実】Craft Prospect はスマート、セキュア、スペースの基盤を構築します",
+      "【背景】宇宙の未来は、インテリジェントで、接続され、安全です。 衛星ネットワークの能力が向上し、ミッション要件がますます複雑になるにつれて、通信事業者は、より優れた自律性、より高いパフォーマンスを可能にするテクノロジーを必要としています。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "SpaceNews",
+    "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-4e6e1c9dcea5",
+    "date": "2026-12-09",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "新規受注が引き渡しを上回り、ボーイングの納入が減少",
+    "titleEn": "Boeing deliveries slip as new orders outpace handovers",
+    "summaryLines": [
+      "【事実】新規受注が引き渡しを上回り、ボーイングの納入が減少",
+      "【背景】ボーイング社が昨年の合計を上回り、2018年以来最高の年間納入実績を達成するには、2026年12月までに32件の納入が必要である。新規受注が引き渡しを上回っているため、ボーイング社納入後の実績はエアロタイムで最初に掲載された。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/boeing-november-2026-orders-deliveries",
+    "companyIds": [
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-aa17b2de6f3f",
+    "date": "2026-12-09",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "国防総省、マッハ5試験後にオーストラリアに2機目の極超音速機を発注",
+    "titleEn": "Pentagon orders second Australian hypersonic aircraft after Mach 5 test",
+    "summaryLines": [
+      "【事実】国防総省、マッハ5試験後にオーストラリアに2機目の極超音速機を発注",
+      "【背景】オーストラリアの航空宇宙企業ハイパーソニックスは、国防総省の国防イノベーションユニット（DIU）との継続契約を締結し、マッハ5テストが最初にエアロタイムに掲載された後、ポスト国防総省がオーストラリアに2機目の極超音速機を発注した。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/pentagon-australian-hypersonic-aircraft-dart-ae",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-ca68b8df3a89",
+    "date": "2026-12-09",
+    "category": "accidents",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ネスレ、スイスの新たな事件でサイバー攻撃の可能性を調査",
+    "titleEn": "Nestle Probes Possible Cyberattack in New Swiss Incident",
+    "summaryLines": [
+      "【事実】ネスレ、スイスの新たな事件でサイバー攻撃の可能性を調査",
+      "【背景】ネスレSAは「サイバーセキュリティ事件」の可能性を調査しており、世界最大の食品メーカーはハッカーの標的となっているスイスの大企業リストの中で最も新しい企業となった。キットカットバーとマギーのメーカー…",
+      "【市場示唆】機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-67073c273a8d",
+    "date": "2026-12-09",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "VW、再建推進で金融サービス部門を銀行に統合へ",
+    "titleEn": "VW to Fold Financial Services Arm Into its Bank in Restructuring Push",
+    "summaryLines": [
+      "【事実】VW、再建推進で金融サービス部門を銀行に統合へ",
+      "【背景】フォルクスワーゲンAGは、自動車メーカーの経営合理化の一環として、金融サービス部門を銀行部門に統合することで金融事業を簡素化している。車両金融、リース、保険を提供するフォルクスワーゲン・ファイナンシャル・サービスAGの再編…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/08/894954.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-aa26aa2d2373",
+    "date": "2026-12-09",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "生命保険トップに聞く SOMPOひまわり生命 久米康樹社長｢強みの健康増進型をさらに進化させていく｣ - 東洋経済オンライン",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】生命保険トップに聞く SOMPOひまわり生命 久米康樹社長｢強みの健康増進型をさらに進化させていく｣ - 東洋経済オンライン",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95YU4wUlhzU2dadWcxZHhJWUs3d1hHQm1nN1hZVk0ydnRSNERwWjBvT3ZTUGc4bzRRa2pNZDNrY1V2MXY5R3NhTDc2SFpVN2xKRHlUbXdvRHZHSEY3bVZV?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-e615c2413af0",
+    "date": "2026-12-09",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Volt、MS Amlin’s Little 主導によるエネルギー責任バインダーを立ち上げる - The Insurer",
+    "titleEn": "Volt launches energy liability binder led by MS Amlin’s Little - The Insurer",
+    "summaryLines": [
+      "【事実】Volt、MS Amlin’s Little 主導によるエネルギー責任バインダーを立ち上げる - The Insurer",
+      "【背景】Volt、MS Amlin の Little The Insurer 主導によるエネルギー責任バインダーを発売",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2l2cnBGRVpZdlpLQk83aE9LMzRpMU9ZWjExMHMwVUlVZDhnNHk1bFY1QXF2OGNLdTVxbURKbVR2a0NpSkw0S1JxVmJiRUtMNFJBYTk3b2Z6U2VMaXl4MmJCejNPT0FENnZ5VHFvd3pGd1A0NkJKMm5taEtwSVAzZHlKNW01dW80QldaNzUxQW9QOFRrWVNPWmg2ZXV3ZkxKNjRCbUpTMHJYbkJzQ1dxZ3ZybUJXZ3NVenFYcVdB?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-96914bf52e04",
+    "date": "2026-12-08",
+    "category": "reinsurance",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "セジウィック氏、サプライチェーンの緊張、地政学、限られたMRO能力により航空保険の請求コストが上昇していると語る - Avi-Go",
+    "titleEn": "Supply Chain Strain, Geopolitics and Limited MRO Capacity Are Raising Aviation Insurance Claim Costs, Sedgwick Says - Avi-Go",
+    "summaryLines": [
+      "【事実】セジウィック氏、サプライチェーンの緊張、地政学、限られたMRO能力により航空保険の請求コストが上昇していると語る - Avi-Go",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (Aviation/Space Insurance)",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00b3RUXy1Cekxjc0hodDZqdF9abUoyOE84cjFVR2hpZjVFOTdZZEhnYkEtSTVoSzZ3QmVqa2Y4WUNiS09SRFV3SF9hUW1WNjM5U09rUzNHczZKdE1qWkU0MGE4SXppU25pWng3YlVXc29VLUU?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
     "id": "auto-76498c2ef8c1",
     "date": "2026-12-08",
     "category": "oem_space",
@@ -16,6 +164,98 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3N5NVpmR0JqdzVhSm4xcFlQdTZHSGtfOHhwMW5WS3Zmc3lYNEZJZGtzTkJCMzR1YUtqMHpqNEhkdWtOQ2kwVVgzQzBtekk3MTlNWjJjcWZLYV9nYkdIMkdKOXpQcVdCalFrejBCM2RCMUVzMHJaWEV0U1lacFpmLVpwa0tZdVNYemlvbW5TQ2hzdkotVFFkeGVxTFpJVzI5RHFtbmZmR2YwMDRqUG9YTnRYNlY?oc=5",
     "companyIds": [
       "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-46d455652900",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "NASAのローマ望遠鏡からの最初の画像は、宇宙の前例のない詳細を捉えています",
+    "titleEn": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+    "summaryLines": [
+      "【事実】NASAのローマ望遠鏡からの最初の画像は、宇宙の前例のない詳細を捉えています",
+      "【背景】ローマンの 2.4 メートル (7.9 フィート) の主鏡はハッブル宇宙望遠鏡と同じサイズで、その画像は比較的鮮明です。しかし、300メガピクセルの広視野計からの各フレームは、満月よりも広い空をカバーしており、その視野はハッブルの…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-0f91e4492813",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ハンファ、ChunmooおよびThunderyロケットシステムでSafranおよびMBDAと提携",
+    "titleEn": "Hanwha partners with Safran and MBDA on Chunmoo and Thundery rocket systems",
+    "summaryLines": [
+      "【事実】ハンファ、ChunmooおよびThunderyロケットシステムでSafranおよびMBDAと提携",
+      "【背景】韓国のハンファ・エアロスペースは、サフラン・エレクトロニクス・アンド・ディフェンスおよびMBDAと覚書(MOU)を締結した…ハンファがチュンムおよびサンダーリーロケットシステムに関してサフランおよびMBDAと提携した記事は、Aer…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/hanwha-safran-mbda-chunmoo-thundart-partnership",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-36aa6bd301ae",
+    "date": "2026-12-08",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "AMAC Aerospace が ACJ319 と Gogo Galileo FDX を適合させる「最初の MRO」となる",
+    "titleEn": "AMAC Aerospace becomes ‘first MRO’ to fit ACJ319 with Gogo Galileo FDX",
+    "summaryLines": [
+      "【事実】AMAC Aerospace が ACJ319 と Gogo Galileo FDX を適合させる「最初の MRO」となる",
+      "【背景】AMACエアロスペースは、これが世界で初めて設置されたメンテナンス、修理、オーバーホール（MRO）施設であると述べています…ポストAMACエアロスペースは、ACJ319にGogo Galileo FDXを搭載する「最初のMRO」に…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/amac-aerospace-first-mro-acj319-gogo-galileo-fdx",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-63dca5450230",
+    "date": "2026-12-08",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "市場/報道: マーシュ、世界的な原子力エネルギー拡大のための3億ドルの施設を立ち上げ",
+    "titleEn": "Markets/Coverages: Marsh Launches $300M Facility for Global Nuclear Energy Expansion",
+    "summaryLines": [
+      "【事実】市場/報道: マーシュ、世界的な原子力エネルギー拡大のための3億ドルの施設を立ち上げ",
+      "【背景】保険ブローカーのマーシュは、エネルギー安全保障とデジタルインフラストラクチャーの強化に対する需要が高まる中、世界的な原子力開発の次の波を支援するため、3億ドルの損害保険制度の立ち上げを発表した。各国が低炭素電力とエネルギーを追求す…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/08/894936.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-e7f17eca1196",
+    "date": "2026-12-08",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "東京海上、「サイバー防御」支援サービス参入へ…攻撃受けた際の「即時遮断」など中小事業者にノウハウ提供 - au Webポータル",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】東京海上、「サイバー防御」支援サービス参入へ…攻撃受けた際の「即時遮断」など中小事業者にノウハウ提供 - au Webポータル",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】東京海上HDをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yUGpvWjRTT25aVWNjaGVfcnpTM2FWWjMxRElSdTBDbTZlWU5qTTdyUXZubU85Tk51S25BZ25NM0NOeUwxWU4zYUdwWDJDOEhVV3NJeGRNaGplSnBIT0xiMXlaLWpLR2ozR0Rra0J3?oc=5",
+    "companyIds": [
+      "tokio-marine"
     ],
     "isEarnings": false
   },
@@ -184,6 +424,26 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjc0QkVSRjlYSkVWOVJhMVVVQmdXTmNQNVhqbTBtSm5POVp3RjBWckozTzVRZGN3bWhJaEFTekVENUZzQV9VVVJ1OVFkaktBS1NRRTZJLVNWaEhIZVBJVFBZbzZXYkFld2RPdlkxRTdncjFIN1FlN1luaEo3LWhjUzN3?oc=5",
     "companyIds": [
       "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-b9d19d45659d",
+    "date": "2026-12-07",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "リケジョneo（375）三井住友海上火災保険・岩永睦深（いわなが・むつみ）さん - 日刊工業新聞",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】リケジョneo（375）三井住友海上火災保険・岩永睦深（いわなが・むつみ）さん - 日刊工業新聞",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vdDd0eVY4RXE3M0VNNmpXWXp5dUR3ZmRjLTliZmJkNjJBSnNpcThYV0wxSXVSaXRTUTBrTlNKMm1NMm9XNFh4ZHkxUFNMLXFwTld1a2xVN1Y?oc=5",
+    "companyIds": [
+      "ms-ad"
     ],
     "isEarnings": false
   },
@@ -571,283 +831,6 @@
     ],
     "source": "Insurance Journal Int'l",
     "url": "https://www.insurancejournal.com/news/international/2026/12/04/894652.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "seed-wingbird-texas-crash-dec05",
-    "date": "2026-12-05",
-    "category": "accidents",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "テキサス州スカリー近郊でWing Bird Aviation運航機が墜落、一般航空分野の重大事故調査が進行",
-    "titleEn": "Wing Bird Aviation Says It Is 'Heartbroken' After Fatal Plane Crash Near Scurry, Texas",
-    "summaryLines": [
-      "【事実】12月2日に米テキサス州スカリー近郊でWing Bird Aviationの運航機が墜落し、FAAおよびNTSBによる事故原因調査が開始された。",
-      "【背景】米国一般航空（General Aviation）では2026年11〜12月にかけて小型機・ビジネスジェットの重大事故が相次いで報告されている。",
-      "【市場示唆】WTWは2026年下期のGA保険料率を競争的と分析する一方、米国陪審評決の高額化（ソーシャルインフレ）が賠償層を圧迫。"
-    ],
-    "source": "Avi-Go",
-    "url": "https://avi-go.com/news/articles/f647cbad7ecf0459ab72947eab9a7de3",
-    "companyIds": [
-      "chubb",
-      "aig"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "seed-swissre-2027-targets",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 5,
-    "pinned": true,
-    "titleJa": "Swiss Reが2027年業績目標を発表：純利益42億ドル超・P&C再保険CR 87%未満、1月更改での競争激化も織り込む",
-    "titleEn": "Swiss Re targets net income of more than $4.2bn in 2027 and P&C Re combined ratio below 87%",
-    "summaryLines": [
-      "【事実】Swiss Reは2027年目標としてグループ純利益42億ドル超・P&C再保険コンバインドレシオ87%未満を公表した。",
-      "【背景】2026年上期にCR 76.7%と記録的好調を収めた一方、2027年1月更改での料率競争（ソフト化）を見据え保守的な目標線を設定。",
-      "【市場示唆】優良キャパシティ余剰が進む中でもNatCat分野では選別拡大余地を見ており、再保険市場の規律維持が試される。"
-    ],
-    "source": "Reinsurance News",
-    "url": "https://www.reinsurancene.ws/swiss-re-targets-net-income-of-more-than-4-2bn-in-2027-and-pc-re-combined-ratio-below-87/",
-    "companyIds": [
-      "swiss-re"
-    ],
-    "isEarnings": true
-  },
-  {
-    "id": "seed-space-insurance-orbital-2026",
-    "date": "2026-12-04",
-    "category": "oem_space",
-    "impact": 5,
-    "pinned": true,
-    "titleJa": "宇宙保険市場の2026年現在地：年間保険料約5.5億ドルに対し2025年損害は約5億ドル、料率は機体価額の5〜12%圏へ",
-    "titleEn": "Space Insurance Cost: 5–12% of Satellite Value (2026) amid $500M annual claims",
-    "summaryLines": [
-      "【事実】宇宙保険の市場規模は年間約5.5億ドルに対し2025年損害が約5億ドルに達し、打上げ・軌道上料率は価額の5〜12%で推移。",
-      "【背景】2026年打上げ286件の大半（メガコンステレーション等）が無保険・自家保険である一方、大型商業/政府衛星の単発損失が収支を直撃。",
-      "【市場示唆】市場全体のキャパは一部回復傾向にあるものの、引受会社はパラメータック型や実証実績ある打上げ機への選別を強めている。"
-    ],
-    "source": "Orbital Radar",
-    "url": "https://orbitalradar.com/space-economy/space-insurance-market",
-    "companyIds": [
-      "axa-xl",
-      "atrium",
-      "hiscox",
-      "lloyds-market"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "seed-spacex-radar-launch-dec04",
-    "date": "2026-12-04",
-    "category": "oem_space",
-    "impact": 4,
-    "pinned": true,
-    "titleJa": "SpaceX Falcon 9、カナダのレーダー地球観測衛星群と謎のペイロードをケープカナベラルから打上げ成功",
-    "titleEn": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-    "summaryLines": [
-      "【事実】SpaceXは12月4日、ケープカナベラルSLC-40からカナダの地球観測レーダー衛星4基と非公開衛星1基の軌道投入に成功。",
-      "【背景】2026年のFalcon 9高頻度打上げは異次元の信頼性を維持し、11月末には同一射場から32時間間隔で2機連続打上げも達成。",
-      "【市場示唆】Falcon 9の成功実績が打上げ保険料率の安定要因となる一方、宇宙保険プールへの年間保険料流入が細るジレンマも続く。"
-    ],
-    "source": "Spaceflight Now",
-    "url": "https://spaceflightnow.com/",
-    "companyIds": [
-      "axa-xl",
-      "atrium"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-ba4f27293e62",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "【フラッシュ】三井住友海上火災保険 海山裕社長 合併で新たな価値提供 - 山陽新聞",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】【フラッシュ】三井住友海上火災保険 海山裕社長 合併で新たな価値提供 - 山陽新聞",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ITjQ3VmpmSWx1SUdCUGFWbG5nalMwTUdLYm93bHFFNnJrWFRGbzcxZ1VLUXU4NXByRHpLNmdQWHNMSng2akJETk1wMjBYWjZGeVE?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-7139de84f3cd",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "航空リスク補償はどのようにして中東紛争を無傷で生き延びたのか - 保険事業",
-    "titleEn": "How aviation risk cover survived the Middle East conflict intact - Insurance Business",
-    "summaryLines": [
-      "【事実】航空リスク補償はどのようにして中東紛争を無傷で生き延びたのか - 保険事業",
-      "【背景】航空リスク補償はいかにして中東紛争を無傷で生き延びたか 保険事業",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWpYS3NBXzVEMkVtenVpWFFUZGhzU1JEa1hUc2NPaXJPS21ILXk1UkZjdUh0Yjh5dS13Xy1QczlxOWgxRjd3SEhTQmwyV1l2a29UZjJjVldKT1ZSOGJIckt2VUVEZGpkVEVfd2lpY3hoa2x6UUhWQTE5S1ZDOGRWLUJKQmJtU2xVUmFnTW9wRlNvalowWFlpcFhiNXhQUW9PdHdEcVpvYUo0NGZscUF6LUY5aTZ3dHNEWWwzQWEtSjI2bWE3a09pRXk2OUtsNFpBc3FV?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-5a6a2f0adc6d",
-    "date": "2026-12-04",
-    "category": "people",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社21社に加わる - Coverager",
-    "titleEn": "MSIG USA joins 21 insurers backing IFC’s $7 billion credit insurance facility - Coverager",
-    "summaryLines": [
-      "【事実】MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社21社に加わる - Coverager",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdTdXItT2VFaWZXc0E0Ull0MFBmZDZkbE4yY25aSDB5WG52aC1sUHpIUjBxYnRVdTgtTWhwUlJ2eDhBTWtmRUhRY3h2Z0psTmVfNm9IbmIyNnpvWUFObWJnYzJydFhXNVJacTZodVg5Z1VVbnBtSVpndF91aEZZUFkyZmlCdFBBdml1RlM5TnhuWW1KQUhwM2VZdGhiRVk?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-5003f252bb30",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "計画と保険が湾岸BizAvの回復力の鍵、ドバイの専門家が語る - Aviation Week",
-    "titleEn": "Planning, Insurance Keys To Gulf BizAv Resilience, Dubai Experts Say - Aviation Week",
-    "summaryLines": [
-      "【事実】計画と保険が湾岸BizAvの回復力の鍵、ドバイの専門家が語る - Aviation Week",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOFdqekluTUsxdXdRdHlwbWliMzRhS0h0YVctSFdXbVM3cnpZenFSYzBjOGlmdEpTaVc0dE4wWFdORmlwNnRZaUhBNjdjX3BwOHlPSGtncVk1NUtFc1d2TndHMHA2RlFiQmRabXNEaXo5NHJlci1PSndQdUs4SHVvZFlzVU1jek1FRFpVWDBpdVhNUU5EZ0N0c3YzU3RtNGVQcFIzV0dIZXcxVElGS1c0Tldob29kQS1EN2ZlNV92bnNkQQ?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-f1e632253800",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "東京海上ホールディングス(株)【8766】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】東京海上ホールディングス(株)【8766】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】東京海上HDをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (国内損保・決算)",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nY3V3NDB2VFVKQ0hzRmFNaGtmQU9PZ1FJUURVaWJTcnVHQVdFQ1FackdieG1zTjYzT2ZpMFh6NjVBd2RvVU16ZlhhTjFtLUdVN1E?oc=5",
-    "companyIds": [
-      "tokio-marine"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-c33ce5ddb006",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ソフトマーケットがリターンを重視する中、マーシュがMS再保険の投資業務を引き受ける - 保険事業",
-    "titleEn": "Marsh takes on MS Reinsurance investment mandate as soft market shifts weight to returns - Insurance Business",
-    "summaryLines": [
-      "【事実】ソフトマーケットがリターンを重視する中、マーシュがMS再保険の投資業務を引き受ける - 保険事業",
-      "【背景】ソフトマーケットが保険事業の収益に比重を移す中、マーシュはMS再保険の投資任務を引き受ける",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUJybDU5QkdoQm55OEFKMENxak9yRDBJdGpjN3ZQMWtKcWZfYzdQcFE1RE9lMzZLYTlocXI0amw5TWNoUzhuOWRsSUVRU2xuc3J3UmU0TVY1WFFEQkp1Nm9adVg0Rl8yQURVSTVuZ0ZFVnhnMUpYSzlGcjhPTktVdmhPbUl1UkZxek8xU0daQk8xQkp4RS12TlI5cXdaVGUwdnNLLWJrYS1yRG11U0JSYnBHNExlNzVzUlUtU0xtRy1zXzNRZEN6bzBoY3VNTFpqOWJKN2dYNUtHaC1oWVZYZlBKbUNOR1luWVdTUXFhc3N3YTBLZnpiV0VTV1k?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-8879fd925868",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xLVdUenFHT254aGJWaHpNbTd6dGZsMk1Yd1ZqcmRDVnFUdEVQajNRMFppbFVSNUxINFV6dnM5Yy1YejluTEdmVUhsS2xoWjVWRnc?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-07babedcad39",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "スイス・リー、1月1日にはさらなる競争圧力を予想、ナット・キャットへのエクスポージャーを拡大する機会を見込んで - 再保険ニュース",
-    "titleEn": "Swiss Re expects further competitive pressure at Jan 1, sees opportunities to grow nat cat exposure - Reinsurance News",
-    "summaryLines": [
-      "【事実】スイス・リー、1月1日にはさらなる競争圧力を予想、ナット・キャットへのエクスポージャーを拡大する機会を見込んで - 再保険ニュース",
-      "【背景】スイス・リー、1月1日には更なる競争圧力を予想、ナット・キャット・エクスポージャー拡大の機会を見据えている 再保険ニュース",
-      "【市場示唆】Swiss Reをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Reinsurance / Lloyd's)",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzZUM2JqaXhXMGNuUmNlT2cySXZFTVBpZ1VOZHE0UzdfMUlScFhoOXA2aXZ6UG53MVB0R3lfUmZPcktyNVF0Q2wxXzU3Tms5WXlMbjJSQ0xwdDAyUnA3SEJPRkxpTHJuOGU4Z3FXUk9oUEtPN1FyY0JIS19qQlV2cG5wVXBYR3VfSUNOT2Y1bXR6b3B2djRCY0dseUFOLXJrdGw1STN3dFptUk9CbEtLTlNhVVdiNzQ4WFFHRFY2R25SQ1owUjdF?oc=5",
-    "companyIds": [
-      "swiss-re"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-1504633fc4c8",
-    "date": "2026-12-04",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "三井住友海上、顧客情報6万件漏えい 委託先への不正アクセスで - ニッキンONLINE",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】三井住友海上、顧客情報6万件漏えい 委託先への不正アクセスで - ニッキンONLINE",
-      "【背景】2026〜2027年に向けた航空宇宙・損保・再保険マーケットおよび大手各社の最新発表。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vLW9vSTR3VjJsNlVIUDRkRXV1X3d2b1E3OWR4OFIzZDdEMUFQT19kTHc5Sm9UVDJaSWVLbERuaXNxMnBPc3FJVExieTlTZXotY3FwYlRR?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-60d319a49be6",
-    "date": "2026-12-04",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "真珠湾海軍造船所がイリノイ州を艦隊に復帰 - navy.mil",
-    "titleEn": "Pearl Harbor Naval Shipyard Returns Illinois to the Fleet - navy.mil",
-    "summaryLines": [
-      "【事実】真珠湾海軍造船所がイリノイ州を艦隊に復帰 - navy.mil",
-      "【背景】真珠湾海軍造船所、イリノイ州を艦隊に返還 navy.mil",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "Google News (Aerospace & Airline Earnings)",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDlMT3R6dWV0dTZPeHdRc2VrcG1uWnZxV1JfWVN2QnV3YmhoRW9NYVUxc1dsSGxGQ2lTalpWam1GS0JneTJvRVM4bDBXU2ppNnBjMG5YeHA4bFRvYWx3bFVlcW53dnhsRkhLaXpHbDZKeVBxOTBDdkgxWW9aZGxfczVrdzBHYWNuMUw4T25tMzBzb3hLajNwVmd5TmpoVnVmU2ZWMVBVREd4ZE53eWRJVXc0NkFyaUtXY0pzYlJsRzZGd2xvakRPTHAxZjE3VnM?oc=5",
     "companyIds": [],
     "isEarnings": false
   }
