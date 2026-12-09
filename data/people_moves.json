@@ -1,5 +1,24 @@
 [
   {
+    "id": "ppl-auto-4ef173e03d2d",
+    "date": "2026-12-10",
+    "personName": "空間状況認識のギャップを見つける",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "underwriting",
+    "domainLabel": "航空・宇宙引受",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "保険・航空宇宙業界 (報道参照)",
+    "toRole": "空間状況認識のギャップを見つける",
+    "significance": "空間状況認識のギャップを見つける / このエピソードでは、SpaceNews の Mike Gruss が Look Up Space の CEO、Michel Friedling と対談します。フリードリング氏は、宇宙監視データの需要、脅威と […] 宇宙状況認識の…",
+    "companyIds": [],
+    "source": "SpaceNews",
+    "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-f626649fabac",
     "date": "2026-12-08",
     "personName": "British Spy Chief",
