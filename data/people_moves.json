@@ -1,5 +1,24 @@
 [
   {
+    "id": "ppl-auto-88a4b0d53fd6",
+    "date": "2026-12-10",
+    "personName": "Andy Gladwin",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "保険・航空宇宙業界 (報道参照)",
+    "toRole": "海洋条約のベテラン、アンディ・グラッドウィン氏がS Insuranceに入社し、新しい再保険部門の責任者に就任 - 保険事業",
+    "significance": "海洋条約のベテラン、アンディ・グラッドウィン氏がS Insuranceに入社し、新しい再保険部門の責任者に就任 - 保険事業 / 海洋条約のベテランであるアンディ・グラッドウィン氏がS Insuranceに入社し、新しい再保険部門保険事業の責任者となる",
+    "companyIds": [],
+    "source": "Google News (Aviation People Moves)",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVC1yRHV5MWhFcFd3azF4RVBUSUMtUlo3Z0JjYy1Kb19tVDZCTjlqV0tTcmlrU2RsLTYwU3B4dFhjb2ViMF9sUThQenc4NEdnZXdKZkoxZ1pHUEN0RDdjcGkyVm4xTDN4bDNwdWNacWk1djNCN1cwMlpKdi1mSXNiRExMZ0xnc0lPV2xjZGNVUElPRm9zVmpaNXZvQklNLWVQSGNzQTZ5S2N4VU9qblhMVC1EMnRNc3NDcHNQTWN2RXRHald6N1E3c2d0a2lEaHpqU0k4MjF0U21pdDdoczZCanEwckdyNllLTUxUaHpNbVBEUQ?oc=5",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-4ef173e03d2d",
     "date": "2026-12-10",
     "personName": "空間状況認識のギャップを見つける",

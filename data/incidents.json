@@ -1,5 +1,75 @@
 [
   {
+    "id": "inc-auto-8a5312b5b6a8",
+    "date": "2026-12-11",
+    "severity": "incident",
+    "severityLabel": "重大インシデント",
+    "domain": "aviation",
+    "impact": 4,
+    "pinned": false,
+    "title": "モトリー・クルー飛行機事故最新情報：NTSBの調査結果とアリアンツの550万ドルの保険金請求 - Beinsure",
+    "operator": "Allianz",
+    "aircraftModel": "報道参照 (機種確認中)",
+    "registration": "調査・公表待ち",
+    "location": "報道ソース参照 (自動収集)",
+    "fatalities": 0,
+    "injuries": 0,
+    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+    "japanCoverageStatus": "unreported_jp",
+    "japanCoverageLabel": "海外報道中心 (国内報道未確認)",
+    "japanCoverageDetail": "海外の航空・保険メディア / 調査関連フィードより自動抽出。",
+    "summary": "モトリー・クルー飛行機事故最新情報：NTSBの調査結果とアリアンツの550万ドルの保険金請求 - Beinsure",
+    "detailedReport": [
+      "モトリー・クルー飛行機事故最新情報：NTSBの調査結果とアリアンツの550万ドルの保険金請求 - Beinsure",
+      "Google News (Aviation/Space Insurance)が報じた運航・安全関連の最新インシデント／リスク動向。",
+      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+      "原題: Mötley Crüe plane crash update: NTSB findings and Allianz’s $5.5 mn insurance claim - Beinsure"
+    ],
+    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+    "companyIds": [
+      "allianz"
+    ],
+    "source": "Google News (Aviation/Space Insurance)",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEl0dUxUUkdHcUI0ZDBFYjFwTHlXQnR6eklBRDdDRm5SRTNZQkdEeS1fYzNBZzhQYXY2RDhheGJ0aHpTUk1SN2RETE9DcjAxX3oyV056NWRoUXVCTklLalZwWHcySXlOUllBd2FZMXR0R2M4R2t0NUp6SkdsLS1ETg?oc=5"
+  },
+  {
+    "id": "inc-auto-a5488e523f4d",
+    "date": "2026-12-10",
+    "severity": "incident",
+    "severityLabel": "重大インシデント",
+    "domain": "aviation",
+    "impact": 3,
+    "pinned": false,
+    "title": "甲南女子大学社会学部 小野寺美和准教授の夜間の交通事故防止を目的とした安全衣服設計に関する研究が2026年度三井住友海上福祉財団研究助成に採択 - Digital PR Platform",
+    "operator": "MS&AD",
+    "aircraftModel": "報道参照 (機種確認中)",
+    "registration": "調査・公表待ち",
+    "location": "報道ソース参照 (自動収集)",
+    "fatalities": 0,
+    "injuries": 0,
+    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+    "japanCoverageStatus": "major_jp",
+    "japanCoverageLabel": "日本メディア報道あり",
+    "japanCoverageDetail": "国内ニュースソースまたは日本語RSSにて報道を確認。",
+    "summary": "甲南女子大学社会学部 小野寺美和准教授の夜間の交通事故防止を目的とした安全衣服設計に関する研究が2026年度三井住友海上福祉財団研究助成に採択 - Digital PR Platform",
+    "detailedReport": [
+      "甲南女子大学社会学部 小野寺美和准教授の夜間の交通事故防止を目的とした安全衣服設計に関する研究が2026年度三井住友海上福祉財団研究助成に採択 - Digital PR Platform",
+      "Google News (三井住友海上 / MS&AD)が報じた運航・安全関連の最新インシデント／リスク動向。",
+      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+      "原題: 甲南女子大学社会学部 小野寺美和准教授の夜間の交通事故防止を目的とした安全衣服設計に関する研究が2026年度三井住友海上福祉財団研究助成に採択 - Digital PR Platform"
+    ],
+    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HZ0xBNGVkQjZFQTByUEp6c1FSM2ROdUpKZ0hUOXRVRGIxeldhRkY3YjdYcDBlbzNEaWxUb1dPZU5NdzQ?oc=5"
+  },
+  {
     "id": "inc-auto-ca68b8df3a89",
     "date": "2026-12-09",
     "severity": "incident",

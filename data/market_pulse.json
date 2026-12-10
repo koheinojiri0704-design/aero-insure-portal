@@ -1,5 +1,5 @@
 {
-  "lastUpdatedJst": "2026-12-10 07:00 JST",
+  "lastUpdatedJst": "2026-12-11 07:10 JST",
   "nextRunJst": "毎日 06:00 JST (GitHub Actions 自動更新)",
   "automationMode": "RSS Auto-Ingest + JP Auto-Brief",
   "metrics": [
@@ -111,8 +111,8 @@
       "fetched": 4
     }
   ],
-  "totalIncidents": 16,
-  "totalPeopleMoves": 21,
+  "totalIncidents": 18,
+  "totalPeopleMoves": 22,
   "totalCompanies": 30,
   "totalMsigNews": 24
 }
