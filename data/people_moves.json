@@ -1,5 +1,26 @@
 [
   {
+    "id": "ppl-auto-47e6545359a3",
+    "date": "2026-12-12",
+    "personName": "Sompo Holdings Names",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "SOMPO HD",
+    "toRole": "ＳＯＭＰＯホールディングス、2027年に退任する奥村氏の後任として田尻氏をグループCEOに任命",
+    "significance": "ＳＯＭＰＯホールディングス、2027年に退任する奥村氏の後任として田尻氏をグループCEOに任命 / SOMPOホールディングス株式会社は、取締役会が2027年4月1日付で田尻克之氏をグループCEOに任命したと発表した。同氏は、2027年3月31日付でグループCEOの任期を終える奥村幹雄氏の後任となる。",
+    "companyIds": [
+      "sompo"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/11/895553.htm",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-88a4b0d53fd6",
     "date": "2026-12-10",
     "personName": "Andy Gladwin",
