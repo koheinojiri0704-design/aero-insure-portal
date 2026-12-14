@@ -1,5 +1,133 @@
 [
   {
+    "id": "auto-fdf9c8817644",
+    "date": "2026-12-14",
+    "category": "oem_space",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+    "titleEn": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+    "summaryLines": [
+      "【事実】SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+      "【背景】The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AM…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+    "companyIds": [],
+    "isEarnings": true
+  },
+  {
+    "id": "auto-02ad7b56f6f7",
+    "date": "2026-12-14",
+    "category": "people",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets",
+    "titleEn": "Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets",
+    "summaryLines": [
+      "【事実】Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets",
+      "【背景】専門種目（航空・宇宙・スペシャルティ）におけるアンダーライター／経営幹部の人材異動。",
+      "【市場示唆】Airbusの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": true
+  },
+  {
+    "id": "auto-a0b2253f2a6d",
+    "date": "2026-12-14",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+    "titleEn": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+    "summaryLines": [
+      "【事実】SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+      "【背景】SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the compan…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f3c44a2c6fd8",
+    "date": "2026-12-14",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Chapman Freeborn wins two Aviation Business Middle East Awards",
+    "titleEn": "Chapman Freeborn wins two Aviation Business Middle East Awards",
+    "summaryLines": [
+      "【事実】Chapman Freeborn wins two Aviation Business Middle East Awards",
+      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/chapman-freeborn-aviation-business-middle-east-awards-2026",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f858503c103c",
+    "date": "2026-12-14",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "NASA selects Northrop Grumman motor for new Artemis kick stage",
+    "titleEn": "NASA selects Northrop Grumman motor for new Artemis kick stage",
+    "summaryLines": [
+      "【事実】NASA selects Northrop Grumman motor for new Artemis kick stage",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/nasa-selects-northrop-grumman-motor-for-new-artemis-kick-stage",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-75f284c30265",
+    "date": "2026-12-14",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "MS＆AD－みずほが目標株価引き上げ 持続的な変化を評価〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】MS＆AD－みずほが目標株価引き上げ 持続的な変化を評価〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1VGVTM1VjhNM2JlT2pXcS0zc3JjQkZ3VEFuZUcwX1ZZZ2hGVHBaSEFfVG4wQVcxZWI1bG01blpfQks1N2VLbDVZNXRtRzZRNDJfSWhhZlVNNE50VjJfT1FKbHJGbS1rU1hqR0tjRjVmNGhyemFlUUFySDZlVjlJM3JiWWhWQjA?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-4d732b6d6a37",
+    "date": "2026-12-14",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Deliveries delayed in some areas of Japan after ANA suspends air freight - Japan Wire by Kyodo News",
+    "titleEn": "Deliveries delayed in some areas of Japan after ANA suspends air freight - Japan Wire by Kyodo News",
+    "summaryLines": [
+      "【事実】Deliveries delayed in some areas of Japan after ANA suspends air freight - Japan Wire by Kyodo News",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnQ0pYN0tWeFJubVZxSDdlQXphTDRIY2xrdHBnNkQxcy10b0V6Mk5QLW5JZTJ2X2RvT3g5T2xVc25adDRTQVlMbUFpd3A0NFlyR0tvSWhMelJSUQ?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
     "id": "auto-c5f68b924ede",
     "date": "2026-12-13",
     "category": "oem_space",
@@ -35,6 +163,42 @@
     ],
     "source": "Google News (Aviation & Space Incidents)",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMTU5aTRXODdGM2lmUURJRmZNb2RaT01xT25iekE0d2tiQTZja0taNnJVcjZpdmRNZHFiaWZkSS1mUVVuSy1Ua2dNZDBxaDhCU2pucFBqZmJvMjFvZzluenhwSy10aU1SdjZBY3czbWNLTHlCTWsySWZBaHU0X29WYUJiRHJ0N0JZOUxEd3VGZTRURjNweVcxWlBEUk1tU0k2YnRrZUFTQktMejJRZmRtb1kyS3bSAbwBQVVfeXFMTkZaNC1zLUstU2tfT1QyaGpYSy15R2JIQ1Eyc2IwbjczNEc0MVdqd3hjVGNaYzY2T2dudHp2V2hhMEc1d2hlenVjaWtJWFFKWlI5TjdaZkZ5TXN1eXoyNWtadEd3RklQMjFhdk9BWjNCZnhwbW1OX3M2bXVUZnJtQ2JnREFiRF8zckt3dWlWU3BLQWdYbUhaR0dpTFMyVFN3NVlhUWpyLXJnaW9iOWQ2RG5Ub1Uxc2tmdzdNcFI?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f932f359ab0f",
+    "date": "2026-12-13",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+    "titleEn": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+    "summaryLines": [
+      "【事実】Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "【背景】SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off i…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-0ae58de47420",
+    "date": "2026-12-13",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Cathay eyes major network expansion by 2035",
+    "titleEn": "Cathay eyes major network expansion by 2035",
+    "summaryLines": [
+      "【事実】Cathay eyes major network expansion by 2035",
+      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/cathay-eyes-major-network-expansion-by-2035",
     "companyIds": [],
     "isEarnings": false
   },
@@ -656,176 +820,6 @@
     "source": "AeroTime",
     "url": "https://www.aerotime.aero/articles/fl-technics-aleksandra-belousova-aviation-career-interview",
     "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-a673edf086ad",
-    "date": "2026-12-11",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ルフトハンザドイツ航空、旧シティラインCRJ900型機18機を米国の航空リース会社ビューテックに売却",
-    "titleEn": "Lufthansa sells 18 former CityLine CRJ900 jets to US aviation lessor BeauTech",
-    "summaryLines": [
-      "【事実】ルフトハンザドイツ航空、旧シティラインCRJ900型機18機を米国の航空リース会社ビューテックに売却",
-      "【背景】ルフトハンザ グループは、旧 CityLine CRJ900 リージョナル ジェット 18 機を米国に拠点を置く航空リース会社 BeauTech Power Systems に売却し、8 台… The post ルフトハンザ グル…",
-      "【市場示唆】Lufthansa Groupをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/lufthansa-cityline-crj900-jets-aviation-lessor-beautech",
-    "companyIds": [
-      "lufthansa"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-731554170d69",
-    "date": "2026-12-11",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ネスレ、ハッカーがサイバー攻撃で従業員と消費者のデータを盗んだと発表",
-    "titleEn": "Nestle Says Hackers Stole Employee, Consumer Data in Cyberattack",
-    "summaryLines": [
-      "【事実】ネスレ、ハッカーがサイバー攻撃で従業員と消費者のデータを盗んだと発表",
-      "【背景】ネスレSAは、ハッカーが従業員、消費者、ビジネスパートナーに関する情報を含む一部の企業データに不正アクセスしたことを受け、一部の内部報告および計画ツールへのアクセスを一時的に制限しているとスタッフに伝えた。スイスのキットカットチョ…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/10/895329.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-62ee731b18a1",
-    "date": "2026-12-11",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "AI債務ブームが金融伝染病のリスクを高める、フィッチが警告",
-    "titleEn": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
-    "summaryLines": [
-      "【事実】AI債務ブームが金融伝染病のリスクを高める、フィッチが警告",
-      "【背景】フィッチ・レーティングスによると、人工知能インフラストラクチャー向けの債務融資の急速な拡大により、資金調達の取り決めがますます複雑になり、より多くの債権者が潜在的な不況にさらされるため、損失が金融市場全体に広がるリスクが高まってい…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/10/895319.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-c054f63f6527",
-    "date": "2026-12-11",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ＭＳ＆ＡＤインシュアランスグループホールディングス[8725]：サステナビリティレポート2026（part2） 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】ＭＳ＆ＡＤインシュアランスグループホールディングス[8725]：サステナビリティレポート2026（part2） 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUl9vSFhUbC05d0haNHlodkFKQ3c5WkdCTE5jM0F3aFpaNkVHLXJMb1E4NXlVSHZNc2pIYnM3a19ZRTRZVE1pLUswdEZKNXo3MmFtUkVuS1VQaGRYVFE2ZVhZM3BSTmtsMVBLMzZxWkZZM0pxRDljZGFjU1BHU3hfTEc3TFNEcTVBVVBYTGVGZ25nbnY2Z2Y4RTk2bEktdF9SbTNJREhOcHVHQVE2Y3pIQXo0eUJqdC1ldl9pMl9QRXRLMXJRZGVPMjk0bXI?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-0f43c0a56fe5",
-    "date": "2026-12-10",
-    "category": "reinsurance",
-    "impact": 5,
-    "pinned": false,
-    "titleJa": "航空保険市場の概要 2026 年第 3 四半期 - マーシュ",
-    "titleEn": "Aviation insurance market overview Q3 2026 - Marsh",
-    "summaryLines": [
-      "【事実】航空保険市場の概要 2026 年第 3 四半期 - マーシュ",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMjRpVWlWWTQxZk5IMXFTX2xXODVhTl91TW9VWXVUR2o3Z2hXdDd3TTQyMGpoN09vd1NTNS1MLXhaV1N4bG9GMkNpZE1Zdjktd2hoSS1peDlucXRrREM1RTNGbU9aOXZ3UXNjV2pHdkxOYkpjMDdPRUk2STF1ZjlvTUd1Um9FdE5ROER0Qi1Ybk9ZZ1dFeHpjbmpySTNVQ0NqN1BZOHA4a3Mya1k?oc=5",
-    "companyIds": [],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-976c7f80b376",
-    "date": "2026-12-10",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "「回復力と適応性」：中東紛争が長引く中、航空保険は持ちこたえる - InsuranceAsia News",
-    "titleEn": "‘Resilience and adaptability’: aviation insurance holds up as Middle East conflict drags on - InsuranceAsia News",
-    "summaryLines": [
-      "【事実】「回復力と適応性」：中東紛争が長引く中、航空保険は持ちこたえる - InsuranceAsia News",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2JWZlJOdDJwNXJtWkIwV3ZueEZzbEdfOUlYR3BHbjI4ajFPSElyOFBaVmRnaElfRmxUVEV2UmhmXy1Ra2oxaTBGUDE1XzNsTjZmc3lnSklIYlhoZHFXVHV5eG1FT0YxTDdGSzBYSHM5OWFGYkNlZGc1TmhKM2x5UGc2d2dyLWhEUkZta2wtSE1SQVVJT0dKeHI3YTZpbzEz?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b5d76e9ae363",
-    "date": "2026-12-10",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "損保大手3社の純利益に明暗…なぜ東京海上だけが増益？「8つの指標」で徹底比較（ビジネス＋IT） - Yahoo!ニュース",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】損保大手3社の純利益に明暗…なぜ東京海上だけが増益？「8つの指標」で徹底比較（ビジネス＋IT） - Yahoo!ニュース",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
-    ],
-    "source": "Google News (国内損保・決算)",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQlY5eFlPY2l3STJTT0NEN0gydlFiVzJSVE9WY0ltVmdMbUlYV2k4OFdZZmFVVjlGRkUxbE9oUS15c3hyWC1JUTlPQmJqVnQ3ZXJDQVowdEtRYTVzaHFvTWVSWDgybF9FM2FSNFNGV2NEYmxkZUtvOVJsNW9JbzA?oc=5",
-    "companyIds": [
-      "tokio-marine"
-    ],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-1bb99bbde021",
-    "date": "2026-12-10",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Coste-Lepoutre to take over board responsibility for Allianz Re in 2027 reshuffle - Reinsurance News",
-    "titleEn": "Coste-Lepoutre to take over board responsibility for Allianz Re in 2027 reshuffle - Reinsurance News",
-    "summaryLines": [
-      "【事実】Coste-Lepoutre to take over board responsibility for Allianz Re in 2027 reshuffle - Reinsurance News",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】Allianzをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Reinsurance / Lloyd's)",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeldnbVpjaWhTSF9TMk1uczNZbk94c05hOXRzaVZ3eTIybUxvYTJuZG0wbnpleXFaWVpMY3RYTmo2clF2b0NCNWphUDRJT2JwYzZCbXk3VXdLSUY4YXdMUjZweFo1R1Vscm44RDFCSXdmSnkwc3pHZHBubU1ZMWtidGJPajBnUVJXYjctYXBWeFpndVp2dWJ5NERKQXdqNkUzdWlJcGJsMjdnbDNaYnQ2Mg?oc=5",
-    "companyIds": [
-      "allianz"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-e1528dbbc1ae",
-    "date": "2026-12-10",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ソラシド、片道3000マイルで特典航空券 1月搭乗分3路線 - Aviation Wire",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】ソラシド、片道3000マイルで特典航空券 1月搭乗分3路線 - Aviation Wire",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】ソラシドエアをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (JP Airlines)",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tamlJT1lHVm9EYUU5QjBXaks0SVhLTEx0bzQxdzdaNUZWUkgxUS1QN0JxWEZZdmNlR1BMSklURFpXSmU1eHBNVllDT1VvOURYMVl5VzZ3?oc=5",
-    "companyIds": [
-      "solaseed"
-    ],
     "isEarnings": false
   }
 ]
