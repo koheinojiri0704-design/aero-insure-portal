@@ -1,5 +1,24 @@
 [
   {
+    "id": "ppl-auto-d95c257429a2",
+    "date": "2026-12-16",
+    "personName": "People Moves",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "保険・航空宇宙業界 (報道参照)",
+    "toRole": "人が動く: 管理テクノロジー プラットフォーム Novidea が Toppol の新 CEO を任命",
+    "significance": "人が動く: 管理テクノロジー プラットフォーム Novidea が Toppol の新 CEO を任命 / ブローカー、代理店、および MGA 向けの保険管理テクノロジーを提供する Novidea は本日、2026 年 11 月 2 日付でアディ・トッポル氏を CEO に任命すると発表しました。トッポル氏は、過去 17 年間にわたって …",
+    "companyIds": [],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/15/895893.htm",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-02ad7b56f6f7",
     "date": "2026-12-14",
     "personName": "Airbus CEO: Pratt & Whitney supply",
@@ -237,25 +256,6 @@
     "companyIds": [],
     "source": "Google News (Aviation People Moves)",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhTVW5iaHc1ZEtic0ZtX3Z1WTBzOExEQzc3d2hPdDViQWVQaDd0dXZKTFdiOGs3MjViM0JHN2FldXBOVnhCQjVPOWIzSEpyc3VWVmtXdVR0WDFtbm96SDZzNXp0bzNzMEU3OTl5RExIV04wZllJWlVfUmlpdFpaY2tWQUd1Vmk2NkZRNXdiVDJ6SDE2WTJ6YjVMQmx1UzY0eGZSZ2Q4cFAxak0zRHN1Mnp0VQ?oc=5",
-    "pinned": false
-  },
-  {
-    "id": "ppl-auto-d79ec2c59386",
-    "date": "2026-11-11",
-    "personName": "Business Insurance",
-    "moveType": "hire",
-    "moveTypeLabel": "新規採用・移籍",
-    "domain": "broker",
-    "domainLabel": "ブローカー",
-    "location": "ロンドン / グローバル",
-    "fromOrg": "前職・元所属 (報道参照)",
-    "fromRole": "要詳細確認",
-    "toOrg": "保険・航空宇宙業界 (報道参照)",
-    "toRole": "マーシュ氏、英国の航空宇宙分野の新CEOに任命 - ビジネス保険",
-    "significance": "マーシュ氏、英国の航空宇宙分野の新CEOに任命 - ビジネス保険 / マーシュ氏、英国の航空・宇宙分野の新CEOを任命 ビジネス保険",
-    "companyIds": [],
-    "source": "Google News (Aviation People Moves)",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUJNTERBTDdUeTZGa2tnRXNGbUhqY3Y0UW9lalNLNGV3cmxNOFRwZ0ZSZWd5UWlLVjFQOFdybHB6VHFHSTF5a0FlOUppb19ra1U1NVR5VVFLTzJ6X3dMTjAzLWFNVWstWWFWM0UtT3R4UUhsS2xuVEx1dUpINWlUMUU3SQ?oc=5",
     "pinned": false
   },
   {
