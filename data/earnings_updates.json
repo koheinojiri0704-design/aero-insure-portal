@@ -1,5 +1,14 @@
 [
   {
+    "id": "ir-auto-ea2ed9b3a285",
+    "date": "2026-12-16",
+    "companyId": "boeing",
+    "companyName": "Boeing",
+    "headline": "ボーイング株が高度を下げ、利益に向けてスプレッド取引を開始 - Investor's Business Daily",
+    "deltaNote": "Boeingの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlNod1V2RzQ4eFdTTVFnX0p2ZkllZEt1QXNoQVVfc19VXzF2a3RWM202cnFmSWlnU2RpbDNWdUdmQk5aUnV5ZXRXZVJoVjUtN0NWb1pKVzAySjdiWng5M1d0VS1zSm5iek5PUXR2UFM2RldOWDlzRFlfd0xVQ3dETTQyc05QV0VvV1dOcDVfSlJadDJlaVNHY3gxVWJzQQ?oc=5"
+  },
+  {
     "id": "ir-auto-2f7845868e50",
     "date": "2026-11-19",
     "companyId": "ms-ad",
@@ -133,14 +142,5 @@
     "headline": "2026年1〜9月期収益$1.41B＆特別配当$182M（$0.75/株）を宣言",
     "deltaNote": "通期ROE10%台後半を維持しつつ余剰資本を株主還元。",
     "url": "https://www.reinsurancene.ws/lancashires-9m26-insurance-revenue-edges-up-0-7-to-1-41bn-as-premiums-dip/"
-  },
-  {
-    "id": "ir-lloyds-h126",
-    "date": "2026-09-03",
-    "companyId": "lloyds-market",
-    "companyName": "Lloyd's Market",
-    "headline": "2026年上期 総収入保険料 £34.7B・コンバインドレシオ 90.8%、基礎損害率は51.1%へ+2.8pt上昇",
-    "deltaNote": "大型損失減で90.8%確保も、料率低下の稼得影響が表面化し始めている。",
-    "url": "https://www.lloyds.com/insights/media-centre/press-releases/lloyds-announces-half-year-results-2026"
   }
 ]
