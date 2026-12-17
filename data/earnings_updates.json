@@ -1,5 +1,14 @@
 [
   {
+    "id": "ir-auto-6feb1c2c49c6",
+    "date": "2026-12-17",
+    "companyId": "tokio-marine",
+    "companyName": "東京海上HD",
+    "headline": "東京海上HD、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - みんかぶ",
+    "deltaNote": "東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96bDRIMUlvWnU1T21HTjBLdXZ0cl8zYXQySTVHMG5xcEV3T0szY2Z2NFYtckh2WVBHNW5zWnhuQ3Jkb29TcGRFeQ?oc=5"
+  },
+  {
     "id": "ir-auto-ea2ed9b3a285",
     "date": "2026-12-16",
     "companyId": "boeing",
@@ -133,14 +142,5 @@
     "headline": "2026年1〜9月期純利益+6.9%の€2.1B、大型損害は予算€2.3B未満で推移",
     "deltaNote": "年率ROI 3.7%で通期€2.7B超・損保コンバインドレシオ<87%ガイダンスを確約。",
     "url": "https://www.reinsurancene.ws/hannover-re-delivers-7-rise-in-net-income-pc-cor-improves-with-large-losses-below-budget/"
-  },
-  {
-    "id": "ir-lancashire-9m26",
-    "date": "2026-11-04",
-    "companyId": "lancashire",
-    "companyName": "Lancashire",
-    "headline": "2026年1〜9月期収益$1.41B＆特別配当$182M（$0.75/株）を宣言",
-    "deltaNote": "通期ROE10%台後半を維持しつつ余剰資本を株主還元。",
-    "url": "https://www.reinsurancene.ws/lancashires-9m26-insurance-revenue-edges-up-0-7-to-1-41bn-as-premiums-dip/"
   }
 ]
