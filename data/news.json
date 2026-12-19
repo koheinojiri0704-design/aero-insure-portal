@@ -1,5 +1,228 @@
 [
   {
+    "id": "auto-465ee29a526e",
+    "date": "2026-12-19",
+    "category": "accidents",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "ラガーディア航空管制官解雇を目指すFAAの提案は代わりに30日間の停職処分に終わる",
+    "titleEn": "FAA’s bid to fire LaGuardia controllers ends in 30-day suspensions instead",
+    "summaryLines": [
+      "【事実】ラガーディア航空管制官解雇を目指すFAAの提案は代わりに30日間の停職処分に終わる",
+      "【背景】ニュージャージー州で滑走路で致命的な衝突事故が起きた夜、早朝に仕事を辞めた2人の航空管制官…ラガーディア空港の管制官解雇を求めるFAAの入札が30日間の停職処分に終わり、代わりにAeroTimeで最初に登場した。",
+      "【市場示唆】機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-1bdafbff33d5",
+    "date": "2026-12-19",
+    "category": "reinsurance",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "ビジネスの動き：ガイドワイアがハイパーエクスポネンシャル社の買収を完了。マルコ・キャピタル、プロ・グローバルの買収を完了",
+    "titleEn": "Business Moves: Guidewire Completes Acquisition of hyperexponential; Marco Capital Finalizes Purchase of Pro Global",
+    "summaryLines": [
+      "【事実】ビジネスの動き：ガイドワイアがハイパーエクスポネンシャル社の買収を完了。マルコ・キャピタル、プロ・グローバルの買収を完了",
+      "【背景】Guidewire がハイパーエクスポネンシャル社の買収を完了 保険ソフトウェア会社 Guidewire は、以前に発表されたハイパーエクスポネンシャル社の買収を、基本買収価格 17 億ドルで、収益目標が達成された場合には最大 4…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/18/896501.htm",
+    "companyIds": [],
+    "isEarnings": true
+  },
+  {
+    "id": "auto-f60d1ff54fe3",
+    "date": "2026-12-19",
+    "category": "reinsurance",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "SterlingRisk、農業航空保険に拡大 - www.businessinsurance.com",
+    "titleEn": "SterlingRisk expands into agricultural aviation insurance - www.businessinsurance.com",
+    "summaryLines": [
+      "【事実】SterlingRisk、農業航空保険に拡大 - www.businessinsurance.com",
+      "【背景】SterlingRisk が農業航空保険に拡大 www.businessinsurance.com",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (Aviation/Space Insurance)",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVzFmcWJ5MHJkVE0xd1RpU1hXd1doajl0U2Z1Q0oydHk3TWs3dWc3RHp6UHcyY2FvVTg0cDUzUlRGbFdaZ3ctQndMeXNya0VrX19BRElnNHBpY1h5bHE3UDBQMlVyLVJ1bGJ5MHRxMVhlaFZzY2l6T3oyZFJ3VE1vSG9zRFR1UGVsUFZxbG9TTW5zRHFDMnVr?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-9a01ab93c87e",
+    "date": "2026-12-19",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ライブ中継: SpaceX、フロリダから Amazon Leo 衛星を打ち上げる",
+    "titleEn": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+    "summaryLines": [
+      "【事実】ライブ中継: SpaceX、フロリダから Amazon Leo 衛星を打ち上げる",
+      "【背景】レオ・ファルコン4のミッションは、AmazonがスペースX社のファルコン9ロケットに搭載して予約した13回の打ち上げのうち4回目となる。ケープカナベラル宇宙軍基地のパッド 40 からの打ち上げは、東部標準時午前 3 時 53 分 …",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-370bc47c3e3f",
+    "date": "2026-12-19",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "内部告発者、航空機購入を含む14億ドルの米国土安全保障協定で不正行為があったと主張",
+    "titleEn": "Whistleblower alleges misconduct in $1.4B US Homeland Security deals involving aircraft purchases",
+    "summaryLines": [
+      "【事実】内部告発者、航空機購入を含む14億ドルの米国土安全保障協定で不正行為があったと主張",
+      "【背景】内部告発者は、米国土安全保障省（DHS）の高官が、航空機購入を含む14億ドルの米国土安全保障取引における不正行為を主張する投稿をAeroTimeに最初に掲載した。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/whistleblower-us-homeland-security-aircraft-deal",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-443b6e468176",
+    "date": "2026-12-19",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "FAA、象徴的なデ・ハビランド・ビーバーの750馬力ターボプロップ改造を承認",
+    "titleEn": "FAA approves 750-hp turboprop conversion for iconic de Havilland Beaver",
+    "summaryLines": [
+      "【事実】FAA、象徴的なデ・ハビランド・ビーバーの750馬力ターボプロップ改造を承認",
+      "【背景】デ・ハビランド・カナダ DHC-2 ビーバーが初飛行してから約 80 年後、米国連邦航空局 (FAA)…ポスト FAA が象徴的なデ・ハビランド ビーバーの 750 馬力ターボプロップ改造を承認 appeared first on…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/faa-approves-de-havilland-bx-turbo-beaver-conversion",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-564b07eb33a0",
+    "date": "2026-12-19",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "Textron の Cessna Citation Ascend に EASA から規制上のゴーサインが与えられる",
+    "titleEn": "Textron’s Cessna Citation Ascend given regulatory green light by EASA",
+    "summaryLines": [
+      "【事実】Textron の Cessna Citation Ascend に EASA から規制上のゴーサインが与えられる",
+      "【背景】テキストロン・アビエーションのセスナ・サイテーション・アセンド・エグゼクティブ・ジェットは、欧州航空によって規制上のゴーサインを与えられました…ポストテキストロンのセスナ・サイテーション・アセンドにEASAによって規制上のゴーサイ…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/textrons-cessna-citation-ascend-given-regulatory-green-light-by-easa",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-b5badd082b1f",
+    "date": "2026-12-19",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ストラトス ジェッツ、保険を増額、スタッフ、ワイバーン資格を追加 - プライベート ジェット カードの比較",
+    "titleEn": "Stratos Jets increases insurance, adds staff, Wyvern credentials - Private Jet Card Comparisons",
+    "summaryLines": [
+      "【事実】ストラトス ジェッツ、保険を増額、スタッフ、ワイバーン資格を追加 - プライベート ジェット カードの比較",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (Aviation/Space Insurance)",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaENrM3U2dXFuRUp4YjNHbG5Wckt1T3hSa3VUOEZ5QVFtaklWU0FDUnVHOEF5Qm8ySUhQYVIta05BZWtSYWhtYktBSlM5aEs2Tk50aU5QdnFFWUlOSnA5a243RHpLTlIxRWJETUljYUFpMXRmb2lvQzJKOHNnUk5QaXBlUkRiaWNsSjBmRE1rc292YmF6T0p4Y3JkTkdKREl2QjdhV3BXS2dHcGI2TzNDb2VB?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-61b2c539b56a",
+    "date": "2026-12-19",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "［福岡県］県と三井住友海上が被災情報共有へ協定 災害時の住家調査 - 西日本新聞me",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】［福岡県］県と三井住友海上が被災情報共有へ協定 災害時の住家調査 - 西日本新聞me",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pQ1JJX1d3SGlFTHdySmR3WVphX1FFVlBJanU4UVRIS2pOMkRXdDFYYVlyRjgyZ3RXNWxxTXJIRTlSNjc3U2I5OUdIbXVlNEd4YzJ1MDhB?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-ee681035e6bc",
+    "date": "2026-12-19",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "［福岡県］県と三井住友海上が被災情報共有へ協定 災害時の住家調査 - 47NEWS",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】［福岡県］県と三井住友海上が被災情報共有へ協定 災害時の住家調査 - 47NEWS",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TcUJ6b05mT1Fob0E3aV9NMUZSUHRnbWx0TEc3MnNoRU1jOF9KTUowS0NrOHZyUXlOY0cyeGt2XzJNMkMtU1RCS3VSUQ?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-49a2b34496c4",
+    "date": "2026-12-19",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "UPS、世界の航空機に20機の新しい航空機を追加 - The Courier-Journal",
+    "titleEn": "UPS to add 20 new aircraft to global fleet - The Courier-Journal",
+    "summaryLines": [
+      "【事実】UPS、世界の航空機に20機の新しい航空機を追加 - The Courier-Journal",
+      "【背景】UPS、世界の機材に新たに20機を追加へ The Courier-Journal",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjFzX01lb2lNYndMYTRnU1plMXFWQl9OYmY3dUdGdkdxT1VhX0RINkt6YUpCNkpySzA3TF9rcGU3MWptSEFNRmFhS3hHT2pKWlJXRjRMTm1MLWlFYmtvUlhld2pXZ2FFQzBEZ1lZTl9EZVhZN18yOElUeXpNZWFWX3dIaERXNWdtZ2ExM2RSOUZHcVVpY1ZxU01YQnhqTGNKT0ViRlVVS0RuMDRhWkFNcGN6UlVLUUQ1YkNiSE9rN0l2U1JaRE1rZnQ4WXo3YnpfckJRQg?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-dabce36293a5",
+    "date": "2026-12-18",
+    "category": "oem_space",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "ベトジェットが貸主紛争を解決し、エアバスとボーイングの納入に道が開けると関係者が語る - The Mighty 790 KFGO",
+    "titleEn": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say - The Mighty 790 KFGO",
+    "summaryLines": [
+      "【事実】ベトジェットが貸主紛争を解決し、エアバスとボーイングの納入に道が開けると関係者が語る - The Mighty 790 KFGO",
+      "【背景】ベトジェットが貸主紛争を解決、エアバスとボーイングの納入に道を開くと情報筋が語る マイティ790 KFGO",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFRoOHI3Z3Q4UzA2cU5rbEFPLVZDYklvbGlrOS1tUWo4Q1J3b2kxVUJCcWUxR0g4WERscVJDR1FFWENnWTFteHNyejFiMFFlTVBwZ0xQR01UTVI3VDdybktOV0NZM3Y4VkY3MzZZaVgyZ0VBdl9NNFV3OEVmamtOcHRtdlJDRHVNRVc2VkREdHppYUwtUnZ3V1JmWUFsb0RCb3ZOQ2VDcTdqSmhzelZkaFg2UQ?oc=5",
+    "companyIds": [
+      "airbus",
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-db265dba1e88",
     "date": "2026-12-18",
     "category": "accidents",
@@ -51,6 +274,138 @@
     "source": "Google News (Aviation/Space Insurance)",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZamFNSk1yUGU2UzVoMmFNVDZTMkhGV3Bqa3FKUUlNbzMxNjBoV2lQeXllOHpQZFpBM213MTBBVDg4aVhtZUNndEZxZy1aSEJleEVwQU5aSFhWbGRpRGNsd0lOcDhIcWlGQXBLRVBIbHFuZnV0Y2l3?oc=5",
     "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-5ba9ab79bf52",
+    "date": "2026-12-18",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "スペースXはテストに先立って最初のスターシップブースターをフロリダ発射台に設置",
+    "titleEn": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+    "summaryLines": [
+      "【事実】スペースXはテストに先立って最初のスターシップブースターをフロリダ発射台に設置",
+      "【背景】スペースXは木曜早朝、フロリダでの打ち上げ用に製造された最初のスターシップ・ブースターをケネディ宇宙センターの発射施設39Aに移動させ、スターシップ・ブースターがテキサス州外の発射台に移動したのは初めてとなった。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-99b32500d3c9",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "英国のローグ AI ウォーゲーム、銀行や病院を襲うモデルを披露",
+    "titleEn": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals",
+    "summaryLines": [
+      "【事実】英国のローグ AI ウォーゲーム、銀行や病院を襲うモデルを披露",
+      "【背景】より強力なバージョンを開発するよう指示された人工知能モデルが不正行為を行い、英国のデータセンターで追加のコンピューティングパワーを奪い、病院と銀行システムをオフラインにします。シミュレートされた混乱は、戦争ゲーム中に展開されました…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/18/896451.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-92c27a1a0fe1",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "市場/報道: QBE がロンドン市場向けに映画とテレビのエラーと脱落の補償を提供",
+    "titleEn": "Markets/Coverages: QBE Offers Film & TV Errors & Omissions Cover for London Market",
+    "summaryLines": [
+      "【事実】市場/報道: QBE がロンドン市場向けに映画とテレビのエラーと脱落の補償を提供",
+      "【背景】国際ビジネス保険会社 QBE European Operations (QBE) は、ロンドン市場におけるメディア専門家向け補償 (メディア PI) の提供を拡大するために設計された、映画およびテレビのエラー & 省略 (E&O)…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/18/896447.htm",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-b0df407a14d1",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "航空保険ショッピングのデジタル化 - FLYING Magazine",
+    "titleEn": "Aircraft Insurance Shopping Goes Digital - FLYING Magazine",
+    "summaryLines": [
+      "【事実】航空保険ショッピングのデジタル化 - FLYING Magazine",
+      "【背景】航空保険のショッピングがデジタル化 FLYING Magazine",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (Aviation/Space Insurance)",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HbEo3a096MjZsSmJvSmxEUDFmbXd3bzVHeWJwQUl3S1Fqc3QxN3Uya29aQkEzajNkTnN6YWJjc2NlaTgwQnVwekFOOXh2OXliaDJEeVBGSkFoQl9TeVpSOFlxcUkxRlhGQ0ZwSnpuVC0weldNRHc?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-a7e68e3acdd9",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "東京海上日動火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】東京海上日動火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】東京海上HDをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwN3VyTXdkSS01UXhyVVViZWtvenpuMWlvUjctcGV6OVVmdzA0ZGJ6Z0E4T2pDVVJQMG1Qb3Fqdk94VG1sQ2MzM005SHFBVG9fUWU5YmNvS0E?oc=5",
+    "companyIds": [
+      "tokio-marine"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-539620be59c2",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "MS ReinsuranceがClimeworks Solutionsと多様な炭素除去契約を締結 - 保険事業",
+    "titleEn": "MS Reinsurance signs diversified carbon removal deal with Climeworks Solutions - Insurance Business",
+    "summaryLines": [
+      "【事実】MS ReinsuranceがClimeworks Solutionsと多様な炭素除去契約を締結 - 保険事業",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM0FHcmdvZHNZTmgzTTFDTW9JOVBfeDFEMmQ4YzNua3JVY29FZ1BOQnBXSmtwaU41MXVXTmFha0tnQ3ZVVGptWW82YXM3VzdkOFNvLWs2OTc1U0t4blUwdUVxck01THJtbWhzVjNBU2VlLTV6WTZDeUdvVkhpZEZQbWZ5Q0VpLTdRX245cFNNNnpOX0ZhRVlXdnFUcTl4SHJaVDVqc3BaaWF6X1dCT0t1cDRKRlA1eS1xcS1PSFNGU0tMcno0ZjE3WUZLV1N1Z0VYcDZtSERTcDNHTW54T25lWXhZMU5iZWdzcUEtZU5CZw?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-9629ef2c79e2",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "水害時の被災車両に対応、包括連携協定を締結…タウ・札幌トヨタ自動車・三井住友海上 - レスポンス（Response.jp）",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】水害時の被災車両に対応、包括連携協定を締結…タウ・札幌トヨタ自動車・三井住友海上 - レスポンス（Response.jp）",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJQ3dUdU5rWDJhM0dKVWVqazRfVG1veGRIRTU1bkZ6WWhwZmI1SVBIbGlzRjVFVGFSOHpHM0szdXA3d1YwRmtKeFlBOGEyYi1LWE51QXNUTkVEaExMRDJB?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
     "isEarnings": false
   },
   {
@@ -469,361 +824,6 @@
     ],
     "source": "SpaceNews",
     "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-eca5cf12511e",
-    "date": "2026-12-17",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-    "titleEn": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-    "summaryLines": [
-      "【事実】Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-7116208a0331",
-    "date": "2026-12-17",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "The Space Industry’s Next Giant Leap Starts at Purdue",
-    "titleEn": "The Space Industry’s Next Giant Leap Starts at Purdue",
-    "summaryLines": [
-      "【事実】The Space Industry’s Next Giant Leap Starts at Purdue",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-43a3e537c25d",
-    "date": "2026-12-17",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "United Express jet declares two emergencies in a day over anti-icing malfunction",
-    "titleEn": "United Express jet declares two emergencies in a day over anti-icing malfunction",
-    "summaryLines": [
-      "【事実】United Express jet declares two emergencies in a day over anti-icing malfunction",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/united-express-jet-two-emergencies-anti-icing-malfunction",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-99c64106e0ab",
-    "date": "2026-12-17",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Bombardier workers approve five-year labor deal, averting strike",
-    "titleEn": "Bombardier workers approve five-year labor deal, averting strike",
-    "summaryLines": [
-      "【事実】Bombardier workers approve five-year labor deal, averting strike",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/bombardier-workers-approve-five-year-labor-deal",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-2e6bc9683c57",
-    "date": "2026-12-17",
-    "category": "accidents",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "US fires six air traffic controllers over timecard fraud after LaGuardia collision",
-    "titleEn": "US fires six air traffic controllers over timecard fraud after LaGuardia collision",
-    "summaryLines": [
-      "【事実】US fires six air traffic controllers over timecard fraud after LaGuardia collision",
-      "【背景】AeroTimeが報じた運航・安全関連の最新インシデント／リスク動向。",
-      "【市場示唆】機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/us-fires-air-traffic-controllers-timecard-fraud-laguardia",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-d530e301199a",
-    "date": "2026-12-17",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Denmark orders Kongsberg stealth missiles for its growing F-35 fighter fleet",
-    "titleEn": "Denmark orders Kongsberg stealth missiles for its growing F-35 fighter fleet",
-    "summaryLines": [
-      "【事実】Denmark orders Kongsberg stealth missiles for its growing F-35 fighter fleet",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/denmark-orders-kongsberg-joint-strike-missile-f35",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b1ed5a84d995",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 5,
-    "pinned": false,
-    "titleJa": "航空保険市場は4.1%のCAGRで2036年までに141億米ドルに達し、インドが成長をリードすることで47億米ドル増加 - EINニュース",
-    "titleEn": "Aviation Insurance Market to Reach USD 14.1 Billion by 2036 at 4.1% CAGR, Adding USD 4.7 Billion as India Leads Growth - EIN News",
-    "summaryLines": [
-      "【事実】航空保険市場は4.1%のCAGRで2036年までに141億米ドルに達し、インドが成長をリードすることで47億米ドル増加 - EINニュース",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYXRXd3NaWGJkOWxzREdlMm00QkZiZWNBVV92aE92VXNraXZaYXFpSnNFUGU1d2o5X0JpVGdwMjJRY3JRS1VwMEFwb3lDUVFCRm9sOG1HbWhSZzRyNFVhSVd1ZGJldmoyRVVVWkVXb2dmaUEzTHNWVS1ydm9tZ0pqVy13Wi1kc04yakt2ZzF4T19NYnRST2RXLVRYRmFib2E1RjQ3MmU3MTRVXzBWdXZzUkZCbnEtWHhLbDVjVVJ3UEQ5T1RKVEoxSmJibDk2WWR6MHJNVWJuUktTdEZrQWRidFJwNGo5YWhrclhGaTc0UQ?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-2b97c1017c09",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "UK’s FCA Scraps Its £7.5 Billion Car-Loan Compensation Plan",
-    "titleEn": "UK’s FCA Scraps Its £7.5 Billion Car-Loan Compensation Plan",
-    "summaryLines": [
-      "【事実】UK’s FCA Scraps Its £7.5 Billion Car-Loan Compensation Plan",
-      "【背景】The UK’s financial watchdog is effectively abandoning its own plan to enforce a £7.5 billion ($9.6 billion) motor f…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/16/896103.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b52a47b7f5bf",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "MSIG USA looks to Axa XL to strengthen casualty underwriting team - Intelligent Insurer",
-    "titleEn": "MSIG USA looks to Axa XL to strengthen casualty underwriting team - Intelligent Insurer",
-    "summaryLines": [
-      "【事実】MSIG USA looks to Axa XL to strengthen casualty underwriting team - Intelligent Insurer",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&AD・AXA XLをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGZzeVMxeXV6QlJlNWZqc3BNWjZZVG5uOG1sVHhibzRseElHSGVsM2JtbVcxMGM2Q2pTbTlNbHY2eWZNOG9IQ2kzck1UM2NfOGdTaFR1Nmk0NldQNE1vcEZ3cHpZeThYTEd0dzlVZm9rV21aZldLT1E2SU80NjhybEU0eDJDWjNBc0pDOU1PT3o4UjJRaXZtTlFtVTlvS2hTbEE?oc=5",
-    "companyIds": [
-      "ms-ad",
-      "axa-xl"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-01bf7ef34b1e",
-    "date": "2026-12-16",
-    "category": "airlines",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "ライアンエアー、A4E撤退、ルフトハンザドイツ航空とエールフランスKLMオランダ航空と係争中",
-    "titleEn": "Ryanair quits A4E in dispute with Lufthansa and Air France-KLM",
-    "summaryLines": [
-      "【事実】ライアンエアー、A4E撤退、ルフトハンザドイツ航空とエールフランスKLMオランダ航空と係争中",
-      "【背景】ライアンエアーは、ルフトハンザとの係争を受け、2026年12月15日にヨーロッパ向け航空会社（A4E）からの撤退を発表しました… ライアンエアー、ルフトハンザとエールフランス-KLMとの係争でA4Eを撤退という記事は AeroTi…",
-      "【市場示唆】Lufthansa Group・Air France-KLMをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/ryanair-quits-a4e-eu-airline-ownership-dispute",
-    "companyIds": [
-      "lufthansa",
-      "af-klm"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-a446c7e437ea",
-    "date": "2026-12-16",
-    "category": "oem_space",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "エルアル航空ボーイング787がJFK空港のデルタ・コネクション旅客機に衝突、3人負傷",
-    "titleEn": "El Al Boeing 787 strikes Delta Connection jet at JFK, injuring three",
-    "summaryLines": [
-      "【事実】エルアル航空ボーイング787がJFK空港のデルタ・コネクション旅客機に衝突、3人負傷",
-      "【背景】エルアル航空のボーイング787-9型機がデルタコネクションのリージョナルジェット機に衝突し、3人が軽傷を負った… エルアル航空のボーイング787型機がJFK空港でデルタコネクション機に衝突し、3人が負傷したという記事がエアロタイム…",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/el-al-boeing-787-delta-connection-crj900-jfk-collision",
-    "companyIds": [
-      "boeing",
-      "delta"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-425171978313",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "シュレーガー・ハンプソン航空保険グループ、アシュリー・マグワイアをグループ最高執行責任者に昇進 - citybiz",
-    "titleEn": "Schrager Hampson Aviation Insurance Group Promotes Ashley Maguire to Group Chief Operating Officer - citybiz",
-    "summaryLines": [
-      "【事実】シュレーガー・ハンプソン航空保険グループ、アシュリー・マグワイアをグループ最高執行責任者に昇進 - citybiz",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnVwRWdyWjFlbm95TU04a0N1cjlseDZxeVFTVEhFRXlSS21JUXVXWFZFbjZFVlhBZFNaam5nblhHdUxaRHlqeHZYSXYxQUkzX0FWdTUySUl3WEVIRGhPSk0tbF90ZnJzUDRnY0xJT2NNaUQzNkVpdHpoZmlxN1NfTjFKTUx2ZndVdjlFZFA1bVFPRUY5aU9pTGdabFZwZkZhNjVNcmVxUms5d2xrOTU4U3l1MXMyc3lSLXJuT00tWWRXNF9KS3B3MWZuNzJ0aTM4Rlo0?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-ea2ed9b3a285",
-    "date": "2026-12-16",
-    "category": "oem_space",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "ボーイング株が高度を下げ、利益に向けてスプレッド取引を開始 - Investor's Business Daily",
-    "titleEn": "Boeing Stock Loses Altitude, Opening This Spread Trade Toward Profit - Investor's Business Daily",
-    "summaryLines": [
-      "【事実】ボーイング株が高度を下げ、利益に向けてスプレッド取引を開始 - Investor's Business Daily",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】Boeingの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
-    ],
-    "source": "Google News (Aerospace & Airline Earnings)",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlNod1V2RzQ4eFdTTVFnX0p2ZkllZEt1QXNoQVVfc19VXzF2a3RWM202cnFmSWlnU2RpbDNWdUdmQk5aUnV5ZXRXZVJoVjUtN0NWb1pKVzAySjdiWng5M1d0VS1zSm5iek5PUXR2UFM2RldOWDlzRFlfd0xVQ3dETTQyc05QV0VvV1dOcDVfSlJadDJlaVNHY3gxVWJzQQ?oc=5",
-    "companyIds": [
-      "boeing"
-    ],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-2c5a291368a1",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "三井住友海上火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】三井住友海上火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNmw5cEtyWmlSOUxUU2tpdUxoOTFSY1dUOWZNYS1JRmo1VkNsU0MwNmRrNnRMaldzcHpESkNSU1dRU3NZcVVTdERzLThGTWtuSVJhWjdHbHlmd0E?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b87614e7e923",
-    "date": "2026-12-16",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Boom Supersonic: Assessing the Realities of the Superpower Pivot for Overture and Symphony Development - Forecast International",
-    "titleEn": "Boom Supersonic: Assessing the Realities of the Superpower Pivot for Overture and Symphony Development - Forecast International",
-    "summaryLines": [
-      "【事実】Boom Supersonic: Assessing the Realities of the Superpower Pivot for Overture and Symphony Development - Forecast International",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "Google News (Aerospace & Airline Earnings)",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOakFsMUtNMjI2RW1ZQkpBQkR1cWpkWjhzUWdNXzFzSjE4dkpObnIyZTctREMyQnprSFhEMzc4LXNNSlhzX2wwckVnbENHaV9FdEczaWtya1FxOWo2aVEzS3RjWkthcEZuR3BqdDI3bjRyb3hfRVdGTHRJNVp4dXpoQlZGd0RROWxDbUM3TE5sSC0zdEpaNV9od2RUaGFnZHZYN3lKdkJJclRMcV9sT09yLWdoaUpNTDR4Ml83U2dZbHk5UkxuYkh6bTdFVGdQVXNsMDduaHA5bUViQlU4SGlFcFlBMl9mUVVZd19tRk5odw?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-ba32abca45be",
-    "date": "2026-12-16",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "ライブ中継：SpaceX Falcon、米国宇宙軍のデータ衛星を打ち上げる",
-    "titleEn": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "summaryLines": [
-      "【事実】ライブ中継：SpaceX Falcon、米国宇宙軍のデータ衛星を打ち上げる",
-      "【背景】USSF-491 ミッションは、米国宇宙軍のスペース データ ネットワーク (SDN) バックボーン コンステレーションをサポートする 8 番目のミッションです。ヴァンデンバーグ宇宙軍基地のパッド 4E からの打ち上げは、午後 6…",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "Spaceflight Now",
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-ff5965b45757",
-    "date": "2026-12-16",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "トランプ大統領、S-400の約束を受けてトルコへのF-35売却を支持",
-    "titleEn": "Trump backs F-35 sale to Turkey after S-400 pledge",
-    "summaryLines": [
-      "【事実】トランプ大統領、S-400の約束を受けてトルコへのF-35売却を支持",
-      "【背景】ドナルド・トランプ米大統領は、次のように述べた翌日、トルコにロッキード・マーティンF-35戦闘機を迅速に引き渡すと約束した… S-400の約束を受けてトランプ大統領がトルコへのF-35売却を支持するという記事がエアロタイムに最初に…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-d6f874081933",
-    "date": "2026-12-16",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "GEエアロスペース、3億5000万ドルをかけてオハイオ州に軍用エンジン工場を建設へ",
-    "titleEn": "GE Aerospace to build $350M military engine plant in Ohio",
-    "summaryLines": [
-      "【事実】GEエアロスペース、3億5000万ドルをかけてオハイオ州に軍用エンジン工場を建設へ",
-      "【背景】GEエアロスペースは、次のエンジンを製造するためにオハイオ州の新しい工場に約3億5000万ドルを投資する計画です…ポストGEエアロスペースがオハイオ州に3億5000万ドルの軍用エンジン工場を建設するという記事は、AeroTimeに…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/ge-aerospace-ohio-military-engine-plant-350-million",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b701f25bf822",
-    "date": "2026-12-16",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "保険の動き: Schrager Hampson、ISC、Crum & Forster、Guardian、Primerica - 保険事業",
-    "titleEn": "Insurance moves: Schrager Hampson, ISC, Crum & Forster, Guardian, Primerica - Insurance Business",
-    "summaryLines": [
-      "【事実】保険の動き: Schrager Hampson、ISC、Crum & Forster、Guardian、Primerica - 保険事業",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWDRfZkIySjhRandwN19fRTZOQTI5YXpVOVhORGMxTFhYeEtHQXRKUkhCVXFONVd2M3VNU3c3bVVmMXlRSHZRVUV5Um1tSVJNU3BsTWdkNkNFU0VDYjJfX084RFMtWWFwNzVGQmR0YWhnYXR4ZWdwVUY0Q0g2YzVLcUg4N24tR0kweVNYc1FFM1AxWWdVN0NEMHdVWVRCNTFoUDVxdFZKUVQzb0JTLXNzS0dJbWlXaGFxWXNNWFh3QjlYcEQxb3VVWTN4YlJKV0IzNEdITHRWbnV1WnM?oc=5",
     "companyIds": [],
     "isEarnings": false
   }
