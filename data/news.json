@@ -1,5 +1,46 @@
 [
   {
+    "id": "auto-f4d983b332dc",
+    "date": "2026-12-20",
+    "category": "people",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "マーシュは、投資戦略を再保険事業と整合させるために MS Reinsurance に任命されました - www.mercer.com",
+    "titleEn": "Marsh appointed by MS Reinsurance to align its investment strategy with reinsurance business - www.mercer.com",
+    "summaryLines": [
+      "【事実】マーシュは、投資戦略を再保険事業と整合させるために MS Reinsurance に任命されました - www.mercer.com",
+      "【背景】マーシュは、投資戦略を再保険事業と連携させるために MS Reinsurance に任命されました www.mercer.com",
+      "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
+    ],
+    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTWFYVllLdnp3dTM3QXJ1MWRfMUVya0pQY1E4VnBqeE1vUHpJd0E3c2ZYUlZ4djRNUTJIdzBxaTUzYUJpNDF2ZUtCNTZBWWE3Y083Mkk1ZEwwUnpjbk1VN1N1M3RmRHJFR3E0VkN2ZEpjNWtDUkwtRG0zMFA5U3FnMjZoaEVPa0YzQ05LUWgwaDEzcjdGTDNwVA?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-9145949a5e91",
+    "date": "2026-12-19",
+    "category": "oem_space",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "エミレーツ航空、GEのエンジン修理失敗を受け、2027年にはボーイング777Xの納入ゼロになる見込み - Simple Flying",
+    "titleEn": "Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails - Simple Flying",
+    "summaryLines": [
+      "【事実】エミレーツ航空、GEのエンジン修理失敗を受け、2027年にはボーイング777Xの納入ゼロになる見込み - Simple Flying",
+      "【背景】エミレーツ航空はGEのエンジン修理が失敗し、シンプル・フライングに失敗したため、2027年にはボーイング777Xの納入がゼロになると予想している",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzdsalRCd21ZcmFRRG93NkwxOW9iaTRXTUZJYzBvbHBnVVJCMTRsc2d6OEpfMlBhUV9tSjVqMEhzRTc3N3BuY0RFcnM4RVB6V0laNnRndWV4TUtFLTZHUUdVZmF3X0xBODN1dy1DTVJMcmNhWU9yTnJXNTFEM3U5SGtMbUJBMUwyM2lBYzRmejE?oc=5",
+    "companyIds": [
+      "boeing",
+      "emirates"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-465ee29a526e",
     "date": "2026-12-19",
     "category": "accidents",
@@ -274,6 +315,66 @@
     "source": "Google News (Aviation/Space Insurance)",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZamFNSk1yUGU2UzVoMmFNVDZTMkhGV3Bqa3FKUUlNbzMxNjBoV2lQeXllOHpQZFpBM213MTBBVDg4aVhtZUNndEZxZy1aSEJleEVwQU5aSFhWbGRpRGNsd0lOcDhIcWlGQXBLRVBIbHFuZnV0Y2l3?oc=5",
     "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-2c5a291368a1",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "三井住友海上火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】三井住友海上火災保険の保有銘柄一覧 - Yahoo!ファイナンス",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNmw5cEtyWmlSOUxUU2tpdUxoOTFSY1dUOWZNYS1JRmo1VkNsU0MwNmRrNnRMaldzcHpESkNSU1dRU3NZcVVTdERzLThGTWtuSVJhWjdHbHlmd0E?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-affda4500766",
+    "date": "2026-12-18",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "UPS、航空貨物輸送機の拡充のためボーイング 777 貨物機 20 機を発注 - 輸送トピックス",
+    "titleEn": "UPS orders 20 Boeing 777 freighters to expand air cargo fleet - Transport Topics",
+    "summaryLines": [
+      "【事実】UPS、航空貨物輸送機の拡充のためボーイング 777 貨物機 20 機を発注 - 輸送トピックス",
+      "【背景】UPS、航空貨物輸送機拡充のためボーイング 777 貨物機 20 機を発注 輸送トピックス",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qVS1KQTZ4OFo2YURLTGtkMFJjeUhGWURsZGRwUEFhT0YzMTFHV0FTekhlU21FTEo4WjNQZmdQaGtZTVBsMTBmdUJheUY2REQ1Nlk2N3RlZngxd1R3VUZmV2RLNDRNMEtleURJYQ?oc=5",
+    "companyIds": [
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-5a35249fec17",
+    "date": "2026-12-18",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "スカイマーク、2026年11月の搭乗実績を発表 搭乗率は82.6%を記録 羽田発着は87.5% - sky-budget スカイバジェット",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】スカイマーク、2026年11月の搭乗実績を発表 搭乗率は82.6%を記録 羽田発着は87.5% - sky-budget スカイバジェット",
+      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
+      "【市場示唆】スカイマークをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (JP Airlines)",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82VmZNRS1vSmdZZmZIZDRvcXQtc2ZmcGxWLXJTbGo5blV4UzQtTUxEOUN2QWZZaHh3bjhPNXBRallxSUU5d2FDSnl5S19hbXkxYzVTV1NYaFhQMUx0S3hRM0x1R1o?oc=5",
+    "companyIds": [
+      "skymark"
+    ],
     "isEarnings": false
   },
   {
@@ -631,6 +732,27 @@
     "isEarnings": false
   },
   {
+    "id": "auto-b32666f8c541",
+    "date": "2026-12-17",
+    "category": "airlines",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "スカイマーク、羽田を軸に路線網再編 737-800型機は2030年代前半にも全機退役へ【2026〜2030年度中期経営計画】 - TRAICY（トライシー）",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】スカイマーク、羽田を軸に路線網再編 737-800型機は2030年代前半にも全機退役へ【2026〜2030年度中期経営計画】 - TRAICY（トライシー）",
+      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
+      "【市場示唆】Boeing・スカイマークをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (JP Airlines)",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2ZFp3RWxtQzlRMDFlTklxOWdEak91bTg5ek94a1Z6VDdSdUVwMVQ2czRkV1VQaDNZeEg2bDVISW1xaHJNRWctTXRVeXFtRHdMQ2RtRHJPWQ?oc=5",
+    "companyIds": [
+      "boeing",
+      "skymark"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-e0d9ec5b67b3",
     "date": "2026-12-17",
     "category": "reinsurance",
@@ -706,125 +828,6 @@
     "companyIds": [
       "swiss-re"
     ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-6feb1c2c49c6",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "東京海上HD、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - みんかぶ",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】東京海上HD、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - みんかぶ",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
-    ],
-    "source": "Google News (国内損保・決算)",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96bDRIMUlvWnU1T21HTjBLdXZ0cl8zYXQySTVHMG5xcEV3T0szY2Z2NFYtckh2WVBHNW5zWnhuQ3Jkb29TcGRFeQ?oc=5",
-    "companyIds": [
-      "tokio-marine"
-    ],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-d369a6e0cb95",
-    "date": "2026-12-17",
-    "category": "oem_space",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "Airbus steps up Boeing rivalry as second A350F takes to the skies - Aerospace Global News",
-    "titleEn": "Airbus steps up Boeing rivalry as second A350F takes to the skies - Aerospace Global News",
-    "summaryLines": [
-      "【事実】Airbus steps up Boeing rivalry as second A350F takes to the skies - Aerospace Global News",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "Google News (Aerospace & Airline Earnings)",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXBZU3JhRlBZS3FJYk83MGRaU1JjWHZPMGp5MEo0U1VBZERidTR4cHBFU3YyRVpOaldEbm1sbjhGOTRJbzhnRS13enF6RDU1RGlCUTlyaVhRYVU4MHhtWXcxLXlHN2l1bzh2bHVKLUdvSDd4T21mQjV1a1o5czBLSnhhMHkyeWlwR1VR?oc=5",
-    "companyIds": [
-      "airbus",
-      "boeing"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-d284284c536f",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "MS Reinsurance Invests In A Carbon Removals Portfolio Via Climeworks Solutions - Carbon Herald",
-    "titleEn": "MS Reinsurance Invests In A Carbon Removals Portfolio Via Climeworks Solutions - Carbon Herald",
-    "summaryLines": [
-      "【事実】MS Reinsurance Invests In A Carbon Removals Portfolio Via Climeworks Solutions - Carbon Herald",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFY4TzBNWDRNcDA3STNwcUFmR0U1c2NBZ2huTGFwU3VsQ3VIckZzNzRGOTZOX3ZFb0JieTJYWnBIOFU5QVYyUHZrVG0wSGtzTGMyMUpCanYzaDZJVlJ4SFdaR1RHUzMxT2hESGhnbnlTal9ZSW5BcGVUMEJQd0gtNEdpUDVXcmUxcnNjeDRadnV5WEpjZmZaZXJzSDhDNk9VUUYzSEV4MA?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-4d6b4789ecc9",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "MS&AD総研、自然資本で新サービス 電通と共同開発 - ニッキンONLINE",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】MS&AD総研、自然資本で新サービス 電通と共同開発 - ニッキンONLINE",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsRVhQbEctb0lrQUh6T19YUzN2VUZjVzBsb1RjS25yTVJFZ055ZENWdVhtSXBRcWR6ZTE0Sm5FVVN4UEJzRGpnWkZQNWR1QkJ4WFRWbmtn?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-fe9779073e91",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "電通とMS&ADインターリスク総研、自然資本・生物多様性対応の一貫支援を開始 - Biz/Zine",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】電通とMS&ADインターリスク総研、自然資本・生物多様性対応の一貫支援を開始 - Biz/Zine",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RMFhJSUpCRGxtd18wdmZaZTJWdFI4eEV6dDhjbWg5WHhYZnpqU3NpODY4ek5ZMGpDX2hPZ01yN2tnVTFyMGdDaHpacERCVGQt?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-ef44b5379c10",
-    "date": "2026-12-17",
-    "category": "oem_space",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-    "titleEn": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-    "summaryLines": [
-      "【事実】MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
-      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
-    ],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-    "companyIds": [],
     "isEarnings": false
   }
 ]
