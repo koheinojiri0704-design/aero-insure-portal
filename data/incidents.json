@@ -1,5 +1,40 @@
 [
   {
+    "id": "inc-auto-3a9928a2408d",
+    "date": "2026-12-20",
+    "severity": "incident",
+    "severityLabel": "重大インシデント",
+    "domain": "aviation",
+    "impact": 3,
+    "pinned": false,
+    "title": "東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア",
+    "operator": "東京海上HD",
+    "aircraftModel": "報道参照 (機種確認中)",
+    "registration": "調査・公表待ち",
+    "location": "報道ソース参照 (自動収集)",
+    "fatalities": 0,
+    "injuries": 0,
+    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+    "japanCoverageStatus": "major_jp",
+    "japanCoverageLabel": "日本メディア報道あり",
+    "japanCoverageDetail": "国内ニュースソースまたは日本語RSSにて報道を確認。",
+    "summary": "東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア",
+    "detailedReport": [
+      "東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア",
+      "Google News (国内損保・決算)が報じた運航・安全関連の最新インシデント／リスク動向。",
+      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+      "原題: 東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア"
+    ],
+    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+    "companyIds": [
+      "tokio-marine"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CcjZId25Bd3lxenFIZWtYb1c4ZFJaQkh1VzhSY0RXVnk0dVJ2ZUFIODlXUVpEajVzNkQ3a2V6dlVPV2N2aUxzTlI1T1E?oc=5"
+  },
+  {
     "id": "inc-auto-465ee29a526e",
     "date": "2026-12-19",
     "severity": "incident",
@@ -605,39 +640,6 @@
     ],
     "source": "Axelspace 公式IR / Space Intel Report",
     "url": "https://www.axelspace.com/ja/news/grus3_20260929/"
-  },
-  {
-    "id": "inc-auto-6d19bfd1776d",
-    "date": "2026-09-09",
-    "severity": "incident",
-    "severityLabel": "重大インシデント",
-    "domain": "aviation",
-    "impact": 4,
-    "pinned": false,
-    "title": "アマゾンジェット機墜落事故で未亡人、着陸操作の失敗と航空機の安全性の欠陥を主張する新たな訴訟を起こす - Fox Business",
-    "operator": "要確認 (自動抽出)",
-    "aircraftModel": "報道参照 (機種確認中)",
-    "registration": "調査・公表待ち",
-    "location": "報道ソース参照 (自動収集)",
-    "fatalities": 0,
-    "injuries": 0,
-    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
-    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
-    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
-    "japanCoverageStatus": "unreported_jp",
-    "japanCoverageLabel": "海外報道中心 (国内報道未確認)",
-    "japanCoverageDetail": "海外の航空・保険メディア / 調査関連フィードより自動抽出。",
-    "summary": "アマゾンジェット機墜落事故で未亡人、着陸操作の失敗と航空機の安全性の欠陥を主張する新たな訴訟を起こす - Fox Business",
-    "detailedReport": [
-      "アマゾンジェット機墜落事故で未亡人、着陸操作の失敗と航空機の安全性の欠陥を主張する新たな訴訟を起こす - Fox Business",
-      "アマゾンジェット機墜落事故で未亡人、着陸操作の失敗と航空機の安全上の欠陥を主張する新たな訴訟を起こす フォックス・ビジネス",
-      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
-      "原題: Widow files new suit alleging botched landing maneuvers, aircraft safety failures in Amazon jet crash - Fox Business"
-    ],
-    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
-    "companyIds": [],
-    "source": "Google News (Aviation & Space Incidents)",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVzZIMmJZZWlYa3haWU9POGlJckVuc0J4STVQRlFSXzRlR2NZU203Y3JFQ1JFREtONTRvWlNSUWJIaEFoaWZTdFpKWFRnaG9na2xjMWl3REdLMmoxZmxJTFZnZHhQcmZBM2dFSU45MW83REtwY0Zrd2lwaEN1OXpaT0NIX3BwWjNRcW9UMmdOT0Nfa3EwNmZMWjNjc1d4VXg5ZFlXblpjZVA0bDJ6cmJHaTVYQm0ycXdMNFVJT3hXc19oN3NmNzd6bEItaFBiMWlM0gHWAUFVX3lxTE5MZWphVWt4ZGNSVjlPelRmSHBUTXFGekNpa1ZTMEtjZGxDbXZ6NFJSVUYtcTZLMjl5OEhzLXZPMHpkblUxSlpYVVlZQVlNcWI5X2ZVQnVDSHdhLWQ3VV9iNXg5Yk1lNXNIdFpaUmxNdVFFVkx5X2VYTzFBRXk0QU9ES0gzZ3M3U0FzNjJpNGVEMWY2QXpGeGh0MzJUQ283bWw0V19GdVVZOE9GVGNoRFBsVEROMmpibk16Q3Y2WE1OUEFJLXJjTU45Um1NczZ5M3ZDWjFXLVE?oc=5"
   },
   {
     "id": "inc-spainsat-ng2-2026",

@@ -1,5 +1,197 @@
 [
   {
+    "id": "auto-330990b53c27",
+    "date": "2026-12-21",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ライブ中継：アリアンスペース社、地上システムの問題を受けてMetop-SGB1を打ち上げる",
+    "titleEn": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+    "summaryLines": [
+      "【事実】ライブ中継：アリアンスペース社、地上システムの問題を受けてMetop-SGB1を打ち上げる",
+      "【背景】この衛星は、天候と気候への影響を監視するための極軌道探査機の 2 番目の衛星です。フランス領ギアナにあるヨーロッパの宇宙港からの打ち上げは午後9時36分に予定されている。現地時間 (午後 7 時 36 分 EST / 0036 U…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-d303e9131469",
+    "date": "2026-12-21",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "イランはどのように制裁を無視して秘密ボーイング艦隊を構築したか - Simple Flying",
+    "titleEn": "How Iran Defied Sanctions To Build A Secret Boeing Fleet - Simple Flying",
+    "summaryLines": [
+      "【事実】イランはどのように制裁を無視して秘密ボーイング艦隊を構築したか - Simple Flying",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFRMUWpFdnNzaWFfYmJxV19aYTVMT3BmbjBhLUlLUElyNEZod2dabnJ4NEs5Y2NzQWI1OU9nTFYyMkdjWDZIMmFDNDJJczU0OG9MdDJMMWhQalI3MTIwUEhLT2JxRVFTc3oxMUtlTmlLdlBJQUdsRllONzZsUzdZbktxcw?oc=5",
+    "companyIds": [
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-aacbf27dce0f",
+    "date": "2026-12-20",
+    "category": "oem_space",
+    "impact": 4,
+    "pinned": false,
+    "titleJa": "ボーイングは7,450億ドルの受注残を抱え、52週間の安値から数ドル以内で取引している。私が購入できる価格は次のとおりです。 - モトリーフール",
+    "titleEn": "Boeing Trades Within a Few Dollars of Its 52-Week Low With a $745 Billion Backlog. Here's the Price That Would Get Me to Buy. - The Motley Fool",
+    "summaryLines": [
+      "【事実】ボーイングは7,450億ドルの受注残を抱え、52週間の安値から数ドル以内で取引している。私が購入できる価格は次のとおりです。 - モトリーフール",
+      "【背景】商業宇宙の打上げ高頻度化や航空機メーカーの生産・サプライ網を巡る動き。",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Google News (Aerospace & Airline Earnings)",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa21ZRkxTN1BYOEFzcHNvTkR0dTR2bWpDRXJXUW9aSnV4bno5V2hHNFktNWxwSVd3blBhZzVYOFVlR2dQcF9FOWVGRHFwQVRUR0dWenpOaExueUFIOWhkSi1EQ3gyMEx6RVhsRGdjV0RnZDRhcS1MZzlFX2pUSVdGQ0hzejZ3SEtnOHlGbzk4UW5JWFpRbmlHeXNvSU5kRUFGck5FbEtWVGs1SEhzOGxkc20wcUFzQ0hVOGhFUkpOanlZaHdNXzZtczJHR2FiWDZjckNrX1M2YU93XzAwYjRmMU1MQmtLWkxhd2ZYTGVNb0xDWHdfU1BV?oc=5",
+    "companyIds": [
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-d99573835e29",
+    "date": "2026-12-20",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "推進剤システムの漏れによりスターシップ16便が衝突",
+    "titleEn": "Propellant-system leak causes scrub of Starship Flight 16",
+    "summaryLines": [
+      "【事実】推進剤システムの漏れによりスターシップ16便が衝突",
+      "【背景】このミッションは11月のスターシップ15便と同様の計画に従い、打ち上げ後22時間半以内に船の上段での捕獲が予定されている。打ち上げは12月20日午後3時1分に予定されている。 CST (東部標準時午後 4 時 1 分 / UTC …",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-44afad758b48",
+    "date": "2026-12-20",
+    "category": "people",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "クウェート航空、オマーン航空の元社長を新CEOに任命：報道",
+    "titleEn": "Kuwait Airways appoints former Oman Air boss as new CEO: reports",
+    "summaryLines": [
+      "【事実】クウェート航空、オマーン航空の元社長を新CEOに任命：報道",
+      "【背景】クウェート航空は、オマーン航空の元社長、コン・コルフィアティス氏を新しい最高経営責任者（CEO）に任命した。ポスト クウェート航空、元オマーン航空の社長を新CEOに任命：レポートは AeroTime に最初に掲載された。",
+      "【市場示唆】人材の移動先に各社の引受強化領域と資本配分戦略が表れやすく、実務上の要チェック情報。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/kuwait-airways-con-korfiatis-ceo-former-oman-air-boss",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-d50c419a6503",
+    "date": "2026-12-20",
+    "category": "airlines",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "IndiGo取締役会、1,000以上のLEAP-1AエンジンMoUに関連するCFM契約を承認",
+    "titleEn": "IndiGo board approves CFM agreements linked to 1,000+ LEAP-1A engine MoU",
+    "summaryLines": [
+      "【事実】IndiGo取締役会、1,000以上のLEAP-1AエンジンMoUに関連するCFM契約を承認",
+      "【背景】IndiGo 理事会は、CFM International との覚書 (MoU) に関連する手続きを進めており、詳細については… IndiGo 理事会は、1,000 基以上の LEAP-1A エンジンに関連する CFM 契約を承認…",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/indigo-board-approves-cfm-agreements-linked-to-1000-leap-1a-engine-mou",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-58ae4e78121c",
+    "date": "2026-12-20",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "エアバス、エアカラン初のA350を引き渡し、ニューカレドニア本拠地への壮大なフライトを前に",
+    "titleEn": "Airbus delivers Aircalin’s first A350 before epic flight to New Caledonian home",
+    "summaryLines": [
+      "【事実】エアバス、エアカラン初のA350を引き渡し、ニューカレドニア本拠地への壮大なフライトを前に",
+      "【背景】エアカリンは、メーカー主催の特別セレモニーで、初のエアバス A350-900 ワイドボディ機の所有権を取得しました…エアバスがニューカレドニア本拠地への壮大な飛行前にエアカリン初の A350 を納入した記事が AeroTime に…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/airbus-aircalin-first-a350-900-new-caledonia",
+    "companyIds": [
+      "airbus"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-505da049a64f",
+    "date": "2026-12-20",
+    "category": "oem_space",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "エア・カナダ、787-10の初到着でボーイング・ドリームライナー・パックを完成",
+    "titleEn": "Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival",
+    "summaryLines": [
+      "【事実】エア・カナダ、787-10の初到着でボーイング・ドリームライナー・パックを完成",
+      "【背景】エア・カナダは、最初の 787-10 の到着でボーイング ドリームライナー パックを完成させ、特別な… エア カナダが最初の 787-10 の到着でボーイング ドリームライナー パックを完成させた記事は、AeroTime で最初に…",
+      "【市場示唆】機体価値・宇宙保険料率（5〜12%圏）やリスク集積のトレンドを左右する注目材料。"
+    ],
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+    "companyIds": [
+      "boeing"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-3a9928a2408d",
+    "date": "2026-12-20",
+    "category": "accidents",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】東京海上日動火災保険「超保険」の改定、築10年以上の家は電気的・機械的事故補償の特約が新規セット不可に。改定前から継続付加の場合でも免責金額が変更 - LIMO | くらしとお金の経済メディア",
+      "【背景】Google News (国内損保・決算)が報じた運航・安全関連の最新インシデント／リスク動向。",
+      "【市場示唆】機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CcjZId25Bd3lxenFIZWtYb1c4ZFJaQkh1VzhSY0RXVnk0dVJ2ZUFIODlXUVpEajVzNkQ3a2V6dlVPV2N2aUxzTlI1T1E?oc=5",
+    "companyIds": [
+      "tokio-marine"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-f5df6694ce49",
+    "date": "2026-12-20",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "１０キロはタビタジェリ（三井住友海上）がトラック勝負制す 佐々木（積水化学）が３秒差２位 山陽女子ロードレース - 山陽新聞",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】１０キロはタビタジェリ（三井住友海上）がトラック勝負制す 佐々木（積水化学）が３秒差２位 山陽女子ロードレース - 山陽新聞",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IQUxHZG5vZVlTdVQ2aTJBMHIxTHNVMWswUU9EaE9ZdG5mQkZvZE9VVWxieHZ5NEZPbWRaQ08yTWx2YU1WR2tsTUU2cWJSVmdodWc?oc=5",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "isEarnings": false
+  },
+  {
     "id": "auto-f4d983b332dc",
     "date": "2026-12-20",
     "category": "people",
@@ -318,6 +510,44 @@
     "isEarnings": false
   },
   {
+    "id": "auto-f1e632253800",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "東京海上ホールディングス(株)【8766】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】東京海上ホールディングス(株)【8766】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】東京海上HDをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nY3V3NDB2VFVKQ0hzRmFNaGtmQU9PZ1FJUURVaWJTcnVHQVdFQ1FackdieG1zTjYzT2ZpMFh6NjVBd2RvVU16ZlhhTjFtLUdVN1E?oc=5",
+    "companyIds": [
+      "tokio-marine"
+    ],
+    "isEarnings": false
+  },
+  {
+    "id": "auto-8879fd925868",
+    "date": "2026-12-18",
+    "category": "reinsurance",
+    "impact": 3,
+    "pinned": false,
+    "titleJa": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "titleEn": "",
+    "summaryLines": [
+      "【事実】ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
+      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xLVdUenFHT254aGJWaHpNbTd6dGZsMk1Yd1ZqcmRDVnFUdEVQajNRMFppbFVSNUxINFV6dnM5Yy1YejluTEdmVUhsS2xoWjVWRnc?oc=5",
+    "companyIds": [],
+    "isEarnings": false
+  },
+  {
     "id": "auto-2c5a291368a1",
     "date": "2026-12-18",
     "category": "reinsurance",
@@ -597,237 +827,6 @@
     "source": "AeroTime",
     "url": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate",
     "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-4e8b9baa3851",
-    "date": "2026-12-18",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "EU selects MBDA-led consortium to develop AQUILA hypersonic interceptor",
-    "titleEn": "EU selects MBDA-led consortium to develop AQUILA hypersonic interceptor",
-    "summaryLines": [
-      "【事実】EU selects MBDA-led consortium to develop AQUILA hypersonic interceptor",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/eu-selects-mbda-aquila-hypersonic-interceptor",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-01295243bd36",
-    "date": "2026-12-18",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Sweden’s Folksam Fined $14 Million for Risky Bet in Property Firm",
-    "titleEn": "Sweden’s Folksam Fined $14 Million for Risky Bet in Property Firm",
-    "summaryLines": [
-      "【事実】Sweden’s Folksam Fined $14 Million for Risky Bet in Property Firm",
-      "【背景】Sweden’s financial regulator fined insurer Folksam Group for taking too much risk with investments into property fi…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896338.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-8a9cdcf76d2c",
-    "date": "2026-12-18",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
-    "titleEn": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
-    "summaryLines": [
-      "【事実】Brunello Cucinelli’s Investor Website Hit by Cyberattack",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896318.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-bb44b55c4e31",
-    "date": "2026-12-18",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Cyberattack Hits Orlen Gas Trading, Plus Czech and Lithuanian Operations",
-    "titleEn": "Cyberattack Hits Orlen Gas Trading, Plus Czech and Lithuanian Operations",
-    "summaryLines": [
-      "【事実】Cyberattack Hits Orlen Gas Trading, Plus Czech and Lithuanian Operations",
-      "【背景】Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from IT…",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-03c6b4581716",
-    "date": "2026-12-18",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Climeworks inks five-year multi-project carbon removal deal with MS Reinsurance - BusinessGreen",
-    "titleEn": "Climeworks inks five-year multi-project carbon removal deal with MS Reinsurance - BusinessGreen",
-    "summaryLines": [
-      "【事実】Climeworks inks five-year multi-project carbon removal deal with MS Reinsurance - BusinessGreen",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2NpbUwzRHp3MHVjd1ZsS3FuQzBDRUM3Q3hELUFyYmxuN3RKbGtzWnM1cmJ5WU9tcUt6Qlpzd3QxLXhVaklBZnE4dkM0VF8wbnNyUVhnZklJRHVCei1rczlNRWp1bEhuY0J0WkdJR1o3VG1BcGhxNExUUXFYUjFmYUVEOGRrbFBRN3lYQjRGOWNxM2UxSUlEM2xjMENVSWxpc0swZnlpU3FwMlE?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-44292e31057d",
-    "date": "2026-12-18",
-    "category": "reinsurance",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "「ジギョケイ」策定支援、来年度1.5倍6000社に 三井住友海上あいおい生命 - 日刊工業新聞",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】「ジギョケイ」策定支援、来年度1.5倍6000社に 三井住友海上あいおい生命 - 日刊工業新聞",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】MS&ADをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (三井住友海上 / MS&AD)",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1X2hRSUpvTnUtRThwUzc0Q2VPazNTVGtRaGxMdXp0a283VThPOVI3S0p0Q0syM19zMjBYVE1DU0QtaUxRQ0c4bld4RVhfeThla0xKeVVRRGs?oc=5",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b471ef8ecbbe",
-    "date": "2026-12-18",
-    "category": "airlines",
-    "impact": 3,
-    "pinned": false,
-    "titleJa": "Emirates SkyCargo Expands To More Markets, Freighter Fleet Grows - Aviation Week",
-    "titleEn": "Emirates SkyCargo Expands To More Markets, Freighter Fleet Grows - Aviation Week",
-    "summaryLines": [
-      "【事実】Emirates SkyCargo Expands To More Markets, Freighter Fleet Grows - Aviation Week",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】Emiratesをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aerospace & Airline Earnings)",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2YtV0ZuMThrekJzZWZEeDZ4ZElmWnZOUUdBUTF0Tl9xZFdRb2tORzYzSHRDX01oQ2FTVHY5aHMwOFNKRjZmaUpNUDJlV0FOY3d4V2ZHWEpWUmhnTjlzQ2FvbVRGZGFmSWw3UkNDanJXTE1FOUV5Y2hZQ3FfMjk1bVp6UEhFSVRqQ09KeFdDT3BSQ08xTHprRFBPUHkwV0hNSTg5TlRwZEtCbGdienNmMU8zRWpiZHM?oc=5",
-    "companyIds": [
-      "emirates"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-b32666f8c541",
-    "date": "2026-12-17",
-    "category": "airlines",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "スカイマーク、羽田を軸に路線網再編 737-800型機は2030年代前半にも全機退役へ【2026〜2030年度中期経営計画】 - TRAICY（トライシー）",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】スカイマーク、羽田を軸に路線網再編 737-800型機は2030年代前半にも全機退役へ【2026〜2030年度中期経営計画】 - TRAICY（トライシー）",
-      "【背景】世界の航空需要・運航網の変化と機材更新サイクルに伴う最新動向。",
-      "【市場示唆】Boeing・スカイマークをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (JP Airlines)",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2ZFp3RWxtQzlRMDFlTklxOWdEak91bTg5ek94a1Z6VDdSdUVwMVQ2czRkV1VQaDNZeEg2bDVISW1xaHJNRWctTXRVeXFtRHdMQ2RtRHJPWQ?oc=5",
-    "companyIds": [
-      "boeing",
-      "skymark"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-e0d9ec5b67b3",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "Schrager Hampson Aviation Insurance Announces Leadership Transition - Insurance Journal",
-    "titleEn": "Schrager Hampson Aviation Insurance Announces Leadership Transition - Insurance Journal",
-    "summaryLines": [
-      "【事実】Schrager Hampson Aviation Insurance Announces Leadership Transition - Insurance Journal",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】グローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZaVVGVmFiY29HckVfTVRSMGljRFVTb2FTRkxfOHgxbU8tcmN3MFJNNHlrX1RKQ1FwWV9UWHVrdzc2ZndWSUk2MWVQOHp1UGlFVDZOa0V5ZFRoVUVsZjUwSzhPWjNMUks4VFB6VGp3Y01Odw?oc=5",
-    "companyIds": [],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-222a2264655a",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "東京海上HD（8766）、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - ログミーFinance",
-    "titleEn": "",
-    "summaryLines": [
-      "【事実】東京海上HD（8766）、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - ログミーFinance",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。"
-    ],
-    "source": "Google News (国内損保・決算)",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdFAtT041dmpST1pIbzFrbHVkY0p4dXFpTU1Sc0NqTHJFSUIyN21OTUtBTk01NF9BYTNyNjVjM29FcExXOFowX3I3UDdVeVBOWEE?oc=5",
-    "companyIds": [
-      "tokio-marine"
-    ],
-    "isEarnings": true
-  },
-  {
-    "id": "auto-1c2d97378a0b",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "Credeq Syndicate 1998 Gets Nod From Lloyd’s to Begin Underwriting in January",
-    "titleEn": "Credeq Syndicate 1998 Gets Nod From Lloyd’s to Begin Underwriting in January",
-    "summaryLines": [
-      "【事実】Credeq Syndicate 1998 Gets Nod From Lloyd’s to Begin Underwriting in January",
-      "【背景】2026〜2027年更改シーズンに向けた世界の損保・再保険・ロイズ市場の最新リリース。",
-      "【市場示唆】Lloyd's市場をはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/16/896130.htm",
-    "companyIds": [
-      "lloyds-market"
-    ],
-    "isEarnings": false
-  },
-  {
-    "id": "auto-fe91560792b3",
-    "date": "2026-12-17",
-    "category": "reinsurance",
-    "impact": 4,
-    "pinned": false,
-    "titleJa": "Insured Catastrophe Losses to Fall Below $100 Billion in 2026",
-    "titleEn": "Insured Catastrophe Losses to Fall Below $100 Billion in 2026",
-    "summaryLines": [
-      "【事実】Insured Catastrophe Losses to Fall Below $100 Billion in 2026",
-      "【背景】Global insured losses from natural catastrophes in 2026 will fall below $100 billion for the first time in seven ye…",
-      "【市場示唆】Swiss Reをはじめとするグローバル引受市場の料率サイクルと競争環境を把握する材料。"
-    ],
-    "source": "Insurance Journal Int'l",
-    "url": "https://www.insurancejournal.com/news/international/2026/12/16/896123.htm",
-    "companyIds": [
-      "swiss-re"
-    ],
     "isEarnings": false
   }
 ]
