@@ -1,5 +1,5 @@
 {
-  "lastUpdatedJst": "2026-12-22 11:33 JST",
+  "lastUpdatedJst": "2026-12-23 10:02 JST",
   "nextRunJst": "毎日 06:00 JST (GitHub Actions 自動更新)",
   "automationMode": "RSS Auto-Ingest + JP Auto-Brief",
   "metrics": [
@@ -77,8 +77,8 @@
     },
     {
       "name": "Google News (国内損保・決算)",
-      "status": "ok",
-      "fetched": 3
+      "status": "error: HTTPError",
+      "fetched": 0
     },
     {
       "name": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
@@ -107,8 +107,8 @@
     },
     {
       "name": "Google News (Reinsurance / Lloyd's)",
-      "status": "ok",
-      "fetched": 4
+      "status": "error: HTTPError",
+      "fetched": 0
     }
   ],
   "totalIncidents": 24,
