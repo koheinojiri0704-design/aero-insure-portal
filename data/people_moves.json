@@ -1,5 +1,47 @@
 [
   {
+    "id": "ppl-auto-2117a2b23e4f",
+    "date": "2026-12-24",
+    "personName": "People Moves",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "broker",
+    "domainLabel": "ブローカー",
+    "location": "ロンドン / グローバル",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "AIG",
+    "toRole": "People Moves: Acrisure Re Int’l Names Ross as MD; Starr Taps AIG",
+    "significance": "People Moves: Acrisure Re Int’l Names Ross as MD; Starr Taps AIG’s Freitag to Lead Casualty, Germany; Mapfre Announces Key Leadership Appointments, New Structure / This edition of International People Moves details appointments at Acrisure Re, Starr and Mapfre. A summary of thes…",
+    "companyIds": [
+      "aig"
+    ],
+    "source": "Insurance Journal Int'l",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/23/897003.htm",
+    "pinned": false
+  },
+  {
+    "id": "ppl-auto-2beb5d2a0c88",
+    "date": "2026-12-24",
+    "personName": "【人気特集】【独自】三井住友海上の次期社長候補、人事委員会に諮られた",
+    "moveType": "hire",
+    "moveTypeLabel": "新規採用・移籍",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
+    "location": "日本・東京",
+    "fromOrg": "前職・元所属 (報道参照)",
+    "fromRole": "要詳細確認",
+    "toOrg": "MS&AD",
+    "toRole": "【人気特集】【独自】三井住友海上の次期社長候補、人事委員会に諮られた最終リスト「5人の実名」を公開【スクープ】東証スタンダード上",
+    "significance": "【人気特集】【独自】三井住友海上の次期社長候補、人事委員会に諮られた最終リスト「5人の実名」を公開【スクープ】東証スタンダード上場UNBANKEDで「13億円の金塊」消失！ - ダイヤモンド・オンライン / 専門種目（航空・宇宙・スペシャルティ）におけるアンダーライター／経営幹部の人材異動。",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "source": "Google News (三井住友海上 / MS&AD)",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rZ2VkTTRBQlVSbjVQTEtIZGxMQV91ay1aYzZyT25VVVA4azV5REJIVXhqOHZwSjZmb2JFNU0tTm1OU0ZjdjRDd21Sa0U?oc=5",
+    "pinned": false
+  },
+  {
     "id": "ppl-auto-44afad758b48",
     "date": "2026-12-20",
     "personName": "Kuwait Airways",
@@ -196,27 +238,6 @@
     "pinned": false
   },
   {
-    "id": "ppl-auto-5a6a2f0adc6d",
-    "date": "2026-12-04",
-    "personName": "MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社",
-    "moveType": "hire",
-    "moveTypeLabel": "新規採用・移籍",
-    "domain": "executive",
-    "domainLabel": "経営・役員",
-    "location": "ロンドン / グローバル",
-    "fromOrg": "前職・元所属 (報道参照)",
-    "fromRole": "要詳細確認",
-    "toOrg": "MS&AD",
-    "toRole": "MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社21社に加わる - Coverager",
-    "significance": "MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社21社に加わる - Coverager / MSIG USA、IFCの70億ドルの信用保険制度を支援する保険会社21社に加わる カバレッジ",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdTdXItT2VFaWZXc0E0Ull0MFBmZDZkbE4yY25aSDB5WG52aC1sUHpIUjBxYnRVdTgtTWhwUlJ2eDhBTWtmRUhRY3h2Z0psTmVfNm9IbmIyNnpvWUFObWJnYzJydFhXNVJacTZodVg5Z1VVbnBtSVpndF91aEZZUFkyZmlCdFBBdml1RlM5TnhuWW1KQUhwM2VZdGhiRVk?oc=5",
-    "pinned": false
-  },
-  {
     "id": "pm-scor-exco-2026",
     "date": "2026-12-03",
     "personName": "SCOR グループ経営執行委員会刷新",
@@ -236,27 +257,6 @@
     "source": "Reinsurance News",
     "url": "https://www.reinsurancene.ws/scor-announces-group-executive-committee-changes-ahead-of-27-29-strategic-plan/",
     "pinned": true
-  },
-  {
-    "id": "ppl-auto-4eafc9f4cfa9",
-    "date": "2026-12-03",
-    "personName": "Insurance Business",
-    "moveType": "hire",
-    "moveTypeLabel": "新規採用・移籍",
-    "domain": "executive",
-    "domainLabel": "経営・役員",
-    "location": "ロンドン / グローバル",
-    "fromOrg": "前職・元所属 (報道参照)",
-    "fromRole": "要詳細確認",
-    "toOrg": "MS&AD",
-    "toRole": "MSIG USA、今年2回目の契約でIFCの70億ドルの信用保険制度に参加 - 保険事業",
-    "significance": "MSIG USA、今年2回目の契約でIFCの70億ドルの信用保険制度に参加 - 保険事業 / MSIG USA、今年2回目の契約でIFCの70億ドルの信用保険制度に参加 保険事業",
-    "companyIds": [
-      "ms-ad"
-    ],
-    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYkdTWElXQ3JLU1NwWUhPZ0ZOa1lPdnhDa2gwSHpGTDYzUmZVT2w1ME1XYnZHckdTY3pySlJIY3Rkb1JfVFpNTW9UdldyVE1kMF9xTWtOYmFJVWR5b29ZSUxhaTEzQndzZWxjTFdmZXZlMmJqcl93SkR5dVR6b1hZd1I2d0FJVVBnRmU0X19jYmQ3RzJRdGVueDF4WDNQWk9CY2FHdmFmajlKQnE4LWl2Y0Z6c2dubnpQelVuZXNEVHBhSTdCS2xCbmRxMkxxYm40ejI0WmlSYnZGWlRIREk1U25qOHR3ck9FckxJ?oc=5",
-    "pinned": false
   },
   {
     "id": "pm-marsh-edgold-2026",
