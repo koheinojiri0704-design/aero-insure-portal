@@ -17,7 +17,6 @@
     marketPulse: null,
     newsCategory: 'all',
     newsQuery: '',
-    onlyHighImpact: false,
     onlyEarningsNews: false,
     incidentFilter: 'all',
     incidentJpFilter: 'all',
@@ -366,12 +365,6 @@
       const watchBtn = e.target.closest('[data-toggle-watch-person]');
       if (watchBtn) {
         toggleWatchPerson(watchBtn.dataset.toggleWatchPerson);
-        return;
-      }
-
-      if (e.target.id === 'btn-toggle-high-impact') {
-        state.onlyHighImpact = !state.onlyHighImpact;
-        render();
         return;
       }
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aero-insure-v5';
+const CACHE_NAME = 'aero-insure-v6';
 const APP_SHELL = [
   './',
   './index.html',

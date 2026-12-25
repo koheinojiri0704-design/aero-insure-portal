@@ -1,11 +1,11 @@
 window.AeroRenderers = (() => {
   const CATEGORY_LABELS = {
     all: 'すべて',
-    airlines: 'エアライン・業績',
-    oem_space: '機体・宇宙',
+    recent30: '直近1か月',
+    aviation: '航空',
+    space: '宇宙',
     reinsurance: '保険・再保険・ロイズ',
-    accidents: '事故速報',
-    people: '人物速報'
+    msig: '三井住友海上・国内損保'
   };
 
   const GROUP_LABELS = {
@@ -89,18 +89,33 @@ window.AeroRenderers = (() => {
     `;
   }
 
+  function formatDateJa(dateStr) {
+    if (!dateStr) return '';
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(dateStr).trim());
+    if (!m) return String(dateStr);
+    return `${m[1]}年${Number(m[2])}月${Number(m[3])}日`;
+  }
+
   function renderMorningView(state) {
-    const pulse = state.marketPulse;
-    const metrics = (pulse && pulse.metrics) || [];
     const irUpdates = state.earningsUpdates || [];
 
+    const dates = state.news
+      .map((item) => Date.parse(item.date))
+      .filter((t) => Number.isFinite(t));
+    const latestTs = dates.length ? Math.max(...dates) : Date.now();
+    const cutoffTs = latestTs - 30 * 24 * 60 * 60 * 1000;
+
     const filtered = state.news.filter((item) => {
-      if (state.newsCategory !== 'all' && item.category !== state.newsCategory) return false;
-      if (state.onlyHighImpact && Number(item.impact || 0) < 4) return false;
+      if (state.newsCategory === 'recent30') {
+        const itemTs = Date.parse(item.date);
+        if (!Number.isFinite(itemTs) || itemTs < cutoffTs) return false;
+      } else if (state.newsCategory !== 'all') {
+        if (item.category !== state.newsCategory) return false;
+      }
       if (state.onlyEarningsNews && !item.isEarnings) return false;
       if (state.newsQuery.trim()) {
         const q = state.newsQuery.trim().toLowerCase();
-        const hay = `${item.titleJa} ${item.titleEn || ''} ${(item.summaryLines || []).join(' ')} ${item.source}`.toLowerCase();
+        const hay = `${item.titleJa} ${item.titleEn || ''} ${item.body || ''} ${item.implication || ''} ${item.topicTag || ''} ${item.author || ''} ${(item.summaryLines || []).join(' ')} ${item.source}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -112,7 +127,7 @@ window.AeroRenderers = (() => {
       <section class="section-header">
         <div>
           <h2 class="section-title">航空宇宙 × 保険マーケット 朝刊ブリーフィング</h2>
-          <p class="section-desc">通勤前5分で「事実・背景・市場示唆」を直感把握。${esc(pulse?.nextRunJst || '毎日06:00 JST自動更新')}</p>
+          <p class="section-desc">事実確認済みの厳選記事を、自然な日本語と実務への示唆つきでコンパクトに読めます。</p>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button type="button" class="btn-outline" style="flex:0 0 auto;padding:6px 10px;" data-tab="msig">MSIG深掘り →</button>
@@ -121,24 +136,81 @@ window.AeroRenderers = (() => {
         </div>
       </section>
 
-      <div class="pulse-grid">
-        ${metrics.map((m) => `
-          <div class="pulse-card">
-            <span class="pulse-label">${esc(m.label)}</span>
-            <span class="pulse-value num">${esc(m.value)}</span>
-            <span class="pulse-delta tone-${esc(m.tone || 'navy')}">${esc(m.delta)}</span>
+      <div class="filter-toolbar">
+        <div class="pill-strip" role="tablist" aria-label="ニュースカテゴリ">
+          ${Object.entries(CATEGORY_LABELS).map(([k, label]) => `
+            <button type="button" class="filter-pill ${state.newsCategory === k ? 'active' : ''}" data-news-cat="${k}">${esc(label)}</button>
+          `).join('')}
+        </div>
+
+        <div class="search-controls-row">
+          <div class="search-input-wrap">
+            <input id="news-search-input" class="search-input" type="search" placeholder="キーワード検索（例: ロイズ, 宇宙, 三井住友海上, エアライン, Lockton...）" value="${esc(state.newsQuery)}" />
           </div>
-        `).join('')}
+          <button id="btn-toggle-earnings-news" type="button" class="toggle-chip ${state.onlyEarningsNews ? 'active' : ''}">IR・決算関連のみ</button>
+        </div>
       </div>
 
+      ${filtered.length ? `
+        <div class="news-grid editorial-grid">
+          ${filtered.map((item) => {
+            const catLabel = CATEGORY_LABELS[item.category] || item.category;
+            const topicLabel = item.topicTag || catLabel;
+            const dateLine = item.date ? `${formatDateJa(item.date)} 公表${item.author ? `（著者：${item.author}）` : ''}` : '';
+            const bodyText = item.body || (item.summaryLines || []).join(' ');
+            const origLine = item.titleEn ? `原題：${item.titleEn}${item.author ? ` / ${item.author}` : ''}` : '';
+            return `
+              <article class="news-card editorial-card">
+                <div class="editorial-card-body">
+                  <div class="editorial-top-tags">
+                    <span class="editorial-topic-pill topic-${esc(item.category)}">${esc(topicLabel)}</span>
+                    ${item.isEarnings ? '<span class="ir-badge">IR・決算</span>' : ''}
+                  </div>
+
+                  <div class="editorial-pub-row">
+                    <span class="editorial-pub-date">${esc(dateLine)}</span>
+                    <span class="editorial-source-pill">出典：${esc(item.source)}</span>
+                  </div>
+
+                  <h3 class="editorial-headline">${esc(item.titleJa)}</h3>
+                  ${origLine ? `<p class="editorial-orig-title">${esc(origLine)}</p>` : ''}
+
+                  <p class="editorial-body">${esc(bodyText)}</p>
+
+                  ${item.implication ? `
+                    <div class="editorial-implication">
+                      <div class="editorial-implication-title">${esc(item.implicationTitle || '実務・引受への示唆（分析）')}</div>
+                      <p class="editorial-implication-text">${esc(item.implication)}</p>
+                    </div>
+                  ` : ''}
+                </div>
+
+                <div class="news-footer">
+                  <div class="company-tags">
+                    ${(item.companyIds || []).map((cid) => {
+                      const comp = companyMap[cid];
+                      if (!comp) return '';
+                      return `<button type="button" class="company-chip-btn" data-open-company="${esc(cid)}">${brandDot(comp)} ${esc(comp.name)}</button>`;
+                    }).join('')}
+                  </div>
+                  <div class="news-actions">
+                    <a class="source-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">元記事を読む ↗</a>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      ` : '<div class="empty-box">条件に一致するニュースがありません。フィルタを解除してください。</div>'}
+
       ${irUpdates.length ? `
-        <div class="panel" style="padding:12px 14px;">
-          <div class="panel-title" style="margin-bottom:8px;font-size:13px;">
+        <div class="panel" style="padding:14px 16px;margin-top:4px;">
+          <div class="panel-title" style="margin-bottom:8px;font-size:13.5px;">
             <span>最新 IR・決算フラッシュ（タップで決算図解へ）</span>
-            <span class="muted-text" style="margin:0;">毎日自動検知</span>
+            <span class="muted-text" style="margin:0;">厳選ピックアップ</span>
           </div>
           <div class="ir-flash-strip">
-            ${irUpdates.slice(0, 8).map((u) => `
+            ${irUpdates.slice(0, 6).map((u) => `
               <button type="button" class="ir-flash-card" data-open-company="${esc(u.companyId)}">
                 <div class="ir-flash-top">
                   <span>${esc(u.companyName)}</span>
@@ -151,63 +223,6 @@ window.AeroRenderers = (() => {
           </div>
         </div>
       ` : ''}
-
-      <div class="filter-toolbar">
-        <div class="pill-strip" role="tablist" aria-label="ニュースカテゴリ">
-          ${Object.entries(CATEGORY_LABELS).map(([k, label]) => `
-            <button type="button" class="filter-pill ${state.newsCategory === k ? 'active' : ''}" data-news-cat="${k}">${esc(label)}</button>
-          `).join('')}
-        </div>
-
-        <div class="search-controls-row">
-          <div class="search-input-wrap">
-            <input id="news-search-input" class="search-input" type="search" placeholder="キーワード検索（例: ロイズ, 宇宙, 三井住友海上, ソラシド, SpaceX...）" value="${esc(state.newsQuery)}" />
-          </div>
-          <button id="btn-toggle-high-impact" type="button" class="toggle-chip ${state.onlyHighImpact ? 'active' : ''}">★4以上のみ</button>
-          <button id="btn-toggle-earnings-news" type="button" class="toggle-chip ${state.onlyEarningsNews ? 'active' : ''}">IR・決算関連</button>
-        </div>
-      </div>
-
-      ${filtered.length ? `
-        <div class="news-grid">
-          ${filtered.map((item) => {
-            const catLabel = CATEGORY_LABELS[item.category] || item.category;
-            return `
-              <article class="news-card">
-                <div>
-                  <div class="news-meta-top">
-                    <div class="news-badges">
-                      <span class="cat-badge cat-${esc(item.category)}">${esc(catLabel)}</span>
-                      ${item.isEarnings ? '<span class="ir-badge">IR・決算</span>' : ''}
-                      <span class="muted-text num" style="margin:0;">${esc(item.date)} · ${esc(item.source)}</span>
-                    </div>
-                    ${renderImpactMeter(item.impact)}
-                  </div>
-                  <h3 class="news-title" style="margin-top:8px;">${esc(item.titleJa)}</h3>
-                  ${item.titleEn ? `<p class="news-en-sub">${esc(item.titleEn)}</p>` : ''}
-                </div>
-
-                <ul class="summary-lines">
-                  ${(item.summaryLines || []).slice(0, 3).map((line) => `<li>${esc(line)}</li>`).join('')}
-                </ul>
-
-                <div class="news-footer">
-                  <div class="company-tags">
-                    ${(item.companyIds || []).map((cid) => {
-                      const comp = companyMap[cid];
-                      if (!comp) return '';
-                      return `<button type="button" class="company-chip-btn" data-open-company="${esc(cid)}">${brandDot(comp)} ${esc(comp.name)}</button>`;
-                    }).join('')}
-                  </div>
-                  <div class="news-actions">
-                    <a class="source-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">元記事 ↗</a>
-                  </div>
-                </div>
-              </article>
-            `;
-          }).join('')}
-        </div>
-      ` : '<div class="empty-box">条件に一致するニュースがありません。フィルタを解除してください。</div>'}
     `;
   }
 
@@ -873,29 +888,34 @@ window.AeroRenderers = (() => {
     const showStrategy = sec === 'all' || sec === 'strategy';
     const showNews = sec === 'all' || sec === 'news';
 
-    // Combine dedicated msig_news.json + any MS&AD items from daily news.json (deduped by URL)
+    // Combine dedicated msig_news.json + any MS&AD items from daily news.json
+    const seenIds = new Set();
     const seenUrls = new Set();
+    const seenTitles = new Set();
     const combinedNews = [];
     (state.msigNews || []).forEach((item) => {
-      if (item.url && !seenUrls.has(item.url)) {
-        seenUrls.add(item.url);
-        combinedNews.push(item);
-      }
+      if (item.id && seenIds.has(item.id)) return;
+      if (item.id) seenIds.add(item.id);
+      if (item.url) seenUrls.add(item.url);
+      if (item.titleJa) seenTitles.add(item.titleJa);
+      combinedNews.push(item);
     });
     (state.news || []).forEach((art) => {
-      const hay = `${art.titleJa || ''} ${art.titleEn || ''} ${(art.summaryLines || []).join(' ')}`;
+      const hay = `${art.titleJa || ''} ${art.titleEn || ''} ${art.body || ''} ${(art.summaryLines || []).join(' ')}`;
       const isMsig = (art.companyIds || []).includes('ms-ad') || /三井住友海上|ms\s*amlin|msig|ms\s*reinsurance|w\.?\s*r\.?\s*berkley|barings/i.test(hay);
-      if (isMsig && art.url && !seenUrls.has(art.url)) {
+      if (isMsig && art.url && !seenUrls.has(art.url) && !seenTitles.has(art.titleJa)) {
         seenUrls.add(art.url);
+        seenTitles.add(art.titleJa);
         combinedNews.push({
           id: art.id,
           date: art.date,
-          entityTag: '自動収集・関連報道',
+          entityTag: art.topicTag || '関連報道',
           titleJa: art.titleJa,
-          summary: (art.summaryLines || []).slice(1).map((s) => s.replace(/^【[^】]+】/, '')).join(' / '),
+          body: art.body || (art.summaryLines || []).join(' '),
+          implication: art.implication || '',
           url: art.url,
           source: art.source,
-          pinned: false
+          pinned: Boolean(art.pinned)
         });
       }
     });
@@ -1035,21 +1055,28 @@ window.AeroRenderers = (() => {
         <div class="panel">
           <div class="panel-title">
             <span>三井住友海上グループ・MS Amlin・MSIG UK・MS Re 関連ニュース (${combinedNews.length}件)</span>
-            <span class="muted-text">毎日06:00 JST 自動収集＆キュレーション</span>
+            <span class="muted-text">事実確認済・厳選キュレーション</span>
           </div>
           ${combinedNews.length ? `
             <div class="msig-news-list">
               ${combinedNews.map((n) => `
-                <article class="msig-news-row">
+                <article class="msig-news-row editorial-msig-row">
                   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
                       <span class="msig-badge">${esc(n.entityTag || 'MSIGグループ')}</span>
-                      <span class="muted-text num" style="margin:0;">${esc(n.date)} · ${esc(n.source)}</span>
+                      <span class="editorial-pub-date">${esc(formatDateJa(n.date))} 公表</span>
+                      <span class="editorial-source-pill">出典：${esc(n.source)}</span>
                     </div>
-                    <a class="source-link" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;white-space:nowrap;">記事を読む ↗</a>
+                    <a class="source-link" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;white-space:nowrap;">元記事を読む ↗</a>
                   </div>
-                  <div style="font-weight:800;font-size:13.5px;line-height:1.45;">${esc(n.titleJa)}</div>
-                  ${n.summary ? `<p style="margin:0;font-size:12px;color:var(--text-secondary);line-height:1.55;">${esc(n.summary)}</p>` : ''}
+                  <h4 class="editorial-headline" style="font-size:16px;margin:2px 0 0;">${esc(n.titleJa)}</h4>
+                  ${(n.body || n.summary) ? `<p class="editorial-body" style="font-size:13.5px;margin:0;">${esc(n.body || n.summary)}</p>` : ''}
+                  ${n.implication ? `
+                    <div class="editorial-implication" style="margin-top:4px;">
+                      <div class="editorial-implication-title">実務・戦略への示唆（分析）</div>
+                      <p class="editorial-implication-text">${esc(n.implication)}</p>
+                    </div>
+                  ` : ''}
                 </article>
               `).join('')}
             </div>
@@ -1156,7 +1183,7 @@ window.AeroRenderers = (() => {
           <div style="display:flex;flex-direction:column;gap:6px;">
             ${relatedNews.map((n) => `
               <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="note-item" style="text-decoration:none;color:inherit;">
-                <span class="num muted-text" style="font-size:11px;">${esc(n.date)} · ${esc(n.source)} · ★${n.impact}</span>
+                <span class="num muted-text" style="font-size:11px;">${esc(n.date)} · ${esc(n.source)}</span>
                 <strong style="font-size:12.5px;">${esc(n.titleJa)} ↗</strong>
               </a>
             `).join('')}

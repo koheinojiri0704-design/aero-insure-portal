@@ -1,146 +1,50 @@
 [
   {
-    "id": "ir-auto-97bbd110a448",
-    "date": "2026-12-25",
-    "companyId": "boeing",
-    "companyName": "Boeing",
-    "headline": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash - Yahoo Finance",
-    "deltaNote": "Boeingの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ1hYU0hsNTVnMGpzaDVPZE5oTlNETkpHc2hFOHFHOEdqVF9Rc2JwdlpGOTZXNzR5eE1TRHhzczNKamZqMFVEYzR2OE9BVGViVXRXbGdZSXNOMnBtVi10cnFlcnczejNPTlRtY3NZandWNzRacmVQZWFVcHNBcmFHVG95SG9LNnJOOFFONHpBcVJaQQ?oc=5"
-  },
-  {
-    "id": "ir-auto-222a2264655a",
-    "date": "2026-12-17",
-    "companyId": "tokio-marine",
-    "companyName": "東京海上HD",
-    "headline": "東京海上HD（8766）、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - ログミーFina",
-    "deltaNote": "東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdFAtT041dmpST1pIbzFrbHVkY0p4dXFpTU1Sc0NqTHJFSUIyN21OTUtBTk01NF9BYTNyNjVjM29FcExXOFowX3I3UDdVeVBOWEE?oc=5"
-  },
-  {
-    "id": "ir-auto-6feb1c2c49c6",
-    "date": "2026-12-17",
-    "companyId": "tokio-marine",
-    "companyName": "東京海上HD",
-    "headline": "東京海上HD、2035年度に向け修正純利益約2倍を目指す 保険とソリューションを一体で提供するビジネスモデルへ - みんかぶ",
-    "deltaNote": "東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96bDRIMUlvWnU1T21HTjBLdXZ0cl8zYXQySTVHMG5xcEV3T0szY2Z2NFYtckh2WVBHNW5zWnhuQ3Jkb29TcGRFeQ?oc=5"
-  },
-  {
-    "id": "ir-auto-ea2ed9b3a285",
-    "date": "2026-12-16",
-    "companyId": "boeing",
-    "companyName": "Boeing",
-    "headline": "ボーイング株が高度を下げ、利益に向けてスプレッド取引を開始 - Investor's Business Daily",
-    "deltaNote": "Boeingの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlNod1V2RzQ4eFdTTVFnX0p2ZkllZEt1QXNoQVVfc19VXzF2a3RWM202cnFmSWlnU2RpbDNWdUdmQk5aUnV5ZXRXZVJoVjUtN0NWb1pKVzAySjdiWng5M1d0VS1zSm5iek5PUXR2UFM2RldOWDlzRFlfd0xVQ3dETTQyc05QV0VvV1dOcDVfSlJadDJlaVNHY3gxVWJzQQ?oc=5"
-  },
-  {
-    "id": "ir-auto-2f7845868e50",
-    "date": "2026-11-19",
     "companyId": "ms-ad",
-    "companyName": "MS&AD",
-    "headline": "MS再保険、2026年9月のGWPは最大40億ドル - 再保険ニュース",
-    "deltaNote": "MS&ADの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kSzMtc2RiLXNCOEVmTmUxcTQyMHJRY2pJWnlRZFdIeWJ4aUxGWVhUSkJ6VVI0WUlTX1JfbzFsNlpVd0ZHXzlDTU1FTFhydWFucl9jOWpHZklXQ0ZiYlNZZ1pIT1A4aHIyUk8xcE5YeVEtdUxQM0E?oc=5"
+    "companyName": "MS&AD / 三井住友海上",
+    "date": "2026-12-22",
+    "headline": "トヨタ株式6,060万株（1,652億円）売却へ",
+    "deltaNote": "単体で1,475億円の売却益計上見込み。政策株削減と海外投資原資が拡大。",
+    "pinned": true
   },
   {
-    "id": "ir-auto-02ad7b56f6f7",
-    "date": "2026-12-14",
-    "companyId": "airbus",
-    "companyName": "Airbus",
-    "headline": "Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets",
-    "deltaNote": "Airbusの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets"
+    "companyId": "beazley",
+    "companyName": "Beazley（Zurich統合）",
+    "date": "2026-12-15",
+    "headline": "統合スペシャルティ新経営陣を公表（規模約150億ドル）",
+    "deltaNote": "サイバー・特殊賠償などロイズ主力引受幹部を維持。2027年4月から一部単一窓口へ。",
+    "pinned": true
   },
   {
-    "id": "ir-auto-3a87cab5386d",
-    "date": "2026-11-19",
-    "companyId": "ms-ad",
-    "companyName": "MS&AD",
-    "headline": "MS Reinsurance profit falls to $261m as Colombia earthquake bites - Insu",
-    "deltaNote": "MS&ADの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQjFzYm5vTEhfMGNmQllDcGRGWTByeUpwdmVKWUNadDYyTi1JdlZRZGh6YlVIend0ZnhjQzNMMjV3RGNNd085dVZhazRheWVFeUVPS3NIeVNxSzRBUHMzNXZNTklBa2dscmQtcjR4Rng0TjJKMTRhWWZxd0YweWI1UTlJQW1lR1JOTWZ0NTZQa2hOcEx2ME5pd3JZc0ZTMkpxZGJiMEd2WG95d1FFekZzUGstOFdOeTlpazVXSkNFSjBUaGQwcVA2LWp1V1gtNms1R2h4UFZ1ZUx4cmpG?oc=5"
-  },
-  {
-    "id": "ir-auto-b5d76e9ae363",
-    "date": "2026-12-10",
-    "companyId": "tokio-marine",
-    "companyName": "東京海上HD",
-    "headline": "損保大手3社の純利益に明暗…なぜ東京海上だけが増益？「8つの指標」で徹底比較（ビジネス＋IT） - Yahoo!ニュース",
-    "deltaNote": "東京海上HDの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQlY5eFlPY2l3STJTT0NEN0gydlFiVzJSVE9WY0ltVmdMbUlYV2k4OFdZZmFVVjlGRkUxbE9oUS15c3hyWC1JUTlPQmJqVnQ3ZXJDQVowdEtRYTVzaHFvTWVSWDgybF9FM2FSNFNGV2NEYmxkZUtvOVJsNW9JbzA?oc=5"
-  },
-  {
-    "id": "ir-auto-44fa5a27fbfb",
-    "date": "2026-11-12",
-    "companyId": "skymark",
-    "companyName": "スカイマーク",
-    "headline": "【スカイマーク FY2026 Q2 決算説明会】中間純利益243.8%増の16億円、過去最高売上590億円を達成も通期営業利益は16.7%減益予",
-    "deltaNote": "スカイマークの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mVHQxY1o2bmpRS0JXc24wVUdabWN5VU9LMU9OajRRTUwxQS1LeTVEVkpwLW53V1YxNWdEZWttZjF1LW1zem56QkhudnBBbFUxY2NoVUxOOWtzWXdsb1VF?oc=5"
-  },
-  {
-    "id": "ir-auto-9b07d6827c4d",
-    "date": "2026-11-09",
-    "companyId": "skymark",
-    "companyName": "スカイマーク",
-    "headline": "スカイマーク(株)【9204】：決算情報 - Yahoo!ファイナンス",
-    "deltaNote": "スカイマークの収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fT2VYbHFVVUFQN25QazlLcnRIUTA4b0p4Rmkza0RhNnk3R3E0b01xOGhKVUl1LThmYVJkUEMzMWVid0NWNy0tUWtDTmxjWU9qa3NTMVhBcDUwbU50cWtBVA?oc=5"
-  },
-  {
-    "id": "ir-auto-3c5e84509f32",
-    "date": "2026-11-28",
-    "companyId": "tokio-marine",
-    "companyName": "東京海上HD",
-    "headline": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal - ビジネス+IT",
-    "deltaNote": "東京海上HDの収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5"
-  },
-  {
-    "id": "ir-auto-522ec43f5f38",
-    "date": "2026-12-02",
-    "companyId": "airbus",
-    "companyName": "Airbus",
-    "headline": "エアバスとボーイング、2026年のジェット納入目標達成には多忙な12月が必要 - ロイター",
-    "deltaNote": "Airbus・Boeingの収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzBobkNISDZseUMtS2RDVkNsRF9JN0F6UzlaTEo2cUVwdDhNZXI2RGZfUHJ4X0hBTUVJTlZiTFRQbGt5UVhLdTE1cjBXRXBnSjNtalg5aFZvMVVTWDlMQ3FYV1o3cmdqamZiWk5BT1pBNnpoYW5lYnFZYzR2WkN4SUhzRlczQ29odEJ2Zk1kNGRobFhqMlE0aUZNc0l2eUVSS0xNYlVicXlPdHYzVF9GeEJDdXVKSDk4M28ydm1n?oc=5"
-  },
-  {
-    "id": "ir-auto-55af0bafa0f1",
-    "date": "2026-12-05",
-    "companyId": "airbus",
-    "companyName": "Airbus",
-    "headline": "ボーイングとエアバス、ジェット機納入目標達成には好調な12月が必要 - Aero-News Network",
-    "deltaNote": "Airbus・Boeingの収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUEtaMWQyV3NNTk9wNnFWWTRoa29xdnhzUmZ1aktwRlFEUUw5Slg3a3RteTAzdEtqLUQtMkZ1al9XYk9HQWc5elBtQ1VyNTYzR3hKOHRXRWpIenNyejRVb3FyQ2NEMERzcDdORzhXOS1QMjI3My1vcnJFdnNuTXY0ZWY3Z1dvNXdZbF9Ib1R5NHFFTzN4cDNJ?oc=5"
-  },
-  {
-    "id": "ir-auto-400274ad21f3",
-    "date": "2026-12-05",
-    "companyId": "boeing",
-    "companyName": "Boeing",
-    "headline": "カンザス州の737型機の工場遅延でボーイングの利益への道が脅かされる - Bloomberg.com",
-    "deltaNote": "Boeingの収益性・引受規律やキャパシティ配分方針を読み解く上で重要な決算シグナル。",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXNTV2FMbUc5NWYyMW01R2VCSmIxMXgyeGo3SEZPVFpaMGltSHppa0NrbkxOZk4tWlVYbU52VS1zVXdBUHUzY0JsY253eW00anl2SDJMX1RaRnZpaXNtVWhPUlJGcXV0Z2w5aGYzZ0xhc0NKeGNXZlBkcmpXSUxGTVp1N2NuNHVaOWtzcUJpX3kwbmNXSDA2RjhVN0g4dUNwdzY3NVR5QWMzVGJQeTlmMGZsX2JoWjJW?oc=5"
-  },
-  {
-    "id": "ir-swissre-2027-targets",
-    "date": "2026-12-04",
-    "companyId": "swiss-re",
-    "companyName": "Swiss Re",
-    "headline": "2027年財務目標を発表：純利益$4.2B超・損保再保険コンバインドレシオ<87%へ",
-    "deltaNote": "2026年上期 コンバインドレシオ 76.7%の絶好調を踏まえ、競争激化を織り込んだ規律目標を提示。",
-    "url": "https://www.reinsurancene.ws/swiss-re-targets-net-income-of-more-than-4-2bn-in-2027-and-pc-re-combined-ratio-below-87/"
-  },
-  {
-    "id": "ir-sompo-irday-2026",
-    "date": "2026-11-19",
     "companyId": "sompo",
     "companyName": "SOMPO HD",
-    "headline": "IR説明会「変革から飛躍へ」：SIH海外利益が国内を逆転",
-    "deltaNote": "SIH 2025年度修正利益$1.74B (コンバインドレシオ 82.1%)、運用資産$33.1B。AI運用改革を推進。",
-    "url": "https://www.sompo-hd.com/-/media/hd/files/doc/pdf/ir/2026/ir_20261119_1.pdf?la=ja-JP"
+    "date": "2026-12-11",
+    "headline": "2027年4月に田尻勝行CFOがグループCEOへ昇格",
+    "deltaNote": "資本規律・海外スペシャルティ事業（Aspen統合含む）の収益化を加速。",
+    "pinned": true
+  },
+  {
+    "companyId": "lloyds-market",
+    "companyName": "MS Amlin (Syn 2001)",
+    "date": "2026-12-03",
+    "headline": "初キャットボンド「Kanata Re」1億5,000万ドル成立",
+    "deltaNote": "当初1億ドルから50%増額。資本市場連携で自然災害変動耐性を強化。",
+    "pinned": true
+  },
+  {
+    "companyId": "swiss-re",
+    "companyName": "Swiss Re",
+    "date": "2026-12-04",
+    "headline": "2027年財務目標を公表：純利益42億ドル超・損保再保険87%未満",
+    "deltaNote": "選別引受と規律維持を強調し、高資本効率と株主還元を両立する姿勢。",
+    "pinned": true
+  },
+  {
+    "companyId": "ms-ad",
+    "companyName": "MS Reinsurance",
+    "date": "2026-11-19",
+    "headline": "2026年1〜9月期、総収入保険料+14.3%の40億ドル",
+    "deltaNote": "世界6拠点で伸長。地震損失・備金積増しで純利益は2億6,100万ドル。",
+    "pinned": true
   }
 ]
