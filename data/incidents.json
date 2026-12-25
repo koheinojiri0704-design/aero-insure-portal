@@ -101,6 +101,41 @@
     "url": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm"
   },
   {
+    "id": "inc-auto-b223e3f6ae0d",
+    "date": "2026-12-20",
+    "severity": "incident",
+    "severityLabel": "重大インシデント",
+    "domain": "aviation",
+    "impact": 3,
+    "pinned": false,
+    "title": "東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO） - Yahoo!ニュース",
+    "operator": "東京海上HD",
+    "aircraftModel": "報道参照 (機種確認中)",
+    "registration": "調査・公表待ち",
+    "location": "報道ソース参照 (自動収集)",
+    "fatalities": 0,
+    "injuries": 0,
+    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
+    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
+    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
+    "japanCoverageStatus": "major_jp",
+    "japanCoverageLabel": "日本メディア報道あり",
+    "japanCoverageDetail": "国内ニュースソースまたは日本語RSSにて報道を確認。",
+    "summary": "東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO） - Yahoo!ニュース",
+    "detailedReport": [
+      "東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO） - Yahoo!ニュース",
+      "Google News (国内損保・決算)が報じた運航・安全関連の最新インシデント／リスク動向。",
+      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+      "原題: 東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO） - Yahoo!ニュース"
+    ],
+    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
+    "companyIds": [
+      "tokio-marine"
+    ],
+    "source": "Google News (国内損保・決算)",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMmNEUlZWbDM2WDlWbGk4dVRjUlZXNmQtUWh3b0NPM1pRQkJ3aU9Nb2hmejN3UFRFOWM4YzFWWDBDWDBUQ1NjckozMTNUSzk5aUZDY25pR2huQ2htRVNJdmFpWllIejNpSWp3ckJTU3BDNjkxYjFZYVJEQ0wydnc?oc=5"
+  },
+  {
     "id": "inc-auto-3a9928a2408d",
     "date": "2026-12-20",
     "severity": "incident",
@@ -502,39 +537,6 @@
     ],
     "source": "Avi-Go",
     "url": "https://avi-go.com/news/articles/73729e2ac5ff2dc8187e6fe26eabc93a"
-  },
-  {
-    "id": "inc-auto-0c195bb6af07",
-    "date": "2026-11-27",
-    "severity": "incident",
-    "severityLabel": "重大インシデント",
-    "domain": "aviation",
-    "impact": 3,
-    "pinned": false,
-    "title": "航空保険の説明: 船体、戦争リスク、ロシアジェット機 - MiGFlug",
-    "operator": "要確認 (自動抽出)",
-    "aircraftModel": "報道参照 (機種確認中)",
-    "registration": "調査・公表待ち",
-    "location": "報道ソース参照 (自動収集)",
-    "fatalities": 0,
-    "injuries": 0,
-    "casualtyDetail": "自動RSS取得記事のため死傷者詳細は元記事にて要確認",
-    "estimatedHullLoss": "査定・公表待ち (推定額未確定)",
-    "estimatedLiabilityLoss": "査定・公表待ち (推定額未確定)",
-    "japanCoverageStatus": "unreported_jp",
-    "japanCoverageLabel": "海外報道中心 (国内報道未確認)",
-    "japanCoverageDetail": "海外の航空・保険メディア / 調査関連フィードより自動抽出。",
-    "summary": "航空保険の説明: 船体、戦争リスク、ロシアジェット機 - MiGFlug",
-    "detailedReport": [
-      "航空保険の説明: 船体、戦争リスク、ロシアジェット機 - MiGFlug",
-      "Google News (Aviation/Space Insurance)が報じた運航・安全関連の最新インシデント／リスク動向。",
-      "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
-      "原題: Aviation Insurance Explained: Hull, War Risk and the Russia Jets - MiGFlug"
-    ],
-    "insuranceImpactAnalysis": "機体・賠償・戦争危険条項の損害実績や引受審査の厳格化につながる可能性を注視。",
-    "companyIds": [],
-    "source": "Google News (Aviation/Space Insurance)",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDVtcnRoN1lTZGtqbTVnZkJZQVladGtobS12Zm5YcXg4T0d3OVhIZHlidW5nM2R0aEZkSGVQRS1CTDFYSVYydmdyRENJbXRwbmVVNTE3MklGNkhhQ3pIWHVPS0VqSGtDMGFUOWJTX293Y1JXXzIxblMteGp0a1lpZjBseXAyX20tZlNuTTdUcGRDZXo3cXhUU0s4NlNmWmM?oc=5"
   },
   {
     "id": "inc-sydney-sep-2026",

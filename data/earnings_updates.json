@@ -1,5 +1,14 @@
 [
   {
+    "id": "ir-auto-97bbd110a448",
+    "date": "2026-12-25",
+    "companyId": "boeing",
+    "companyName": "Boeing",
+    "headline": "Why Boeing's $7.7 Billion Profit Isn't Turning Into Cash - Yahoo Finance",
+    "deltaNote": "Boeingの収益性・引受規律や引受枠の配分方針を読み解く上で重要な決算シグナル。",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ1hYU0hsNTVnMGpzaDVPZE5oTlNETkpHc2hFOHFHOEdqVF9Rc2JwdlpGOTZXNzR5eE1TRHhzczNKamZqMFVEYzR2OE9BVGViVXRXbGdZSXNOMnBtVi10cnFlcnczejNPTlRtY3NZandWNzRacmVQZWFVcHNBcmFHVG95SG9LNnJOOFFONHpBcVJaQQ?oc=5"
+  },
+  {
     "id": "ir-auto-222a2264655a",
     "date": "2026-12-17",
     "companyId": "tokio-marine",
@@ -133,14 +142,5 @@
     "headline": "IR説明会「変革から飛躍へ」：SIH海外利益が国内を逆転",
     "deltaNote": "SIH 2025年度修正利益$1.74B (コンバインドレシオ 82.1%)、運用資産$33.1B。AI運用改革を推進。",
     "url": "https://www.sompo-hd.com/-/media/hd/files/doc/pdf/ir/2026/ir_20261119_1.pdf?la=ja-JP"
-  },
-  {
-    "id": "ir-munichre-9m26",
-    "date": "2026-11-12",
-    "companyId": "munich-re",
-    "companyName": "Munich Re",
-    "headline": "2026年1〜9月期純利益€5.7Bで通期目標を€6.6Bへ+€300M上方修正",
-    "deltaNote": "損保再保険コンバインドレシオ<80%、Global Specialty Insurance コンバインドレシオ90%未満の通期見通し。",
-    "url": "https://www.reinsurancene.ws/munich-re-posts-net-result-of-e5-7bn-for-9m26-as-insurance-revenue-rises/"
   }
 ]

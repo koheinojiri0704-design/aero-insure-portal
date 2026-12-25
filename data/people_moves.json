@@ -219,22 +219,24 @@
     "pinned": false
   },
   {
-    "id": "ppl-auto-55937553ede9",
+    "id": "ppl-auto-5a6a2f0adc6d",
     "date": "2026-12-04",
-    "personName": "2027 年の宇宙と宇宙産業への脅威",
+    "personName": "MSIG USA joins 21 insurers backing",
     "moveType": "hire",
     "moveTypeLabel": "新規採用・移籍",
-    "domain": "underwriting",
-    "domainLabel": "航空・宇宙引受",
+    "domain": "executive",
+    "domainLabel": "経営・役員",
     "location": "ロンドン / グローバル",
     "fromOrg": "前職・元所属 (報道参照)",
     "fromRole": "要詳細確認",
-    "toOrg": "保険・航空宇宙業界 (報道参照)",
-    "toRole": "2027 年の宇宙と宇宙産業への脅威",
-    "significance": "2027 年の宇宙と宇宙産業への脅威 / 専門種目（航空・宇宙・スペシャルティ）におけるアンダーライター／経営幹部の人材異動。",
-    "companyIds": [],
-    "source": "SpaceNews",
-    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+    "toOrg": "MS&AD",
+    "toRole": "MSIG USA joins 21 insurers backing IFC’s $7 billion credit insur",
+    "significance": "MSIG USA joins 21 insurers backing IFC’s $7 billion credit insurance facility - Coverager / 専門種目（航空・宇宙・スペシャルティ）におけるアンダーライター／経営幹部の人材異動。",
+    "companyIds": [
+      "ms-ad"
+    ],
+    "source": "Google News (MSIG Global / MS Amlin / MSIG UK / MS Re)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdTdXItT2VFaWZXc0E0Ull0MFBmZDZkbE4yY25aSDB5WG52aC1sUHpIUjBxYnRVdTgtTWhwUlJ2eDhBTWtmRUhRY3h2Z0psTmVfNm9IbmIyNnpvWUFObWJnYzJydFhXNVJacTZodVg5Z1VVbnBtSVpndF91aEZZUFkyZmlCdFBBdml1RlM5TnhuWW1KQUhwM2VZdGhiRVk?oc=5",
     "pinned": false
   },
   {
